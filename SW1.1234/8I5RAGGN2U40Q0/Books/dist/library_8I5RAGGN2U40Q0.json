@@ -18595,7 +18595,7 @@
             "about": "A girl takes a cake to a lake and then discovers a snake.",
             "genre": [],
             "subjects": [
-                "Reptiles and Amphibians"
+                "Reptiles & Amphibians"
             ],
             "grammar": [],
             "keywords": [
@@ -18650,7 +18650,8 @@
             "about": "A snail tries to stop a train with red paint, but is washed off the rail by the rain.",
             "genre": [],
             "subjects": [
-                "Travel & Transit"
+                "Travel & Transit",
+                "Humility"
             ],
             "grammar": [],
             "keywords": [
@@ -18706,7 +18707,8 @@
             "about": "A mother sees her naughty daughter get wet at the faucet, but then they have a good laugh.",
             "genre": [],
             "subjects": [
-                "Family"
+                "Family",
+                "Learning From Mistakes"
             ],
             "grammar": [],
             "keywords": [
@@ -18819,7 +18821,8 @@
             "about": "A farmer was mad when his two dogs hit a tray of milk and then ran away.",
             "genre": [],
             "subjects": [
-                "Pets"
+                "Pets",
+                "Listening"
             ],
             "grammar": [],
             "keywords": [
@@ -18874,7 +18877,7 @@
             "about": "Cindy spent all of her cents on cereal and celery, and didn't have any left for the circus.",
             "genre": [],
             "subjects": [
-                "Shopping"
+                "Shopping; Planning Ahead"
             ],
             "grammar": [],
             "keywords": [
@@ -18928,7 +18931,7 @@
             "about": "A girl is sick and wants a snack in her truck but needs her key to open a stuck lock.",
             "genre": [],
             "subjects": [
-                "Body and senses"
+                "Body & Health"
             ],
             "grammar": [],
             "keywords": [
@@ -18983,7 +18986,7 @@
             "about": "A hungry team sits down to eat but has to say \"please\" if they want to eat meat.",
             "genre": [],
             "subjects": [
-                "Food and Cooking"
+                "Food & Cooking; Respect"
             ],
             "grammar": [],
             "keywords": [
@@ -19098,7 +19101,7 @@
             "about": "A woman plans a Chinese and Japanese themed event and sends out the emails.",
             "genre": [],
             "subjects": [
-                "Jobs"
+                "Around the World"
             ],
             "grammar": [],
             "keywords": [
@@ -19211,7 +19214,7 @@
             "about": "Friends weigh and pay the freight to send a toy sleigh to a neighbor who will be turning eighteen.",
             "genre": [],
             "subjects": [
-                "Friends"
+                "Friends & Neighbors; Generosity"
             ],
             "grammar": [],
             "keywords": [
@@ -19373,7 +19376,7 @@
             "about": "Two girls are grateful to have a light so they can see the pillow fight on their right.",
             "genre": [],
             "subjects": [
-                "Friends"
+                "Friends & Neighbors; Gratitude"
             ],
             "grammar": [],
             "keywords": [
@@ -19488,7 +19491,7 @@
             "about": "A knight with a knack for fun knocks on a friend's door.",
             "genre": [],
             "subjects": [
-                "Friends"
+                "Friends & Neighbors"
             ],
             "grammar": [],
             "keywords": [
@@ -19541,7 +19544,7 @@
             "about": "A goat washes his boat on the side of a road but forgets his toast as he sets off to the coast.",
             "genre": [],
             "subjects": [
-                "Travel and Transit"
+                "Travel & Transit"
             ],
             "grammar": [],
             "keywords": [
@@ -19597,7 +19600,7 @@
             "about": "Some kids use clues to discover coins in foil buried in the soil.",
             "genre": [],
             "subjects": [
-                "Sports, Games & Hobbies"
+                "\u00000\u0000; Curiosity"
             ],
             "grammar": [],
             "keywords": [
@@ -19710,7 +19713,7 @@
             "about": "A girl sees an open hole with smoke coming out and a note that is not a joke.",
             "genre": [],
             "subjects": [
-                "Jobs"
+                "Jobs & Helpers"
             ],
             "grammar": [],
             "keywords": [
@@ -19766,7 +19769,7 @@
             "about": "A cook in the woods hurts his foot and needs a hook to get his cookbook.",
             "genre": [],
             "subjects": [
-                "Food and Cooking"
+                "Food & Cooking"
             ],
             "grammar": [],
             "keywords": [
@@ -19823,7 +19826,7 @@
             "about": "A mouse did not like the sour sprouts she found when she ran out of the house.",
             "genre": [],
             "subjects": [
-                "Growing Plants"
+                "Plants & Growing Things"
             ],
             "grammar": [],
             "keywords": [
@@ -20046,7 +20049,7 @@
             "about": "A girl gets a trophy after feeding an elephant and swimming with dolphins, then writes about the photos.",
             "genre": [],
             "subjects": [
-                "Sports, Games & Hobbies"
+                "Wild & Zoo Animals"
             ],
             "grammar": [],
             "keywords": [
@@ -20099,7 +20102,8 @@
             "about": "Sue gets stuck with blue glue and finds the clue to removing it is on the tube.",
             "genre": [],
             "subjects": [
-                "Art & Music"
+                "Colors",
+                "Shapes & Sizes; Resourcefulness"
             ],
             "grammar": [],
             "keywords": [
@@ -20206,7 +20210,7 @@
             "about": "A girl uses a wrench to hang a wreath, but wrecks her wall and hurts her wrist.",
             "genre": [],
             "subjects": [
-                "Jobs"
+                "Technology & Tools; Learning from Mistakes"
             ],
             "grammar": [],
             "keywords": [
@@ -20260,7 +20264,7 @@
             "about": "A baby and a bunny went to a party and got messy and messy before they got candy.",
             "genre": [],
             "subjects": [
-                "Friends"
+                "Celebrations"
             ],
             "grammar": [],
             "keywords": [
@@ -20319,7 +20323,7 @@
             "about": "A shy fly waited for the sun to come out before it would fly and not cry.",
             "genre": [],
             "subjects": [
-                "Insects & Spiders"
+                "Insects & Spiders; Courage"
             ],
             "grammar": [],
             "keywords": [
@@ -20431,7 +20435,7 @@
             "about": "At the park everyone enjoys doing different things, including taking a nap!",
             "genre": [],
             "subjects": [
-                "Routines"
+                "Friends & Neighbors"
             ],
             "grammar": [],
             "keywords": [
@@ -20584,8 +20588,8 @@
         {
             "path": "MB_P05_MyPurpleShirt",
             "sortkey": {
-                "EN": 72,
-                "ES": 72
+                "EN": 69,
+                "ES": 69
             },
             "title": {
                 "EN": "My Purple Shirt",
@@ -20606,7 +20610,8 @@
             "about": "A student protects some lemon trees from getting frozen but runs out of time.",
             "genre": [],
             "subjects": [
-                "Travel & Transit"
+                "Plants & Growing Things",
+                "Forgiveness"
             ],
             "grammar": [],
             "keywords": [
@@ -20665,7 +20670,7 @@
             "about": "A group of kids repare a kite by gluing a cute cub on it and it flies high.",
             "genre": [],
             "subjects": [
-                "Sports, Games & Hobbies"
+                "\u00000\u0000; Resourcefulness"
             ],
             "grammar": [],
             "keywords": [
@@ -20698,8 +20703,8 @@
         {
             "path": "MB_P07_CuteCubOnAKite",
             "sortkey": {
-                "EN": 69,
-                "ES": 69
+                "EN": 72,
+                "ES": 72
             },
             "title": {
                 "EN": "Cute Cub on a Kite",
@@ -20720,8 +20725,7 @@
             "about": "Everyone finds something wrong with a girl's purple shirt. After it gets torn and dirty, her mother wants to burn it.",
             "genre": [],
             "subjects": [
-                "Clothes",
-                "Colors"
+                "Clothes"
             ],
             "grammar": [],
             "keywords": [
@@ -20780,7 +20784,7 @@
             "about": "A camel keeps blocking a girl's photos until she aims her camera right at it.",
             "genre": [],
             "subjects": [
-                "Sports, Games & Hobbies"
+                "Wild & Zoo Animals; Patience"
             ],
             "grammar": [],
             "keywords": [
@@ -20841,7 +20845,7 @@
             "about": "A shy puppy starts to cry during an early walk in the rain but is happy after he eats and drinks.",
             "genre": [],
             "subjects": [
-                "Pets"
+                "Pets; Empathy"
             ],
             "grammar": [],
             "keywords": [
@@ -20900,7 +20904,7 @@
             "about": "After a boy sees a snake on a hike, he and decides to go home to read a book instead.",
             "genre": [],
             "subjects": [
-                "Travel & Transit"
+                "Environment & Habitats; Good Judgment"
             ],
             "grammar": [],
             "keywords": [
@@ -20959,7 +20963,7 @@
             "about": "A girl talks about how she always works to be positive - never negative - and help others.",
             "genre": [],
             "subjects": [
-                "Feelings"
+                "Courage; Patience"
             ],
             "grammar": [],
             "keywords": [
@@ -21077,7 +21081,7 @@
             "about": "A group of kids enjoy a trip to a cliff, but a mess of glass on the way creates a bad smell.",
             "genre": [],
             "subjects": [
-                "Friends"
+                "Environment & Habitats"
             ],
             "grammar": [],
             "keywords": [
@@ -21136,7 +21140,7 @@
             "about": "At lunch with her uncle, a girl doesn't like the noodles and orders waffles instead.",
             "genre": [],
             "subjects": [
-                "Food and Cooking"
+                "Food & Cooking; Honesty"
             ],
             "grammar": [],
             "keywords": [
@@ -21195,7 +21199,7 @@
             "about": "At art class, kids make robots with huge glasses who wave goodbye when the kids go home.",
             "genre": [],
             "subjects": [
-                "Art & Music"
+                "Art & Music; School"
             ],
             "grammar": [],
             "keywords": [
@@ -21254,7 +21258,7 @@
             "about": "Some kids stop playing after the rain when dad asks for help to plant some seeds.",
             "genre": [],
             "subjects": [
-                "Family"
+                "Family; Responsibility"
             ],
             "grammar": [],
             "keywords": [
@@ -21313,7 +21317,7 @@
             "about": "A bored boy and girl help their mother clean the house and then everyone enjoys sleeping.",
             "genre": [],
             "subjects": [
-                "Family"
+                "Home; Responsibility"
             ],
             "grammar": [],
             "keywords": [
@@ -21372,7 +21376,7 @@
             "about": "Kids look forward to playing with friends at a lake and hate to leave at the end.",
             "genre": [],
             "subjects": [
-                "Friends"
+                "Friends & Neighbors; Friendship"
             ],
             "grammar": [],
             "keywords": [
@@ -21433,7 +21437,7 @@
             "about": "A girl notices all the many activities people do during the day, but feels happier when things are quieter at night.",
             "genre": [],
             "subjects": [
-                "Feelings"
+                "Feelings; Contentment"
             ],
             "grammar": [],
             "keywords": [
@@ -21492,7 +21496,7 @@
             "about": "When some thieves grabbed scarves and knives from some elves, they left behind the loaves of bread.",
             "genre": [],
             "subjects": [
-                "Food and Cooking"
+                "Food & Cooking; Fairness"
             ],
             "grammar": [],
             "keywords": [
@@ -21547,7 +21551,7 @@
             "about": "A team played their best and later enjoyed the snacks their parents prepared.",
             "genre": [],
             "subjects": [
-                "Sports, Games & Hobbies"
+                "\u00000\u0000; Cooperation"
             ],
             "grammar": [],
             "keywords": [
@@ -21664,7 +21668,7 @@
             "about": "On an outdoor adventure, a teacher susggests learning about nature will help students care about their future.",
             "genre": [],
             "subjects": [
-                "Environment & Habitats"
+                "Environment & Habitats; Responsibility"
             ],
             "grammar": [],
             "keywords": [
@@ -21781,7 +21785,7 @@
             "about": "A friend helps a fellow student unpack his lunch and retie his shoes as they prepare for class together.",
             "genre": [],
             "subjects": [
-                "School"
+                "School; Inclusion"
             ],
             "grammar": [],
             "keywords": [
@@ -21840,7 +21844,7 @@
             "about": "A girl helps a homeless puppy by giving it milk and kindness.",
             "genre": [],
             "subjects": [
-                "Pets"
+                "Kindness; Gratitude"
             ],
             "grammar": [],
             "keywords": [
@@ -21899,7 +21903,7 @@
             "about": "Two friends share details about stories they are writing, while another friend wants to read them when finished.",
             "genre": [],
             "subjects": [
-                "Conversations"
+                "Greetings & Conversations"
             ],
             "grammar": [],
             "keywords": [
@@ -22104,7 +22108,7 @@
             "about": "Two friends care for a neighbor's pets and make sure they don't forget anything.",
             "genre": [],
             "subjects": [
-                "Pets"
+                "Pets; Responsibility"
             ],
             "grammar": [],
             "keywords": [
@@ -22119,7 +22123,8 @@
                 "that’s",
                 "here’s",
                 "can’t",
-                "didn’t"
+                "didn’t",
+                "isn't"
             ],
             "mine": true,
             "display": "normal",
@@ -22163,7 +22168,7 @@
             "about": "After a family goes to a zoo for a special holiday, dad suggests volunteering at a hospital the next weekend.",
             "genre": [],
             "subjects": [
-                "Family"
+                "Family; Kindness"
             ],
             "grammar": [],
             "keywords": [
@@ -22399,7 +22404,7 @@
             "about": "A boy loves to chew chicken and cheese but isn't happy when he discovers food on his chair.",
             "genre": [],
             "subjects": [
-                "Food and cooking"
+                "Food & Cooking"
             ],
             "grammar": [],
             "keywords": [
@@ -22621,7 +22626,7 @@
             "about": "A girl gets a gold star for caring for the grass and grapes in her garden.",
             "genre": [],
             "subjects": [
-                "Growing Plants"
+                "Plants & Growing Things; Responsibility"
             ],
             "grammar": [],
             "keywords": [
@@ -22677,7 +22682,7 @@
             "about": "When a girl finally finds honey in her home, she hits her head and gets honey in her hair.",
             "genre": [],
             "subjects": [
-                "Body & Senses"
+                "Body & Health"
             ],
             "grammar": [],
             "keywords": [
@@ -22794,7 +22799,7 @@
             "about": "Jan takes care of a baby on a jet by giving him juice and jam.",
             "genre": [],
             "subjects": [
-                "Travel and Transit"
+                "Travel & Transit"
             ],
             "grammar": [],
             "keywords": [
@@ -22900,7 +22905,7 @@
             "about": "A lazy lizard finally gets a leaf for lunch when he climbs a ladder.",
             "genre": [],
             "subjects": [
-                "Reptiles and Amphibians"
+                "Reptiles & Amphibians"
             ],
             "grammar": [],
             "keywords": [
@@ -22956,7 +22961,7 @@
             "about": "A boy is mad because he has no money, no meat, no music, and only a map to the moon.",
             "genre": [],
             "subjects": [
-                "Earth & Space"
+                "Feelings; Earth & Space"
             ],
             "grammar": [],
             "keywords": [
@@ -23064,7 +23069,7 @@
             "about": "Nate loves the smell of nuts and naps with nine of them.",
             "genre": [],
             "subjects": [
-                "Food and Cooking"
+                "Food & Cooking"
             ],
             "grammar": [],
             "keywords": [
@@ -23119,7 +23124,7 @@
             "about": "When a frog hops on a hot pot, the pot falls on the floor and creates a mess.",
             "genre": [],
             "subjects": [
-                "Reptiles and Amphibians"
+                "Reptiles & Amphibians"
             ],
             "grammar": [],
             "keywords": [
@@ -23231,7 +23236,7 @@
             "about": "A girl needs to take a quiz that has a lot of quotes in the questions.",
             "genre": [],
             "subjects": [
-                "School"
+                "School; Perseverance"
             ],
             "grammar": [],
             "keywords": [
@@ -23285,7 +23290,7 @@
             "about": "A rat sees a ring on a rock on top of some rice and then runs away with it.",
             "genre": [],
             "subjects": [
-                "Pets"
+                "Position Words"
             ],
             "grammar": [],
             "keywords": [
@@ -23445,7 +23450,7 @@
             "about": "A thirsty boy feels great when he gets a drink and pulls a thorn from his thumb.",
             "genre": [],
             "subjects": [
-                "Body and Senses"
+                "Body & Health"
             ],
             "grammar": [],
             "keywords": [
@@ -23554,7 +23559,7 @@
             "about": "A bug falls out of a girl's cup when her pup bumps it, but she has to run to catch the bus.",
             "genre": [],
             "subjects": [
-                "Routines"
+                "Time & Routines"
             ],
             "grammar": [],
             "keywords": [
@@ -23613,7 +23618,7 @@
             "about": "Three friends decide to save the vase in their van when a volcano starts to vent.",
             "genre": [],
             "subjects": [
-                "Travel and Transit"
+                "Travel & Transit; Cooperation"
             ],
             "grammar": [],
             "keywords": [
@@ -23775,7 +23780,7 @@
             "about": "A boy broke a box with a fox inside and gets wax to fix the box for the fox.",
             "genre": [],
             "subjects": [
-                "Jobs"
+                "Jobs & Helpers; Responsibility"
             ],
             "grammar": [],
             "keywords": [
@@ -23828,8 +23833,7 @@
             "about": "A boy loves yellow yogurt so much that he wants to yell to the world.",
             "genre": [],
             "subjects": [
-                "Food and Cooking",
-                "colors"
+                "Food & Cooking"
             ],
             "grammar": [],
             "keywords": [
@@ -23883,7 +23887,7 @@
             "about": "A boy looks for zombies at a zoo and then feels like one when his zipper breaks and he gets cold.",
             "genre": [],
             "subjects": [
-                "Body and Senses"
+                "Body & Health"
             ],
             "grammar": [],
             "keywords": [
@@ -23910,6 +23914,65 @@
                 }
             },
             "carousel_cat": "minibooksklettersounds"
+        },
+        {
+            "path": "MB_P10_ASmellOnACliff",
+            "sortkey": {
+                "EN": 82,
+                "ES": 82
+            },
+            "title": {
+                "EN": "A Smell on a Cliff",
+                "ES": "Un olor en un acantilado"
+            },
+            "level": {
+                "EN": 0,
+                "ES": 0
+            },
+            "lexile": {
+                "EN": "BR",
+                "ES": ""
+            },
+            "fp": "",
+            "versions": [
+                "EN-ES"
+            ],
+            "about": "A giraffe saves the day by finding the gem of a magician that was taken away by a bird.",
+            "genre": [],
+            "subjects": [
+                "Wild & Zoo Animals"
+            ],
+            "grammar": [],
+            "keywords": [
+                "giraffe",
+                "energy",
+                "stage",
+                "magic",
+                "space",
+                "fancy",
+                "voyage",
+                "nice",
+                "cage",
+                "giant",
+                "gentle",
+                "center"
+            ],
+            "mine": true,
+            "display": "normal",
+            "materials": {
+                "proficiency": {
+                    "EN": "",
+                    "ES": ""
+                },
+                "activity": {
+                    "EN": "",
+                    "ES": ""
+                },
+                "lesson_plan": {
+                    "EN": ""
+                }
+            },
+            "carousel_cat": "minibooks2ndpom"
         }
     ]
 }
