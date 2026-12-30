@@ -1,0 +1,3757 @@
+{
+    "data": [
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "Wow! A Potato!",
+            "en_trans": "",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "thumbnail.jpg",
+            "page_no": "0",
+            "page_type": "meta",
+            "page_type_id": 1,
+            "sw_name": "Thumbnail",
+            "skill": null,
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "Uau! Uma batata!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Wow! A Potato! ",
+            "en_trans": "wow_uau,a_uma,potato_batata",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "Potato-Title.jpg",
+            "page_no": "1",
+            "page_type": "title",
+            "page_type_id": 3,
+            "sw_name": "Title",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "uau_wow,uma_a,batata_potato",
+            "trans_text": "Uau! Uma batata!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_1.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.58",
+                    "word": "wow",
+                    "start": "0"
+                },
+                {
+                    "end": "2.974",
+                    "word": "a",
+                    "start": "1.58"
+                },
+                {
+                    "end": "5.006",
+                    "word": "potato",
+                    "start": "2.974"
+                },
+                {
+                    "end": "6.59",
+                    "word": "wow",
+                    "start": "5.01"
+                },
+                {
+                    "end": "7.98",
+                    "word": "a",
+                    "start": "6.59"
+                },
+                {
+                    "end": "10.02",
+                    "word": "potato",
+                    "start": "7.98"
+                }
+            ],
+            "trans_vocab_audio": "PT_dictionary_1.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.405",
+                    "word": "uau",
+                    "start": "0"
+                },
+                {
+                    "end": "2.863",
+                    "word": "uma",
+                    "start": "1.405"
+                },
+                {
+                    "end": "4.529",
+                    "word": "batata",
+                    "start": "2.863"
+                },
+                {
+                    "end": "5.94",
+                    "word": "uau",
+                    "start": "4.53"
+                },
+                {
+                    "end": "7.39",
+                    "word": "uma",
+                    "start": "5.94"
+                },
+                {
+                    "end": "9.06",
+                    "word": "batata",
+                    "start": "7.39"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-Title.mp3",
+            "nar_audio_trans": "PT_nar_269fc236-c89e-48bf-ae2d-1de1ae992004.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Uau!",
+                    "narrator": 0
+                },
+                {
+                    "word": "Uma",
+                    "narrator": 0.77
+                },
+                {
+                    "word": "batata!",
+                    "narrator": 1.55
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Wow!",
+                    "narrator": 0
+                },
+                {
+                    "word": "A",
+                    "narrator": 1.03
+                },
+                {
+                    "word": "Potato!",
+                    "narrator": 2.05
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Wow! A potato! ",
+            "en_trans": "wow_uau,a_uma,potato_batata",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "final_p01.jpg",
+            "page_no": "2",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "uau_wow,uma_a,batata_potato",
+            "trans_text": "Uau! Uma batata!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_2.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.58",
+                    "word": "wow",
+                    "start": "0"
+                },
+                {
+                    "end": "2.974",
+                    "word": "a",
+                    "start": "1.58"
+                },
+                {
+                    "end": "5.006",
+                    "word": "potato",
+                    "start": "2.974"
+                },
+                {
+                    "end": "6.59",
+                    "word": "wow",
+                    "start": "5.01"
+                },
+                {
+                    "end": "7.98",
+                    "word": "a",
+                    "start": "6.59"
+                },
+                {
+                    "end": "10.02",
+                    "word": "potato",
+                    "start": "7.98"
+                }
+            ],
+            "trans_vocab_audio": "PT_dictionary_2.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.405",
+                    "word": "uau",
+                    "start": "0"
+                },
+                {
+                    "end": "2.863",
+                    "word": "uma",
+                    "start": "1.405"
+                },
+                {
+                    "end": "4.529",
+                    "word": "batata",
+                    "start": "2.863"
+                },
+                {
+                    "end": "5.94",
+                    "word": "uau",
+                    "start": "4.53"
+                },
+                {
+                    "end": "7.39",
+                    "word": "uma",
+                    "start": "5.94"
+                },
+                {
+                    "end": "9.06",
+                    "word": "batata",
+                    "start": "7.39"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p1.mp3",
+            "nar_audio_trans": "PT_nar_c0b5b6fc-7cba-4250-858f-464a07559c40.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Uau!",
+                    "narrator": 0
+                },
+                {
+                    "word": "Uma",
+                    "narrator": 0.77
+                },
+                {
+                    "word": "batata!",
+                    "narrator": 1.55
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Wow!",
+                    "narrator": 0
+                },
+                {
+                    "word": "A",
+                    "narrator": 0.9
+                },
+                {
+                    "word": "potato!",
+                    "narrator": 1.79
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Where does that potato come from? ",
+            "en_trans": "where does_de onde,that_aquela,potato_batata,come from_vem",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "final_p02.jpg",
+            "page_no": "3",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "de_from,onde_where,vem_comes,essa_that,batata_potato",
+            "trans_text": "De onde vem essa batata?",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_3.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "2.168",
+                    "word": "where does",
+                    "start": "0"
+                },
+                {
+                    "end": "3.888",
+                    "word": "that",
+                    "start": "2.168"
+                },
+                {
+                    "end": "5.92",
+                    "word": "potato",
+                    "start": "3.888"
+                },
+                {
+                    "end": "7.859",
+                    "word": "come from",
+                    "start": "5.92"
+                },
+                {
+                    "end": "9.55",
+                    "word": "from",
+                    "start": "7.86"
+                },
+                {
+                    "end": "11.24",
+                    "word": "where",
+                    "start": "9.55"
+                },
+                {
+                    "end": "13.1",
+                    "word": "comes",
+                    "start": "11.24"
+                },
+                {
+                    "end": "14.82",
+                    "word": "that",
+                    "start": "13.1"
+                },
+                {
+                    "end": "16.85",
+                    "word": "potato",
+                    "start": "14.82"
+                }
+            ],
+            "trans_vocab_audio": "PT_dictionary_3.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.301",
+                    "word": "de",
+                    "start": "0"
+                },
+                {
+                    "end": "2.784",
+                    "word": "onde",
+                    "start": "1.301"
+                },
+                {
+                    "end": "4.163",
+                    "word": "vem",
+                    "start": "2.784"
+                },
+                {
+                    "end": "5.542",
+                    "word": "essa",
+                    "start": "4.163"
+                },
+                {
+                    "end": "7.209",
+                    "word": "batata",
+                    "start": "5.542"
+                },
+                {
+                    "end": "8.93",
+                    "word": "de onde",
+                    "start": "7.21"
+                },
+                {
+                    "end": "10.52",
+                    "word": "aquela",
+                    "start": "8.93"
+                },
+                {
+                    "end": "12.18",
+                    "word": "batata",
+                    "start": "10.52"
+                },
+                {
+                    "end": "13.56",
+                    "word": "vem",
+                    "start": "12.18"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p2.mp3",
+            "nar_audio_trans": "PT_nar_779cd297-9293-4dfa-871e-2d0e9769755e.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "De",
+                    "narrator": 0
+                },
+                {
+                    "word": "onde",
+                    "narrator": 0.49
+                },
+                {
+                    "word": "vem",
+                    "narrator": 0.97
+                },
+                {
+                    "word": "essa",
+                    "narrator": 1.46
+                },
+                {
+                    "word": "batata?",
+                    "narrator": 1.94
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Where does",
+                    "narrator": 0
+                },
+                {
+                    "word": "that",
+                    "narrator": 1.0
+                },
+                {
+                    "word": "potato",
+                    "narrator": 1.5
+                },
+                {
+                    "word": "come from?",
+                    "narrator": 2.0
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Does it grow on a tree? No! ",
+            "en_trans": "does it_ela,grow_cresce,on_em,a_uma,tree_árvore,no_não",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "final_p03.jpg",
+            "page_no": "4",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "ela_does it,cresce_grow,em_in,uma_a,árvore_tree,não_no",
+            "trans_text": "Ela cresce em uma árvore? Não!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_4.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.812",
+                    "word": "does it",
+                    "start": "0"
+                },
+                {
+                    "end": "3.598",
+                    "word": "grow",
+                    "start": "1.812"
+                },
+                {
+                    "end": "5.182",
+                    "word": "on",
+                    "start": "3.598"
+                },
+                {
+                    "end": "6.575",
+                    "word": "a",
+                    "start": "5.182"
+                },
+                {
+                    "end": "8.269",
+                    "word": "tree",
+                    "start": "6.575"
+                },
+                {
+                    "end": "9.921",
+                    "word": "no",
+                    "start": "8.269"
+                },
+                {
+                    "end": "11.73",
+                    "word": "does it",
+                    "start": "9.92"
+                },
+                {
+                    "end": "13.52",
+                    "word": "grow",
+                    "start": "11.73"
+                },
+                {
+                    "end": "15.1",
+                    "word": "in",
+                    "start": "13.52"
+                },
+                {
+                    "end": "16.5",
+                    "word": "a",
+                    "start": "15.1"
+                },
+                {
+                    "end": "18.19",
+                    "word": "tree",
+                    "start": "16.5"
+                },
+                {
+                    "end": "19.84",
+                    "word": "no",
+                    "start": "18.19"
+                }
+            ],
+            "trans_vocab_audio": "PT_dictionary_4.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.405",
+                    "word": "ela",
+                    "start": "0"
+                },
+                {
+                    "end": "2.941",
+                    "word": "cresce",
+                    "start": "1.405"
+                },
+                {
+                    "end": "4.163",
+                    "word": "em",
+                    "start": "2.941"
+                },
+                {
+                    "end": "5.621",
+                    "word": "uma",
+                    "start": "4.163"
+                },
+                {
+                    "end": "7.078",
+                    "word": "árvore",
+                    "start": "5.621"
+                },
+                {
+                    "end": "8.379",
+                    "word": "não",
+                    "start": "7.078"
+                },
+                {
+                    "end": "9.79",
+                    "word": "ela",
+                    "start": "8.38"
+                },
+                {
+                    "end": "11.32",
+                    "word": "cresce",
+                    "start": "9.79"
+                },
+                {
+                    "end": "12.54",
+                    "word": "em",
+                    "start": "11.32"
+                },
+                {
+                    "end": "14.0",
+                    "word": "uma",
+                    "start": "12.54"
+                },
+                {
+                    "end": "15.46",
+                    "word": "árvore",
+                    "start": "14.0"
+                },
+                {
+                    "end": "16.76",
+                    "word": "não",
+                    "start": "15.46"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p3.mp3",
+            "nar_audio_trans": "PT_nar_c460722a-27e2-461c-a719-8e2d1be59045.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Ela",
+                    "narrator": 0
+                },
+                {
+                    "word": "cresce",
+                    "narrator": 0.5
+                },
+                {
+                    "word": "em",
+                    "narrator": 0.99
+                },
+                {
+                    "word": "uma",
+                    "narrator": 1.49
+                },
+                {
+                    "word": "árvore?",
+                    "narrator": 1.99
+                },
+                {
+                    "word": "Não!",
+                    "narrator": 2.48
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Does it",
+                    "narrator": 0
+                },
+                {
+                    "word": "grow",
+                    "narrator": 1.12
+                },
+                {
+                    "word": "on",
+                    "narrator": 1.68
+                },
+                {
+                    "word": "a",
+                    "narrator": 2.24
+                },
+                {
+                    "word": "tree?",
+                    "narrator": 2.8
+                },
+                {
+                    "word": "No!",
+                    "narrator": 3.36
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Does it grow on a bush? No! ",
+            "en_trans": "does it_ela,grow_cresce,on_em,a_um,bush_arbusto,no_não",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "final_p04.jpg",
+            "page_no": "5",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "cresce_does it grow,em_in,um_a,arbusto_bush,não_no",
+            "trans_text": "Cresce em um arbusto? Não!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_5.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.812",
+                    "word": "does it",
+                    "start": "0"
+                },
+                {
+                    "end": "3.598",
+                    "word": "grow",
+                    "start": "1.812"
+                },
+                {
+                    "end": "5.182",
+                    "word": "on",
+                    "start": "3.598"
+                },
+                {
+                    "end": "6.575",
+                    "word": "a",
+                    "start": "5.182"
+                },
+                {
+                    "end": "8.371",
+                    "word": "bush",
+                    "start": "6.575"
+                },
+                {
+                    "end": "10.023",
+                    "word": "no",
+                    "start": "8.371"
+                },
+                {
+                    "end": "12.21",
+                    "word": "does it grow",
+                    "start": "10.02"
+                },
+                {
+                    "end": "13.79",
+                    "word": "in",
+                    "start": "12.21"
+                },
+                {
+                    "end": "15.19",
+                    "word": "a",
+                    "start": "13.79"
+                },
+                {
+                    "end": "16.98",
+                    "word": "bush",
+                    "start": "15.19"
+                },
+                {
+                    "end": "18.63",
+                    "word": "no",
+                    "start": "16.98"
+                }
+            ],
+            "trans_vocab_audio": "PT_dictionary_5.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.536",
+                    "word": "cresce",
+                    "start": "0"
+                },
+                {
+                    "end": "2.758",
+                    "word": "em",
+                    "start": "1.536"
+                },
+                {
+                    "end": "3.902",
+                    "word": "um",
+                    "start": "2.758"
+                },
+                {
+                    "end": "5.569",
+                    "word": "arbusto",
+                    "start": "3.902"
+                },
+                {
+                    "end": "6.869",
+                    "word": "não",
+                    "start": "5.569"
+                },
+                {
+                    "end": "8.28",
+                    "word": "ela",
+                    "start": "6.87"
+                },
+                {
+                    "end": "9.81",
+                    "word": "cresce",
+                    "start": "8.28"
+                },
+                {
+                    "end": "11.03",
+                    "word": "em",
+                    "start": "9.81"
+                },
+                {
+                    "end": "12.18",
+                    "word": "um",
+                    "start": "11.03"
+                },
+                {
+                    "end": "13.84",
+                    "word": "arbusto",
+                    "start": "12.18"
+                },
+                {
+                    "end": "15.14",
+                    "word": "não",
+                    "start": "13.84"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p4.mp3",
+            "nar_audio_trans": "PT_nar_3ee9c2dd-2502-4ca9-acae-1dbf30dfa3c9.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Cresce",
+                    "narrator": 0
+                },
+                {
+                    "word": "em",
+                    "narrator": 0.57
+                },
+                {
+                    "word": "um",
+                    "narrator": 1.14
+                },
+                {
+                    "word": "arbusto?",
+                    "narrator": 1.71
+                },
+                {
+                    "word": "Não!",
+                    "narrator": 2.28
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Does it",
+                    "narrator": 0
+                },
+                {
+                    "word": "grow",
+                    "narrator": 1.18
+                },
+                {
+                    "word": "on",
+                    "narrator": 1.77
+                },
+                {
+                    "word": "a",
+                    "narrator": 2.36
+                },
+                {
+                    "word": "bush?",
+                    "narrator": 2.95
+                },
+                {
+                    "word": "No!",
+                    "narrator": 3.54
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Does it grow on a vine? Yes! ",
+            "en_trans": "does it_ela,grow_cresce,on_em,a_uma,vine_videira,yes_sim",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "final_p05.jpg",
+            "page_no": "6",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "cresce_does it grow,em_in,uma_a,videira_vine,sim_sim",
+            "trans_text": "Cresce em uma videira? Sim!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_6.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.812",
+                    "word": "does it",
+                    "start": "0"
+                },
+                {
+                    "end": "3.598",
+                    "word": "grow",
+                    "start": "1.812"
+                },
+                {
+                    "end": "5.182",
+                    "word": "on",
+                    "start": "3.598"
+                },
+                {
+                    "end": "6.575",
+                    "word": "a",
+                    "start": "5.182"
+                },
+                {
+                    "end": "8.355",
+                    "word": "vine",
+                    "start": "6.575"
+                },
+                {
+                    "end": "10.153",
+                    "word": "yes",
+                    "start": "8.355"
+                },
+                {
+                    "end": "12.34",
+                    "word": "does it grow",
+                    "start": "10.15"
+                },
+                {
+                    "end": "13.92",
+                    "word": "in",
+                    "start": "12.34"
+                },
+                {
+                    "end": "15.32",
+                    "word": "a",
+                    "start": "13.92"
+                },
+                {
+                    "end": "17.09",
+                    "word": "vine",
+                    "start": "15.32"
+                },
+                {
+                    "end": "18.88",
+                    "word": "sim",
+                    "start": "17.09"
+                }
+            ],
+            "trans_vocab_audio": "PT_dictionary_6.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.536",
+                    "word": "cresce",
+                    "start": "0"
+                },
+                {
+                    "end": "2.758",
+                    "word": "em",
+                    "start": "1.536"
+                },
+                {
+                    "end": "4.216",
+                    "word": "uma",
+                    "start": "2.758"
+                },
+                {
+                    "end": "5.804",
+                    "word": "videira",
+                    "start": "4.216"
+                },
+                {
+                    "end": "7.157",
+                    "word": "sim",
+                    "start": "5.804"
+                },
+                {
+                    "end": "8.56",
+                    "word": "ela",
+                    "start": "7.16"
+                },
+                {
+                    "end": "10.1",
+                    "word": "cresce",
+                    "start": "8.56"
+                },
+                {
+                    "end": "11.32",
+                    "word": "em",
+                    "start": "10.1"
+                },
+                {
+                    "end": "12.78",
+                    "word": "uma",
+                    "start": "11.32"
+                },
+                {
+                    "end": "14.37",
+                    "word": "videira",
+                    "start": "12.78"
+                },
+                {
+                    "end": "15.72",
+                    "word": "sim",
+                    "start": "14.37"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p5.mp3",
+            "nar_audio_trans": "PT_nar_3b99ef04-afce-4799-8aaa-1108fccf57ed.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Cresce",
+                    "narrator": 0
+                },
+                {
+                    "word": "em",
+                    "narrator": 0.59
+                },
+                {
+                    "word": "uma",
+                    "narrator": 1.17
+                },
+                {
+                    "word": "videira?",
+                    "narrator": 1.76
+                },
+                {
+                    "word": "Sim!",
+                    "narrator": 2.34
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Does it",
+                    "narrator": 0
+                },
+                {
+                    "word": "grow",
+                    "narrator": 1.17
+                },
+                {
+                    "word": "on",
+                    "narrator": 1.76
+                },
+                {
+                    "word": "a",
+                    "narrator": 2.34
+                },
+                {
+                    "word": "vine?",
+                    "narrator": 2.93
+                },
+                {
+                    "word": "Yes!",
+                    "narrator": 3.52
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Does it grow under the ground? Yes! ",
+            "en_trans": "does it_ela,grow_cresce,under_sob,the_o,ground_solo,yes_sim",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "final_p06.jpg",
+            "page_no": "7",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "cresce_does it grow,sob_under,o_the,solo_ground,sim_yes",
+            "trans_text": "Cresce sob o solo? Sim!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_7.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.812",
+                    "word": "does it",
+                    "start": "0"
+                },
+                {
+                    "end": "3.598",
+                    "word": "grow",
+                    "start": "1.812"
+                },
+                {
+                    "end": "5.292",
+                    "word": "under",
+                    "start": "3.598"
+                },
+                {
+                    "end": "6.921",
+                    "word": "the",
+                    "start": "5.292"
+                },
+                {
+                    "end": "8.743",
+                    "word": "ground",
+                    "start": "6.921"
+                },
+                {
+                    "end": "10.541",
+                    "word": "yes",
+                    "start": "8.743"
+                },
+                {
+                    "end": "12.73",
+                    "word": "does it grow",
+                    "start": "10.54"
+                },
+                {
+                    "end": "14.42",
+                    "word": "under",
+                    "start": "12.73"
+                },
+                {
+                    "end": "16.05",
+                    "word": "the",
+                    "start": "14.42"
+                },
+                {
+                    "end": "17.87",
+                    "word": "ground",
+                    "start": "16.05"
+                },
+                {
+                    "end": "19.67",
+                    "word": "yes",
+                    "start": "17.87"
+                }
+            ],
+            "trans_vocab_audio": "PT_dictionary_7.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.536",
+                    "word": "cresce",
+                    "start": "0"
+                },
+                {
+                    "end": "2.941",
+                    "word": "sob",
+                    "start": "1.536"
+                },
+                {
+                    "end": "4.163",
+                    "word": "o",
+                    "start": "2.941"
+                },
+                {
+                    "end": "5.595",
+                    "word": "solo",
+                    "start": "4.163"
+                },
+                {
+                    "end": "6.948",
+                    "word": "sim",
+                    "start": "5.595"
+                },
+                {
+                    "end": "8.36",
+                    "word": "ela",
+                    "start": "6.95"
+                },
+                {
+                    "end": "9.89",
+                    "word": "cresce",
+                    "start": "8.36"
+                },
+                {
+                    "end": "11.3",
+                    "word": "sob",
+                    "start": "9.89"
+                },
+                {
+                    "end": "12.52",
+                    "word": "o",
+                    "start": "11.3"
+                },
+                {
+                    "end": "13.95",
+                    "word": "solo",
+                    "start": "12.52"
+                },
+                {
+                    "end": "15.3",
+                    "word": "sim",
+                    "start": "13.95"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p6.mp3",
+            "nar_audio_trans": "PT_nar_096ef87f-c335-4dab-8ed3-fff1d0f4f45a.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Cresce",
+                    "narrator": 0
+                },
+                {
+                    "word": "sob",
+                    "narrator": 0.54
+                },
+                {
+                    "word": "o",
+                    "narrator": 1.08
+                },
+                {
+                    "word": "solo?",
+                    "narrator": 1.61
+                },
+                {
+                    "word": "Sim!",
+                    "narrator": 2.15
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Does it",
+                    "narrator": 0
+                },
+                {
+                    "word": "grow",
+                    "narrator": 1.25
+                },
+                {
+                    "word": "under",
+                    "narrator": 1.88
+                },
+                {
+                    "word": "the",
+                    "narrator": 2.51
+                },
+                {
+                    "word": "ground?",
+                    "narrator": 3.13
+                },
+                {
+                    "word": "Yes!",
+                    "narrator": 3.76
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " First, that potato is a seed. ",
+            "en_trans": "first_primeiro,that_essa,potato_batata,is_é,a_uma,seed_semente",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "final_p07.jpg",
+            "page_no": "8",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "primeiro_first,essa_that,batata_potato,é_is,uma_a,semente_seed",
+            "trans_text": "Primeiro, essa batata é uma semente.",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_8.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.992",
+                    "word": "first",
+                    "start": "0"
+                },
+                {
+                    "end": "3.712",
+                    "word": "that",
+                    "start": "1.992"
+                },
+                {
+                    "end": "5.744",
+                    "word": "potato",
+                    "start": "3.712"
+                },
+                {
+                    "end": "7.349",
+                    "word": "is",
+                    "start": "5.744"
+                },
+                {
+                    "end": "8.743",
+                    "word": "a",
+                    "start": "7.349"
+                },
+                {
+                    "end": "10.575",
+                    "word": "seed",
+                    "start": "8.743"
+                },
+                {
+                    "end": "12.57",
+                    "word": "first",
+                    "start": "10.58"
+                },
+                {
+                    "end": "14.29",
+                    "word": "that",
+                    "start": "12.57"
+                },
+                {
+                    "end": "16.32",
+                    "word": "potato",
+                    "start": "14.29"
+                },
+                {
+                    "end": "17.93",
+                    "word": "is",
+                    "start": "16.32"
+                },
+                {
+                    "end": "19.32",
+                    "word": "a",
+                    "start": "17.93"
+                },
+                {
+                    "end": "21.16",
+                    "word": "seed",
+                    "start": "19.32"
+                }
+            ],
+            "trans_vocab_audio": "PT_dictionary_8.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.64",
+                    "word": "primeiro",
+                    "start": "0"
+                },
+                {
+                    "end": "3.019",
+                    "word": "essa",
+                    "start": "1.64"
+                },
+                {
+                    "end": "4.686",
+                    "word": "batata",
+                    "start": "3.019"
+                },
+                {
+                    "end": "5.83",
+                    "word": "é",
+                    "start": "4.686"
+                },
+                {
+                    "end": "7.287",
+                    "word": "uma",
+                    "start": "5.83"
+                },
+                {
+                    "end": "9.032",
+                    "word": "semente",
+                    "start": "7.287"
+                },
+                {
+                    "end": "10.67",
+                    "word": "primeiro",
+                    "start": "9.03"
+                },
+                {
+                    "end": "12.05",
+                    "word": "essa",
+                    "start": "10.67"
+                },
+                {
+                    "end": "13.72",
+                    "word": "batata",
+                    "start": "12.05"
+                },
+                {
+                    "end": "14.86",
+                    "word": "é",
+                    "start": "13.72"
+                },
+                {
+                    "end": "16.32",
+                    "word": "uma",
+                    "start": "14.86"
+                },
+                {
+                    "end": "18.06",
+                    "word": "semente",
+                    "start": "16.32"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p7.mp3",
+            "nar_audio_trans": "PT_nar_29caffc8-6900-4876-9383-c01b94f08bf9.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Primeiro,",
+                    "narrator": 0
+                },
+                {
+                    "word": "essa",
+                    "narrator": 0.59
+                },
+                {
+                    "word": "batata",
+                    "narrator": 1.18
+                },
+                {
+                    "word": "é",
+                    "narrator": 1.78
+                },
+                {
+                    "word": "uma",
+                    "narrator": 2.37
+                },
+                {
+                    "word": "semente.",
+                    "narrator": 2.96
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "First,",
+                    "narrator": 0
+                },
+                {
+                    "word": "that",
+                    "narrator": 0.59
+                },
+                {
+                    "word": "potato",
+                    "narrator": 1.18
+                },
+                {
+                    "word": "is",
+                    "narrator": 1.78
+                },
+                {
+                    "word": "a",
+                    "narrator": 2.37
+                },
+                {
+                    "word": "seed.",
+                    "narrator": 2.96
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Then, it grows roots. ",
+            "en_trans": "then_então,it_ela,grows_cria,roots_raízes",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "final_p08.jpg",
+            "page_no": "9",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "então_then,ela_it,cria_grows,raízes_roots",
+            "trans_text": "Então, ela cria raízes.",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_9.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.764",
+                    "word": "then",
+                    "start": "0"
+                },
+                {
+                    "end": "3.268",
+                    "word": "it",
+                    "start": "1.764"
+                },
+                {
+                    "end": "5.204",
+                    "word": "grows",
+                    "start": "3.268"
+                },
+                {
+                    "end": "7.051",
+                    "word": "roots",
+                    "start": "5.204"
+                },
+                {
+                    "end": "8.81",
+                    "word": "then",
+                    "start": "7.05"
+                },
+                {
+                    "end": "10.32",
+                    "word": "it",
+                    "start": "8.81"
+                },
+                {
+                    "end": "12.25",
+                    "word": "grows",
+                    "start": "10.32"
+                },
+                {
+                    "end": "14.1",
+                    "word": "roots",
+                    "start": "12.25"
+                }
+            ],
+            "trans_vocab_audio": "PT_dictionary_9.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.484",
+                    "word": "então",
+                    "start": "0"
+                },
+                {
+                    "end": "2.889",
+                    "word": "ela",
+                    "start": "1.484"
+                },
+                {
+                    "end": "4.242",
+                    "word": "cria",
+                    "start": "2.889"
+                },
+                {
+                    "end": "6.091",
+                    "word": "raízes",
+                    "start": "4.242"
+                },
+                {
+                    "end": "7.57",
+                    "word": "então",
+                    "start": "6.09"
+                },
+                {
+                    "end": "8.98",
+                    "word": "ela",
+                    "start": "7.57"
+                },
+                {
+                    "end": "10.33",
+                    "word": "cria",
+                    "start": "8.98"
+                },
+                {
+                    "end": "12.18",
+                    "word": "raízes",
+                    "start": "10.33"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p8.mp3",
+            "nar_audio_trans": "PT_nar_0e4fbf0f-a8af-4ec7-963a-f80337ef63ff.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Então,",
+                    "narrator": 0
+                },
+                {
+                    "word": "ela",
+                    "narrator": 0.71
+                },
+                {
+                    "word": "cria",
+                    "narrator": 1.42
+                },
+                {
+                    "word": "raízes.",
+                    "narrator": 2.14
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Then,",
+                    "narrator": 0
+                },
+                {
+                    "word": "it",
+                    "narrator": 0.61
+                },
+                {
+                    "word": "grows",
+                    "narrator": 1.21
+                },
+                {
+                    "word": "roots.",
+                    "narrator": 1.82
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Then, it grows leaves. ",
+            "en_trans": "then_depois,it_ela,grows_cria,leaves_folhas",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "final_p09.jpg",
+            "page_no": "10",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "depois_then,ela_it,cria_grows,folhas_leaves",
+            "trans_text": "Depois, ela cria folhas.",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_10.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.764",
+                    "word": "then",
+                    "start": "0"
+                },
+                {
+                    "end": "3.268",
+                    "word": "it",
+                    "start": "1.764"
+                },
+                {
+                    "end": "5.204",
+                    "word": "grows",
+                    "start": "3.268"
+                },
+                {
+                    "end": "7.155",
+                    "word": "leaves",
+                    "start": "5.204"
+                },
+                {
+                    "end": "8.92",
+                    "word": "then",
+                    "start": "7.16"
+                },
+                {
+                    "end": "10.43",
+                    "word": "it",
+                    "start": "8.92"
+                },
+                {
+                    "end": "12.36",
+                    "word": "grows",
+                    "start": "10.43"
+                },
+                {
+                    "end": "14.32",
+                    "word": "leaves",
+                    "start": "12.36"
+                }
+            ],
+            "trans_vocab_audio": "PT_dictionary_10.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.719",
+                    "word": "depois",
+                    "start": "0"
+                },
+                {
+                    "end": "3.124",
+                    "word": "ela",
+                    "start": "1.719"
+                },
+                {
+                    "end": "4.477",
+                    "word": "cria",
+                    "start": "3.124"
+                },
+                {
+                    "end": "6.222",
+                    "word": "folhas",
+                    "start": "4.477"
+                },
+                {
+                    "end": "7.94",
+                    "word": "depois",
+                    "start": "6.22"
+                },
+                {
+                    "end": "9.34",
+                    "word": "ela",
+                    "start": "7.94"
+                },
+                {
+                    "end": "10.7",
+                    "word": "cria",
+                    "start": "9.34"
+                },
+                {
+                    "end": "12.44",
+                    "word": "folhas",
+                    "start": "10.7"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p9.mp3",
+            "nar_audio_trans": "PT_nar_70f6b88f-0dba-4abe-beca-54c2eb622b59.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Depois,",
+                    "narrator": 0
+                },
+                {
+                    "word": "ela",
+                    "narrator": 0.77
+                },
+                {
+                    "word": "cria",
+                    "narrator": 1.54
+                },
+                {
+                    "word": "folhas.",
+                    "narrator": 2.31
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Then,",
+                    "narrator": 0
+                },
+                {
+                    "word": "it",
+                    "narrator": 0.66
+                },
+                {
+                    "word": "grows",
+                    "narrator": 1.32
+                },
+                {
+                    "word": "leaves.",
+                    "narrator": 1.98
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Every day, the potato becomes bigger, and bigger, ",
+            "en_trans": "every_cada,day_dia,the_a,potato_batata,becomes_torna-se,bigger_maior,and_e,bigger_maior",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "final_p10.jpg",
+            "page_no": "11",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "a cada dia_every day,a_the,batata_potato,fica_gets,cada_each,vez_time,maior_bigger",
+            "trans_text": "A cada dia, a batata fica cada vez maior,",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_11.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.73",
+                    "word": "every",
+                    "start": "0"
+                },
+                {
+                    "end": "3.274",
+                    "word": "day",
+                    "start": "1.73"
+                },
+                {
+                    "end": "4.904",
+                    "word": "the",
+                    "start": "3.274"
+                },
+                {
+                    "end": "6.935",
+                    "word": "potato",
+                    "start": "4.904"
+                },
+                {
+                    "end": "8.973",
+                    "word": "becomes",
+                    "start": "6.935"
+                },
+                {
+                    "end": "10.749",
+                    "word": "bigger",
+                    "start": "8.973"
+                },
+                {
+                    "end": "12.355",
+                    "word": "and",
+                    "start": "10.749"
+                },
+                {
+                    "end": "14.131",
+                    "word": "bigger",
+                    "start": "12.355"
+                },
+                {
+                    "end": "16.09",
+                    "word": "every day",
+                    "start": "14.13"
+                },
+                {
+                    "end": "17.72",
+                    "word": "the",
+                    "start": "16.09"
+                },
+                {
+                    "end": "19.75",
+                    "word": "potato",
+                    "start": "17.72"
+                },
+                {
+                    "end": "21.55",
+                    "word": "gets",
+                    "start": "19.75"
+                },
+                {
+                    "end": "23.24",
+                    "word": "each",
+                    "start": "21.55"
+                },
+                {
+                    "end": "25.0",
+                    "word": "time",
+                    "start": "23.24"
+                },
+                {
+                    "end": "26.78",
+                    "word": "bigger",
+                    "start": "25.0"
+                }
+            ],
+            "trans_vocab_audio": "PT_dictionary_11.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "2.058",
+                    "word": "a cada dia",
+                    "start": "0"
+                },
+                {
+                    "end": "3.281",
+                    "word": "a",
+                    "start": "2.058"
+                },
+                {
+                    "end": "4.947",
+                    "word": "batata",
+                    "start": "3.281"
+                },
+                {
+                    "end": "6.431",
+                    "word": "fica",
+                    "start": "4.947"
+                },
+                {
+                    "end": "7.836",
+                    "word": "cada",
+                    "start": "6.431"
+                },
+                {
+                    "end": "9.319",
+                    "word": "vez",
+                    "start": "7.836"
+                },
+                {
+                    "end": "10.751",
+                    "word": "maior",
+                    "start": "9.319"
+                },
+                {
+                    "end": "12.15",
+                    "word": "cada",
+                    "start": "10.75"
+                },
+                {
+                    "end": "13.48",
+                    "word": "dia",
+                    "start": "12.15"
+                },
+                {
+                    "end": "14.7",
+                    "word": "a",
+                    "start": "13.48"
+                },
+                {
+                    "end": "16.37",
+                    "word": "batata",
+                    "start": "14.7"
+                },
+                {
+                    "end": "17.98",
+                    "word": "torna-se",
+                    "start": "16.37"
+                },
+                {
+                    "end": "19.42",
+                    "word": "maior",
+                    "start": "17.98"
+                },
+                {
+                    "end": "20.56",
+                    "word": "e",
+                    "start": "19.42"
+                },
+                {
+                    "end": "21.99",
+                    "word": "maior",
+                    "start": "20.56"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p10.mp3",
+            "nar_audio_trans": "PT_nar_73e75850-37b3-4219-ad89-f98881e2c986.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "A cada dia,",
+                    "narrator": 0
+                },
+                {
+                    "word": "a",
+                    "narrator": 1.59
+                },
+                {
+                    "word": "batata",
+                    "narrator": 2.12
+                },
+                {
+                    "word": "fica",
+                    "narrator": 2.66
+                },
+                {
+                    "word": "cada",
+                    "narrator": 3.19
+                },
+                {
+                    "word": "vez",
+                    "narrator": 3.72
+                },
+                {
+                    "word": "maior,",
+                    "narrator": 4.25
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Every",
+                    "narrator": 0
+                },
+                {
+                    "word": "day,",
+                    "narrator": 0.72
+                },
+                {
+                    "word": "the",
+                    "narrator": 1.45
+                },
+                {
+                    "word": "potato",
+                    "narrator": 2.17
+                },
+                {
+                    "word": "becomes",
+                    "narrator": 2.9
+                },
+                {
+                    "word": "bigger,",
+                    "narrator": 3.62
+                },
+                {
+                    "word": "and",
+                    "narrator": 4.35
+                },
+                {
+                    "word": "bigger,",
+                    "narrator": 5.07
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " and bigger! ",
+            "en_trans": "and_e,bigger_maior",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "final_p11.jpg",
+            "page_no": "12",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "e_and,maior_bigger",
+            "trans_text": "e maior!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_12.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.606",
+                    "word": "and",
+                    "start": "0"
+                },
+                {
+                    "end": "3.382",
+                    "word": "bigger",
+                    "start": "1.606"
+                },
+                {
+                    "end": "4.99",
+                    "word": "and",
+                    "start": "3.38"
+                },
+                {
+                    "end": "6.76",
+                    "word": "bigger",
+                    "start": "4.99"
+                }
+            ],
+            "trans_vocab_audio": "PT_dictionary_12.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.144",
+                    "word": "e",
+                    "start": "0"
+                },
+                {
+                    "end": "2.575",
+                    "word": "maior",
+                    "start": "1.144"
+                },
+                {
+                    "end": "3.72",
+                    "word": "e",
+                    "start": "2.58"
+                },
+                {
+                    "end": "5.16",
+                    "word": "maior",
+                    "start": "3.72"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p11.mp3",
+            "nar_audio_trans": "PT_nar_432ac48f-dd7c-4460-bd43-67262d8a228b.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "e",
+                    "narrator": 0
+                },
+                {
+                    "word": "maior!",
+                    "narrator": 0.43
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "and",
+                    "narrator": 0
+                },
+                {
+                    "word": "bigger!",
+                    "narrator": 0.98
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Finally, it is time to dig it up. ",
+            "en_trans": "finally_finalmente,it is_é,time_hora,to_para,dig it up_cavá-la",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "final_p12.jpg",
+            "page_no": "13",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "finalmente_finally,é_it's,hora_time,de desenterrá-la_to dig it up",
+            "trans_text": "Finalmente, é hora de desenterrá-la.",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_13.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.963",
+                    "word": "finally",
+                    "start": "0"
+                },
+                {
+                    "end": "3.775",
+                    "word": "it is",
+                    "start": "1.963"
+                },
+                {
+                    "end": "5.535",
+                    "word": "time",
+                    "start": "3.775"
+                },
+                {
+                    "end": "7.092",
+                    "word": "to",
+                    "start": "5.535"
+                },
+                {
+                    "end": "9.058",
+                    "word": "dig it up",
+                    "start": "7.092"
+                },
+                {
+                    "end": "11.02",
+                    "word": "finally",
+                    "start": "9.06"
+                },
+                {
+                    "end": "12.61",
+                    "word": "it's",
+                    "start": "11.02"
+                },
+                {
+                    "end": "14.37",
+                    "word": "time",
+                    "start": "12.61"
+                },
+                {
+                    "end": "16.51",
+                    "word": "to dig it up",
+                    "start": "14.37"
+                }
+            ],
+            "trans_vocab_audio": "PT_dictionary_13.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "2.032",
+                    "word": "finalmente",
+                    "start": "0"
+                },
+                {
+                    "end": "3.176",
+                    "word": "é",
+                    "start": "2.032"
+                },
+                {
+                    "end": "4.451",
+                    "word": "hora",
+                    "start": "3.176"
+                },
+                {
+                    "end": "6.875",
+                    "word": "de desenterrá-la",
+                    "start": "4.451"
+                },
+                {
+                    "end": "8.9",
+                    "word": "finalmente",
+                    "start": "6.87"
+                },
+                {
+                    "end": "10.05",
+                    "word": "é",
+                    "start": "8.9"
+                },
+                {
+                    "end": "11.32",
+                    "word": "hora",
+                    "start": "10.05"
+                },
+                {
+                    "end": "12.73",
+                    "word": "para",
+                    "start": "11.32"
+                },
+                {
+                    "end": "14.34",
+                    "word": "cavá-la",
+                    "start": "12.73"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p12.mp3",
+            "nar_audio_trans": "PT_nar_f503e9e7-71b2-4956-b8b0-696655a73e78.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Finalmente,",
+                    "narrator": 0
+                },
+                {
+                    "word": "é",
+                    "narrator": 0.72
+                },
+                {
+                    "word": "hora",
+                    "narrator": 1.44
+                },
+                {
+                    "word": "de desenterrá-la.",
+                    "narrator": 2.16
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Finally,",
+                    "narrator": 0
+                },
+                {
+                    "word": "it is",
+                    "narrator": 0.48
+                },
+                {
+                    "word": "time",
+                    "narrator": 1.45
+                },
+                {
+                    "word": "to",
+                    "narrator": 1.93
+                },
+                {
+                    "word": "dig it up.",
+                    "narrator": 2.42
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " So, what do you do with a potato? ",
+            "en_trans": "so_então,what_o que,do you_você,do_faz,with_com,a_uma,potato_batata",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "final_p13.jpg",
+            "page_no": "14",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "então_so,o que_what,você_do you,faz_do,com_with,uma_a,batata_potato",
+            "trans_text": "Então, o que você faz com uma batata?",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_14.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.698",
+                    "word": "so",
+                    "start": "0"
+                },
+                {
+                    "end": "3.464",
+                    "word": "what",
+                    "start": "1.698"
+                },
+                {
+                    "end": "5.214",
+                    "word": "do you",
+                    "start": "3.464"
+                },
+                {
+                    "end": "6.84",
+                    "word": "do",
+                    "start": "5.214"
+                },
+                {
+                    "end": "8.406",
+                    "word": "with",
+                    "start": "6.84"
+                },
+                {
+                    "end": "9.8",
+                    "word": "a",
+                    "start": "8.406"
+                },
+                {
+                    "end": "11.832",
+                    "word": "potato",
+                    "start": "9.8"
+                },
+                {
+                    "end": "13.53",
+                    "word": "so",
+                    "start": "11.83"
+                },
+                {
+                    "end": "15.29",
+                    "word": "what",
+                    "start": "13.53"
+                },
+                {
+                    "end": "17.04",
+                    "word": "do you",
+                    "start": "15.29"
+                },
+                {
+                    "end": "18.67",
+                    "word": "do",
+                    "start": "17.04"
+                },
+                {
+                    "end": "20.24",
+                    "word": "with",
+                    "start": "18.67"
+                },
+                {
+                    "end": "21.63",
+                    "word": "a",
+                    "start": "20.24"
+                },
+                {
+                    "end": "23.66",
+                    "word": "potato",
+                    "start": "21.63"
+                }
+            ],
+            "trans_vocab_audio": "PT_dictionary_14.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.484",
+                    "word": "então",
+                    "start": "0"
+                },
+                {
+                    "end": "2.837",
+                    "word": "o que",
+                    "start": "1.484"
+                },
+                {
+                    "end": "4.425",
+                    "word": "você",
+                    "start": "2.837"
+                },
+                {
+                    "end": "5.987",
+                    "word": "faz",
+                    "start": "4.425"
+                },
+                {
+                    "end": "7.235",
+                    "word": "com",
+                    "start": "5.987"
+                },
+                {
+                    "end": "8.693",
+                    "word": "uma",
+                    "start": "7.235"
+                },
+                {
+                    "end": "10.359",
+                    "word": "batata",
+                    "start": "8.693"
+                },
+                {
+                    "end": "11.84",
+                    "word": "então",
+                    "start": "10.36"
+                },
+                {
+                    "end": "13.2",
+                    "word": "o que",
+                    "start": "11.84"
+                },
+                {
+                    "end": "14.79",
+                    "word": "você",
+                    "start": "13.2"
+                },
+                {
+                    "end": "16.35",
+                    "word": "faz",
+                    "start": "14.79"
+                },
+                {
+                    "end": "17.59",
+                    "word": "com",
+                    "start": "16.35"
+                },
+                {
+                    "end": "19.05",
+                    "word": "uma",
+                    "start": "17.59"
+                },
+                {
+                    "end": "20.72",
+                    "word": "batata",
+                    "start": "19.05"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p13.mp3",
+            "nar_audio_trans": "PT_nar_c41d6f4d-e3b8-43bc-8675-c70c9a573b2e.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Então,",
+                    "narrator": 0
+                },
+                {
+                    "word": "o que",
+                    "narrator": 0.46
+                },
+                {
+                    "word": "você",
+                    "narrator": 1.37
+                },
+                {
+                    "word": "faz",
+                    "narrator": 1.83
+                },
+                {
+                    "word": "com",
+                    "narrator": 2.29
+                },
+                {
+                    "word": "uma",
+                    "narrator": 2.74
+                },
+                {
+                    "word": "batata?",
+                    "narrator": 3.2
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "So,",
+                    "narrator": 0
+                },
+                {
+                    "word": "what",
+                    "narrator": 0.55
+                },
+                {
+                    "word": "do you",
+                    "narrator": 1.1
+                },
+                {
+                    "word": "do",
+                    "narrator": 2.19
+                },
+                {
+                    "word": "with",
+                    "narrator": 2.74
+                },
+                {
+                    "word": "a",
+                    "narrator": 3.29
+                },
+                {
+                    "word": "potato?",
+                    "narrator": 3.84
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Eat it! ",
+            "en_trans": "eat it_coma-a",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "final_p14.jpg",
+            "page_no": "15",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "coma-a_eat it",
+            "trans_text": "Coma-a!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_15.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.704",
+                    "word": "eat it",
+                    "start": "0"
+                },
+                {
+                    "end": "3.4",
+                    "word": "eat it",
+                    "start": "1.7"
+                }
+            ],
+            "trans_vocab_audio": "PT_dictionary_15.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.614",
+                    "word": "coma-a",
+                    "start": "0"
+                },
+                {
+                    "end": "3.22",
+                    "word": "coma-a",
+                    "start": "1.61"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p14.mp3",
+            "nar_audio_trans": "PT_nar_83a262d8-5616-444a-9cda-92edb29efff2.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Coma-a!",
+                    "narrator": 0
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Eat it!",
+                    "narrator": 0
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " You can make french fries, potato chips, mashed potatoes, and much more! ",
+            "en_trans": "you_você,can_pode,make_fazer,french fries_batatas fritas,potato chips_batata chips,mashed potatoes_purê de batata,and_e,much_muito,more_mais",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "final_p15.jpg",
+            "page_no": "16",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "você_you,pode_can,fazer_make,batata frita_french fries,batata chips_potato chips,purê de batata_mashed potato,e_and,muito_much,mais_more",
+            "trans_text": "Você pode fazer batata frita, batata chips, purê de batata e muito mais!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_16.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.656",
+                    "word": "you",
+                    "start": "0"
+                },
+                {
+                    "end": "3.43",
+                    "word": "can",
+                    "start": "1.656"
+                },
+                {
+                    "end": "5.206",
+                    "word": "make",
+                    "start": "3.43"
+                },
+                {
+                    "end": "7.672",
+                    "word": "french fries",
+                    "start": "5.206"
+                },
+                {
+                    "end": "10.266",
+                    "word": "potato chips",
+                    "start": "7.672"
+                },
+                {
+                    "end": "13.086",
+                    "word": "mashed potatoes",
+                    "start": "10.266"
+                },
+                {
+                    "end": "14.692",
+                    "word": "and",
+                    "start": "13.086"
+                },
+                {
+                    "end": "16.488",
+                    "word": "much",
+                    "start": "14.692"
+                },
+                {
+                    "end": "18.254",
+                    "word": "more",
+                    "start": "16.488"
+                },
+                {
+                    "end": "19.91",
+                    "word": "you",
+                    "start": "18.25"
+                },
+                {
+                    "end": "21.68",
+                    "word": "can",
+                    "start": "19.91"
+                },
+                {
+                    "end": "23.46",
+                    "word": "make",
+                    "start": "21.68"
+                },
+                {
+                    "end": "25.92",
+                    "word": "french fries",
+                    "start": "23.46"
+                },
+                {
+                    "end": "28.52",
+                    "word": "potato chips",
+                    "start": "25.92"
+                },
+                {
+                    "end": "31.08",
+                    "word": "mashed potato",
+                    "start": "28.52"
+                },
+                {
+                    "end": "32.68",
+                    "word": "and",
+                    "start": "31.08"
+                },
+                {
+                    "end": "34.48",
+                    "word": "much",
+                    "start": "32.68"
+                },
+                {
+                    "end": "36.25",
+                    "word": "more",
+                    "start": "34.48"
+                }
+            ],
+            "trans_vocab_audio": "PT_dictionary_16.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.588",
+                    "word": "você",
+                    "start": "0"
+                },
+                {
+                    "end": "3.019",
+                    "word": "pode",
+                    "start": "1.588"
+                },
+                {
+                    "end": "4.581",
+                    "word": "fazer",
+                    "start": "3.019"
+                },
+                {
+                    "end": "6.77",
+                    "word": "batata frita",
+                    "start": "4.581"
+                },
+                {
+                    "end": "9.168",
+                    "word": "batata chips",
+                    "start": "6.77"
+                },
+                {
+                    "end": "11.54",
+                    "word": "purê de batata",
+                    "start": "9.168"
+                },
+                {
+                    "end": "12.684",
+                    "word": "e",
+                    "start": "11.54"
+                },
+                {
+                    "end": "14.167",
+                    "word": "muito",
+                    "start": "12.684"
+                },
+                {
+                    "end": "15.808",
+                    "word": "mais",
+                    "start": "14.167"
+                },
+                {
+                    "end": "17.4",
+                    "word": "você",
+                    "start": "15.81"
+                },
+                {
+                    "end": "18.83",
+                    "word": "pode",
+                    "start": "17.4"
+                },
+                {
+                    "end": "20.39",
+                    "word": "fazer",
+                    "start": "18.83"
+                },
+                {
+                    "end": "23.0",
+                    "word": "batatas fritas",
+                    "start": "20.39"
+                },
+                {
+                    "end": "25.4",
+                    "word": "batata chips",
+                    "start": "23.0"
+                },
+                {
+                    "end": "27.77",
+                    "word": "purê de batata",
+                    "start": "25.4"
+                },
+                {
+                    "end": "28.91",
+                    "word": "e",
+                    "start": "27.77"
+                },
+                {
+                    "end": "30.4",
+                    "word": "muito",
+                    "start": "28.91"
+                },
+                {
+                    "end": "32.04",
+                    "word": "mais",
+                    "start": "30.4"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p15.mp3",
+            "nar_audio_trans": "PT_nar_b8ac24f8-9474-47a4-baf2-6a71ff3baa48.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Você",
+                    "narrator": 0
+                },
+                {
+                    "word": "pode",
+                    "narrator": 0.6
+                },
+                {
+                    "word": "fazer",
+                    "narrator": 1.19
+                },
+                {
+                    "word": "batata frita,",
+                    "narrator": 1.79
+                },
+                {
+                    "word": "batata chips,",
+                    "narrator": 2.98
+                },
+                {
+                    "word": "purê de batata",
+                    "narrator": 4.18
+                },
+                {
+                    "word": "e",
+                    "narrator": 5.97
+                },
+                {
+                    "word": "muito",
+                    "narrator": 6.56
+                },
+                {
+                    "word": "mais!",
+                    "narrator": 7.16
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "You",
+                    "narrator": 0
+                },
+                {
+                    "word": "can",
+                    "narrator": 0.73
+                },
+                {
+                    "word": "make",
+                    "narrator": 1.47
+                },
+                {
+                    "word": "french fries,",
+                    "narrator": 2.2
+                },
+                {
+                    "word": "potato chips,",
+                    "narrator": 3.67
+                },
+                {
+                    "word": "mashed potatoes,",
+                    "narrator": 5.14
+                },
+                {
+                    "word": "and",
+                    "narrator": 6.6
+                },
+                {
+                    "word": "much",
+                    "narrator": 7.34
+                },
+                {
+                    "word": "more!",
+                    "narrator": 8.07
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Wow! I love potatoes! ",
+            "en_trans": "wow_uau,i_eu,love_amo,potatoes_batatas",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "final_p16.jpg",
+            "page_no": "17",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "uau_wow,eu_i,amo_love,batatas_potatoes",
+            "trans_text": "Uau! Eu amo batatas!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_17.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.58",
+                    "word": "wow",
+                    "start": "0"
+                },
+                {
+                    "end": "3.006",
+                    "word": "i",
+                    "start": "1.58"
+                },
+                {
+                    "end": "4.854",
+                    "word": "love",
+                    "start": "3.006"
+                },
+                {
+                    "end": "7.081",
+                    "word": "potatoes",
+                    "start": "4.854"
+                },
+                {
+                    "end": "8.66",
+                    "word": "wow",
+                    "start": "7.08"
+                },
+                {
+                    "end": "10.09",
+                    "word": "i",
+                    "start": "8.66"
+                },
+                {
+                    "end": "11.93",
+                    "word": "love",
+                    "start": "10.09"
+                },
+                {
+                    "end": "14.16",
+                    "word": "potatoes",
+                    "start": "11.93"
+                }
+            ],
+            "trans_vocab_audio": "PT_dictionary_17.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.405",
+                    "word": "uau",
+                    "start": "0"
+                },
+                {
+                    "end": "2.654",
+                    "word": "eu",
+                    "start": "1.405"
+                },
+                {
+                    "end": "3.954",
+                    "word": "amo",
+                    "start": "2.654"
+                },
+                {
+                    "end": "5.856",
+                    "word": "batatas",
+                    "start": "3.954"
+                },
+                {
+                    "end": "7.27",
+                    "word": "uau",
+                    "start": "5.86"
+                },
+                {
+                    "end": "8.51",
+                    "word": "eu",
+                    "start": "7.27"
+                },
+                {
+                    "end": "9.81",
+                    "word": "amo",
+                    "start": "8.51"
+                },
+                {
+                    "end": "11.72",
+                    "word": "batatas",
+                    "start": "9.81"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p16.mp3",
+            "nar_audio_trans": "PT_nar_37b1f51e-13b8-45a8-a50a-f192a005229c.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Uau!",
+                    "narrator": 0
+                },
+                {
+                    "word": "Eu",
+                    "narrator": 0.72
+                },
+                {
+                    "word": "amo",
+                    "narrator": 1.45
+                },
+                {
+                    "word": "batatas!",
+                    "narrator": 2.17
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Wow!",
+                    "narrator": 0
+                },
+                {
+                    "word": "I",
+                    "narrator": 1.03
+                },
+                {
+                    "word": "love",
+                    "narrator": 2.06
+                },
+                {
+                    "word": "potatoes!",
+                    "narrator": 3.1
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "What is this picture?",
+            "en_trans": "potato_batata,seed_semente,vine_videira,tree_árvore",
+            "en_headline_id": 1,
+            "trans_headline_id": 1,
+            "image": "Potato-POTATO-games.jpg",
+            "page_no": "18",
+            "page_type": "game-comprehension",
+            "page_type_id": 4,
+            "sw_name": "Comp-Vocab",
+            "skill": "read",
+            "trans_answer": "potato_batata",
+            "trans_en": "",
+            "trans_text": "O quê é essa figura?",
+            "en_headline_audio": "EN_headline_1.mp3",
+            "trans_headline_audio": "PT_headline_1.mp3",
+            "en_headline_text": "What is this picture?",
+            "trans_headline_text": "O que é essa imagem?",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_18.mp3",
+            "trans_vocab_audio": "PT_choice_18.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "2.032",
+                    "word": "potato",
+                    "start": "0"
+                },
+                {
+                    "end": "3.864",
+                    "word": "seed",
+                    "start": "2.032"
+                },
+                {
+                    "end": "5.644",
+                    "word": "vine",
+                    "start": "3.864"
+                },
+                {
+                    "end": "7.338",
+                    "word": "tree",
+                    "start": "5.644"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.666",
+                    "word": "batata",
+                    "start": "0"
+                },
+                {
+                    "end": "3.411",
+                    "word": "semente",
+                    "start": "1.666"
+                },
+                {
+                    "end": "4.999",
+                    "word": "videira",
+                    "start": "3.411"
+                },
+                {
+                    "end": "6.457",
+                    "word": "árvore",
+                    "start": "4.999"
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "What is this picture?",
+            "en_trans": "leaves_folhas,potato chips_batata chips,roots_raízes,vines_videiras",
+            "en_headline_id": 1,
+            "trans_headline_id": 1,
+            "image": "Potato-ROOTS-games.jpg",
+            "page_no": "19",
+            "page_type": "game-comprehension",
+            "page_type_id": 4,
+            "sw_name": "Comp-Vocab",
+            "skill": "read",
+            "trans_answer": "roots_raízes",
+            "trans_en": "",
+            "trans_text": "O quê é essa figura?",
+            "en_headline_audio": "EN_headline_1.mp3",
+            "trans_headline_audio": "PT_headline_1.mp3",
+            "en_headline_text": "What is this picture?",
+            "trans_headline_text": "O que é essa imagem?",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_19.mp3",
+            "trans_vocab_audio": "PT_choice_19.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.952",
+                    "word": "leaves",
+                    "start": "0"
+                },
+                {
+                    "end": "4.546",
+                    "word": "potato chips",
+                    "start": "1.952"
+                },
+                {
+                    "end": "6.394",
+                    "word": "roots",
+                    "start": "4.546"
+                },
+                {
+                    "end": "8.339",
+                    "word": "vines",
+                    "start": "6.394"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.745",
+                    "word": "folhas",
+                    "start": "0"
+                },
+                {
+                    "end": "4.143",
+                    "word": "batata chips",
+                    "start": "1.745"
+                },
+                {
+                    "end": "5.992",
+                    "word": "raízes",
+                    "start": "4.143"
+                },
+                {
+                    "end": "7.894",
+                    "word": "videiras",
+                    "start": "5.992"
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "What is this picture?",
+            "en_trans": "potato chips_batata chips,leaves_folhas,mashed potatoes_purê de batata,french fries_batatas fritas",
+            "en_headline_id": 1,
+            "trans_headline_id": 1,
+            "image": "Potato-FRENCH FRIES-games.jpg",
+            "page_no": "20",
+            "page_type": "game-comprehension",
+            "page_type_id": 4,
+            "sw_name": "Comp-Vocab",
+            "skill": "read",
+            "trans_answer": "french fries_batatas fritas",
+            "trans_en": "",
+            "trans_text": "O quê é essa figura?",
+            "en_headline_audio": "EN_headline_1.mp3",
+            "trans_headline_audio": "PT_headline_1.mp3",
+            "en_headline_text": "What is this picture?",
+            "trans_headline_text": "O que é essa imagem?",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_20.mp3",
+            "trans_vocab_audio": "PT_choice_20.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "2.594",
+                    "word": "potato chips",
+                    "start": "0"
+                },
+                {
+                    "end": "4.546",
+                    "word": "leaves",
+                    "start": "2.594"
+                },
+                {
+                    "end": "7.366",
+                    "word": "mashed potatoes",
+                    "start": "4.546"
+                },
+                {
+                    "end": "9.832",
+                    "word": "french fries",
+                    "start": "7.366"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "2.398",
+                    "word": "batata chips",
+                    "start": "0"
+                },
+                {
+                    "end": "4.143",
+                    "word": "folhas",
+                    "start": "2.398"
+                },
+                {
+                    "end": "6.514",
+                    "word": "purê de batata",
+                    "start": "4.143"
+                },
+                {
+                    "end": "9.121",
+                    "word": "batatas fritas",
+                    "start": "6.514"
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": "10",
+            "en_text": "What plant does a potato come from?",
+            "en_trans": "a tree_uma árvore,a bush_um arbusto,french fries_batatas fritas,a vine_uma videira",
+            "en_headline_id": 2,
+            "trans_headline_id": 2,
+            "image": "final_p02.jpg",
+            "page_no": "21",
+            "page_type": "game-comprehension",
+            "page_type_id": 5,
+            "sw_name": "Comp-Listen",
+            "skill": "read, listen",
+            "trans_answer": "a vine_uma videira",
+            "trans_en": "",
+            "trans_text": "De que planta vem uma batata?",
+            "en_headline_audio": "EN_headline_2.mp3",
+            "trans_headline_audio": "PT_headline_2.mp3",
+            "en_headline_text": "Click the picture. Listen to the question.",
+            "trans_headline_text": "Clique na imagem. Ouça à pergunta.",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_21.mp3",
+            "trans_vocab_audio": "PT_choice_21.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.956",
+                    "word": "a tree",
+                    "start": "0"
+                },
+                {
+                    "end": "3.916",
+                    "word": "a bush",
+                    "start": "1.956"
+                },
+                {
+                    "end": "6.382",
+                    "word": "french fries",
+                    "start": "3.916"
+                },
+                {
+                    "end": "8.3",
+                    "word": "a vine",
+                    "start": "6.382"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.849",
+                    "word": "uma árvore",
+                    "start": "0"
+                },
+                {
+                    "end": "3.646",
+                    "word": "um arbusto",
+                    "start": "1.849"
+                },
+                {
+                    "end": "6.253",
+                    "word": "batatas fritas",
+                    "start": "3.646"
+                },
+                {
+                    "end": "8.181",
+                    "word": "uma videira",
+                    "start": "6.253"
+                }
+            ],
+            "nar_audio_en": "WAP-listen-1-en.mp3",
+            "nar_audio_trans": "PT_nar_c521a691-1b2e-4cbf-8f7c-18dc4075b58d.mp3",
+            "nar_timecode_trans": null,
+            "nar_timecode_en": null
+        },
+        {
+            "assessment": "None",
+            "crop": "0 0",
+            "en_text": "What can you make with potatoes?",
+            "en_trans": "leaves_folhas,mashed potatoes_purê de batata,a bush_um arbusto,roots_raízes",
+            "en_headline_id": 2,
+            "trans_headline_id": 2,
+            "image": "Potato-mashpotato-games.jpg",
+            "page_no": "22",
+            "page_type": "game-comprehension",
+            "page_type_id": 5,
+            "sw_name": "Comp-Listen",
+            "skill": "read, listen",
+            "trans_answer": "mashed potatoes_purê de batata",
+            "trans_en": "",
+            "trans_text": "O que você pode fazer com batatas?",
+            "en_headline_audio": "EN_headline_2.mp3",
+            "trans_headline_audio": "PT_headline_2.mp3",
+            "en_headline_text": "Click the picture. Listen to the question.",
+            "trans_headline_text": "Clique na imagem. Ouça à pergunta.",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_22.mp3",
+            "trans_vocab_audio": "PT_choice_22.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.952",
+                    "word": "leaves",
+                    "start": "0"
+                },
+                {
+                    "end": "4.772",
+                    "word": "mashed potatoes",
+                    "start": "1.952"
+                },
+                {
+                    "end": "6.731",
+                    "word": "a bush",
+                    "start": "4.772"
+                },
+                {
+                    "end": "8.579",
+                    "word": "roots",
+                    "start": "6.731"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.745",
+                    "word": "folhas",
+                    "start": "0"
+                },
+                {
+                    "end": "4.117",
+                    "word": "purê de batata",
+                    "start": "1.745"
+                },
+                {
+                    "end": "5.914",
+                    "word": "um arbusto",
+                    "start": "4.117"
+                },
+                {
+                    "end": "7.763",
+                    "word": "raízes",
+                    "start": "5.914"
+                }
+            ],
+            "nar_audio_en": "WAP-listen-2-en.mp3",
+            "nar_audio_trans": "PT_nar_77b45c72-df9e-4b41-904f-abd0d825c363.mp3",
+            "nar_timecode_trans": null,
+            "nar_timecode_en": null
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "First, that potato is a **.",
+            "en_trans": "leaf_folha,seed_semente,vine_videira,bush_arbusto",
+            "en_headline_id": 3,
+            "trans_headline_id": 3,
+            "image": "Potato-SEED-games.jpg",
+            "page_no": "23",
+            "page_type": "game-sentence",
+            "page_type_id": 6,
+            "sw_name": "Comp-Read",
+            "skill": "read, listen",
+            "trans_answer": "seed_semente",
+            "trans_en": "",
+            "trans_text": "Primeiro, essa batata é uma **.",
+            "en_headline_audio": "EN_headline_3.mp3",
+            "trans_headline_audio": "PT_headline_3.mp3",
+            "en_headline_text": "Complete the sentence!",
+            "trans_headline_text": "Complete a frase!",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_23.mp3",
+            "trans_vocab_audio": "PT_choice_23.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.74",
+                    "word": "leaf",
+                    "start": "0"
+                },
+                {
+                    "end": "3.572",
+                    "word": "seed",
+                    "start": "1.74"
+                },
+                {
+                    "end": "5.352",
+                    "word": "vine",
+                    "start": "3.572"
+                },
+                {
+                    "end": "7.147",
+                    "word": "bush",
+                    "start": "5.352"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.51",
+                    "word": "folha",
+                    "start": "0"
+                },
+                {
+                    "end": "3.255",
+                    "word": "semente",
+                    "start": "1.51"
+                },
+                {
+                    "end": "4.843",
+                    "word": "videira",
+                    "start": "3.255"
+                },
+                {
+                    "end": "6.509",
+                    "word": "arbusto",
+                    "start": "4.843"
+                }
+            ],
+            "nar_audio_en": "WAP-sentence-1-en.mp3",
+            "nar_audio_trans": "PT_nar_752c095c-151d-41fe-a981-1db9ab57b2de.mp3",
+            "nar_timecode_trans": null,
+            "nar_timecode_en": null
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "Does it grow under the **? Yes!",
+            "en_trans": "bush_arbusto,leaves_folhas,tree_árvore,ground_solo",
+            "en_headline_id": 3,
+            "trans_headline_id": 3,
+            "image": "Potato-GROUND-games.jpg",
+            "page_no": "24",
+            "page_type": "game-sentence",
+            "page_type_id": 6,
+            "sw_name": "Comp-Read",
+            "skill": "read, listen",
+            "trans_answer": "ground_solo",
+            "trans_en": "",
+            "trans_text": "Ela cresce sob o **? Sim!",
+            "en_headline_audio": "EN_headline_3.mp3",
+            "trans_headline_audio": "PT_headline_3.mp3",
+            "en_headline_text": "Complete the sentence!",
+            "trans_headline_text": "Complete a frase!",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_24.mp3",
+            "trans_vocab_audio": "PT_choice_24.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.796",
+                    "word": "bush",
+                    "start": "0"
+                },
+                {
+                    "end": "3.748",
+                    "word": "leaves",
+                    "start": "1.796"
+                },
+                {
+                    "end": "5.442",
+                    "word": "tree",
+                    "start": "3.748"
+                },
+                {
+                    "end": "7.263",
+                    "word": "ground",
+                    "start": "5.442"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.666",
+                    "word": "arbusto",
+                    "start": "0"
+                },
+                {
+                    "end": "3.411",
+                    "word": "folhas",
+                    "start": "1.666"
+                },
+                {
+                    "end": "4.869",
+                    "word": "árvore",
+                    "start": "3.411"
+                },
+                {
+                    "end": "6.3",
+                    "word": "solo",
+                    "start": "4.869"
+                }
+            ],
+            "nar_audio_en": "WAP-sentence-2-en.mp3",
+            "nar_audio_trans": "PT_nar_a7796568-9fe7-409e-b646-84573869c97c.mp3",
+            "nar_timecode_trans": null,
+            "nar_timecode_en": null
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "Does it grow on a **? Yes!",
+            "en_trans": "vine_videira,bush_arbusto,tree_árvore,seed_semente",
+            "en_headline_id": 3,
+            "trans_headline_id": 3,
+            "image": "Potato-VINE-games.jpg",
+            "page_no": "25",
+            "page_type": "game-sentence",
+            "page_type_id": 6,
+            "sw_name": "Comp-Read",
+            "skill": "read, listen",
+            "trans_answer": "vine_videira",
+            "trans_en": "",
+            "trans_text": "Cresce em **? Sim!",
+            "en_headline_audio": "EN_headline_3.mp3",
+            "trans_headline_audio": "PT_headline_3.mp3",
+            "en_headline_text": "Complete the sentence!",
+            "trans_headline_text": "Complete a frase!",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_25.mp3",
+            "trans_vocab_audio": "PT_choice_25.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.78",
+                    "word": "vine",
+                    "start": "0"
+                },
+                {
+                    "end": "3.576",
+                    "word": "bush",
+                    "start": "1.78"
+                },
+                {
+                    "end": "5.27",
+                    "word": "tree",
+                    "start": "3.576"
+                },
+                {
+                    "end": "7.101",
+                    "word": "seed",
+                    "start": "5.27"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.588",
+                    "word": "videira",
+                    "start": "0"
+                },
+                {
+                    "end": "3.255",
+                    "word": "arbusto",
+                    "start": "1.588"
+                },
+                {
+                    "end": "4.712",
+                    "word": "árvore",
+                    "start": "3.255"
+                },
+                {
+                    "end": "6.457",
+                    "word": "semente",
+                    "start": "4.712"
+                }
+            ],
+            "nar_audio_en": "WAP-sentence-3-en.mp3",
+            "nar_audio_trans": "PT_nar_356957e0-e7f1-440b-81d4-d80dcb82d245.mp3",
+            "nar_timecode_trans": null,
+            "nar_timecode_en": null
+        },
+        {
+            "assessment": "RECALL",
+            "crop": "0 15,0 15,0 15,0 15",
+            "en_text": "Retell the story!",
+            "en_trans": "",
+            "en_headline_id": 4,
+            "trans_headline_id": 4,
+            "image": "final_p08.jpg,final_p09.jpg,final_p11.jpg,final_p14.jpg",
+            "page_no": "26",
+            "page_type": "game-comprehension",
+            "page_type_id": 7,
+            "sw_name": "Speak-Retell",
+            "skill": "read,speak",
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "Reconte a história!",
+            "en_headline_audio": "EN_headline_4.mp3",
+            "trans_headline_audio": "PT_headline_4.mp3",
+            "en_headline_text": "Retell the story!",
+            "trans_headline_text": "Reconte a história.",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null
+        },
+        {
+            "assessment": "READ_ALOUD",
+            "crop": null,
+            "en_text": "||\t\tWhere does that potato come from?||\t\tDoes it grow on a tree? No!  Does it grow on a bush?  No!||\t\tDoes it grow on a vine? Yes!||\t\tFirst, that potato is a seed.  Then, it grows roots.||\t\tThen it grows leaves. Every day the potato grows bigger.||\t\tFinally, it is time to dig it up.||\t\tSo, what do you do with a potato? Eat it!||  ",
+            "en_trans": "",
+            "en_headline_id": 6,
+            "trans_headline_id": 6,
+            "image": null,
+            "page_no": "27",
+            "page_type": "game-comprehension",
+            "page_type_id": 8,
+            "sw_name": "Speak-Read aloud",
+            "skill": "read,speak",
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "|| De onde vem essa batata? || Ele cresce em uma árvore? Não! Cresce em um arbusto? Não! || Cresce em uma videira? Sim! || Primeiro, essa batata é uma semente. Então, ela cria raízes. || Depois, ela cria folhas. A cada dia a batata cresce. || Finalmente, é hora de desenterrá-la. || Então, o que você faz com uma batata? Coma-a! ||",
+            "en_headline_audio": "EN_headline_6.mp3",
+            "trans_headline_audio": "PT_headline_6.mp3",
+            "en_headline_text": "Read out loud!",
+            "trans_headline_text": "Leia em voz alta!",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null
+        },
+        {
+            "assessment": "DEPTH_OF_KNOWLEDGE",
+            "crop": "10",
+            "en_text": "Where do potatoes grow?",
+            "en_trans": "",
+            "en_headline_id": 7,
+            "trans_headline_id": 7,
+            "image": "final_p06.jpg",
+            "page_no": "28",
+            "page_type": "game-comprehension",
+            "page_type_id": 9,
+            "sw_name": "Speak-Depth of Knowledge",
+            "skill": "read,speak",
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "Onde as batatas crescem?",
+            "en_headline_audio": "EN_headline_7.mp3",
+            "trans_headline_audio": "PT_headline_7.mp3",
+            "en_headline_text": "Record your answer.",
+            "trans_headline_text": "Grave sua resposta.",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "nar_audio_en": "WAP-speak-3-en.mp3",
+            "nar_audio_trans": "PT_qn_73118fa8-b31f-441a-9bed-b3a0f38a9421.mp3"
+        },
+        {
+            "assessment": "RECOUNT",
+            "crop": "10",
+            "en_text": "Write a sentence about this picture.",
+            "en_trans": "",
+            "en_headline_id": 8,
+            "trans_headline_id": 8,
+            "image": "final_p06.jpg",
+            "page_no": "29",
+            "page_type": "game-comprehension",
+            "page_type_id": 10,
+            "sw_name": "Write-Recount",
+            "skill": "write",
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "Escreva uma frase sobre esta imagem.",
+            "en_headline_audio": "EN_headline_8.mp3",
+            "trans_headline_audio": "PT_headline_8.mp3",
+            "en_headline_text": "Write a sentence about this picture.",
+            "trans_headline_text": "Escreva uma frase sobre essa imagem.",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null
+        },
+        {
+            "assessment": "INFERENCE",
+            "crop": "10",
+            "en_text": "When is it time to dig up a potato?",
+            "en_trans": "",
+            "en_headline_id": 9,
+            "trans_headline_id": 9,
+            "image": "final_p12.jpg",
+            "page_no": "30",
+            "page_type": "game-comprehension",
+            "page_type_id": 11,
+            "sw_name": "Write-Inference",
+            "skill": "read,write,listen",
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "Quando é hora de desenterrar uma batata?",
+            "en_headline_audio": "EN_headline_9.mp3",
+            "trans_headline_audio": "PT_headline_9.mp3",
+            "en_headline_text": "Write  your answer.",
+            "trans_headline_text": "Escreva sua resposta.",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "nar_audio_en": "WAP-write-2-en.mp3",
+            "nar_audio_trans": "PT_qn_58b1642f-3f2b-46df-9249-b06165b06001.mp3"
+        },
+        {
+            "assessment": "OPINION",
+            "crop": "10",
+            "en_text": "What did you like about the story?",
+            "en_trans": "",
+            "en_headline_id": 10,
+            "trans_headline_id": 10,
+            "image": "Potato-Title.jpg",
+            "page_no": "31",
+            "page_type": "game-comprehension",
+            "page_type_id": 12,
+            "sw_name": "Write-Opinion",
+            "skill": "write",
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "O que você gostou na história?",
+            "en_headline_audio": "EN_headline_10.mp3",
+            "trans_headline_audio": "PT_headline_10.mp3",
+            "en_headline_text": "Write  your answer.",
+            "trans_headline_text": "Escreva sua resposta.",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "nar_audio_en": "WhatDidYouLike-EN.mp3",
+            "nar_audio_trans": "PT_qn_5000df12-94c0-47a5-893b-f98c2db619c8.mp3"
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "Match the words",
+            "en_trans": "the potato_a batata,the vine_a videira,the root_a raiz,the leaf_a folha,the ground_o solo,the seed_a semente",
+            "en_headline_id": 11,
+            "trans_headline_id": 11,
+            "image": null,
+            "page_no": "32",
+            "page_type": "game-words",
+            "page_type_id": 13,
+            "sw_name": "Match the Words",
+            "skill": null,
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "Combinar as palavras",
+            "en_headline_audio": "EN_headline_11.mp3",
+            "trans_headline_audio": "PT_headline_11.mp3",
+            "en_headline_text": "Match the words!",
+            "trans_headline_text": "Conecte as palavras!",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "Cynthia Harrison Barbera||Mafe Pulido Duarte||Stephanie Lin",
+            "en_trans": "",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "Potato-Title.jpg",
+            "page_no": "33",
+            "page_type": "credits",
+            "page_type_id": 14,
+            "sw_name": "Credits",
+            "skill": null,
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": [
+                "Written by:Cynthia Harrison Barbera",
+                "Translated by:Mafe Pulido Duarte",
+                "Illustrated by:Stephanie Lin"
+            ],
+            "credit_data_trans": [
+                "Escrito por:Cynthia Harrison Barbera",
+                "Traduzido por:Mafe Pulido Duarte",
+                "Ilustrado por:Stephanie Lin"
+            ],
+            "book_name": "WowAPotato"
+        }
+    ]
+}

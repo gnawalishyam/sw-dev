@@ -1,0 +1,4065 @@
+{
+    "data": [
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "Wow! A Potato!",
+            "en_trans": "",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "thumbnail.jpg",
+            "page_no": "0",
+            "page_type": "meta",
+            "page_type_id": 1,
+            "sw_name": "Thumbnail",
+            "skill": null,
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "Ồ! Khoai tây!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Wow! A Potato! ",
+            "en_trans": "wow_ồ,a_một,potato_khoai tây",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "Potato-Title.jpg",
+            "page_no": "1",
+            "page_type": "title",
+            "page_type_id": 3,
+            "sw_name": "Title",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "ồ_wow,khoai tây_potato",
+            "trans_text": "Ồ! Khoai tây!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_1.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.58",
+                    "word": "wow",
+                    "start": "0"
+                },
+                {
+                    "end": "2.974",
+                    "word": "a",
+                    "start": "1.58"
+                },
+                {
+                    "end": "5.006",
+                    "word": "potato",
+                    "start": "2.974"
+                },
+                {
+                    "end": "6.59",
+                    "word": "wow",
+                    "start": "5.01"
+                },
+                {
+                    "end": "8.62",
+                    "word": "potato",
+                    "start": "6.59"
+                }
+            ],
+            "trans_vocab_audio": "VI_dictionary_1.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.492",
+                    "word": "ồ",
+                    "start": "0"
+                },
+                {
+                    "end": "3.464",
+                    "word": "khoai tây",
+                    "start": "1.492"
+                },
+                {
+                    "end": "4.95",
+                    "word": "ồ",
+                    "start": "3.46"
+                },
+                {
+                    "end": "6.3",
+                    "word": "một",
+                    "start": "4.95"
+                },
+                {
+                    "end": "8.27",
+                    "word": "khoai tây",
+                    "start": "6.3"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-Title.mp3",
+            "nar_audio_trans": "VI_nar_8561ce08-ae3b-4624-9aaf-8da43d5c7a04.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Ồ!",
+                    "narrator": 0
+                },
+                {
+                    "word": "Khoai tây!",
+                    "narrator": 0.74
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Wow!",
+                    "narrator": 0
+                },
+                {
+                    "word": "A",
+                    "narrator": 1.03
+                },
+                {
+                    "word": "Potato!",
+                    "narrator": 2.05
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Wow! A potato! ",
+            "en_trans": "wow_ồ,a_một,potato_khoai tây",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p01.jpg",
+            "page_no": "2",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "ồ_wow,khoai tây_potato",
+            "trans_text": "Ồ! Khoai tây!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_2.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.58",
+                    "word": "wow",
+                    "start": "0"
+                },
+                {
+                    "end": "2.974",
+                    "word": "a",
+                    "start": "1.58"
+                },
+                {
+                    "end": "5.006",
+                    "word": "potato",
+                    "start": "2.974"
+                },
+                {
+                    "end": "6.59",
+                    "word": "wow",
+                    "start": "5.01"
+                },
+                {
+                    "end": "8.62",
+                    "word": "potato",
+                    "start": "6.59"
+                }
+            ],
+            "trans_vocab_audio": "VI_dictionary_2.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.492",
+                    "word": "ồ",
+                    "start": "0"
+                },
+                {
+                    "end": "3.464",
+                    "word": "khoai tây",
+                    "start": "1.492"
+                },
+                {
+                    "end": "4.95",
+                    "word": "ồ",
+                    "start": "3.46"
+                },
+                {
+                    "end": "6.3",
+                    "word": "một",
+                    "start": "4.95"
+                },
+                {
+                    "end": "8.27",
+                    "word": "khoai tây",
+                    "start": "6.3"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p1.mp3",
+            "nar_audio_trans": "VI_nar_4c35e75e-9825-4ef7-b4a6-21d314fb216b.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Ồ!",
+                    "narrator": 0
+                },
+                {
+                    "word": "Khoai tây!",
+                    "narrator": 0.74
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Wow!",
+                    "narrator": 0
+                },
+                {
+                    "word": "A",
+                    "narrator": 0.9
+                },
+                {
+                    "word": "potato!",
+                    "narrator": 1.79
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Where does that potato come from? ",
+            "en_trans": "where does_ở đâu,that_đó,potato_khoai tây,come_đến,from_từ",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p02.jpg",
+            "page_no": "3",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "củ khoai tây_potato,đó_that,đến_come,từ_come,đâu vậy_where",
+            "trans_text": "Củ khoai tây đó đến từ đâu vậy?",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_3.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "2.168",
+                    "word": "where does",
+                    "start": "0"
+                },
+                {
+                    "end": "3.888",
+                    "word": "that",
+                    "start": "2.168"
+                },
+                {
+                    "end": "5.92",
+                    "word": "potato",
+                    "start": "3.888"
+                },
+                {
+                    "end": "7.572",
+                    "word": "come",
+                    "start": "5.92"
+                },
+                {
+                    "end": "9.259",
+                    "word": "from",
+                    "start": "7.572"
+                },
+                {
+                    "end": "11.29",
+                    "word": "potato",
+                    "start": "9.26"
+                },
+                {
+                    "end": "13.01",
+                    "word": "that",
+                    "start": "11.29"
+                },
+                {
+                    "end": "14.66",
+                    "word": "come",
+                    "start": "13.01"
+                },
+                {
+                    "end": "16.32",
+                    "word": "come",
+                    "start": "14.66"
+                },
+                {
+                    "end": "18.01",
+                    "word": "where",
+                    "start": "16.32"
+                }
+            ],
+            "trans_vocab_audio": "VI_dictionary_3.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "2.26",
+                    "word": "củ khoai tây",
+                    "start": "0"
+                },
+                {
+                    "end": "3.992",
+                    "word": "đó",
+                    "start": "2.26"
+                },
+                {
+                    "end": "5.604",
+                    "word": "đến",
+                    "start": "3.992"
+                },
+                {
+                    "end": "7.12",
+                    "word": "từ",
+                    "start": "5.604"
+                },
+                {
+                    "end": "8.995",
+                    "word": "đâu vậy",
+                    "start": "7.12"
+                },
+                {
+                    "end": "10.76",
+                    "word": "ở đâu",
+                    "start": "9.0"
+                },
+                {
+                    "end": "12.49",
+                    "word": "đó",
+                    "start": "10.76"
+                },
+                {
+                    "end": "14.46",
+                    "word": "khoai tây",
+                    "start": "12.49"
+                },
+                {
+                    "end": "16.07",
+                    "word": "đến",
+                    "start": "14.46"
+                },
+                {
+                    "end": "17.61",
+                    "word": "từ",
+                    "start": "16.07"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p2.mp3",
+            "nar_audio_trans": "VI_nar_653d9153-b88a-4116-869d-3410a192af0a.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Củ khoai tây",
+                    "narrator": 0
+                },
+                {
+                    "word": "đó",
+                    "narrator": 1.2
+                },
+                {
+                    "word": "đến",
+                    "narrator": 1.6
+                },
+                {
+                    "word": "từ",
+                    "narrator": 2.0
+                },
+                {
+                    "word": "đâu vậy?",
+                    "narrator": 2.39
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Where does",
+                    "narrator": 0
+                },
+                {
+                    "word": "that",
+                    "narrator": 1.0
+                },
+                {
+                    "word": "potato",
+                    "narrator": 1.5
+                },
+                {
+                    "word": "come",
+                    "narrator": 2.0
+                },
+                {
+                    "word": "from?",
+                    "narrator": 2.5
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Does it grow on a tree? No! ",
+            "en_trans": "does_phải không,it_nó,grow_mọc,on_trên,a_một,tree_cây,no_không",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p03.jpg",
+            "page_no": "4",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "nó_ít,mọc_grow,ở trên_on,một_a,cái cây_tree,phải không_does,không đâu_no",
+            "trans_text": "Nó mọc ở trên một cái cây phải không? Không đâu!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_4.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.747",
+                    "word": "does",
+                    "start": "0"
+                },
+                {
+                    "end": "3.251",
+                    "word": "it",
+                    "start": "1.747"
+                },
+                {
+                    "end": "5.037",
+                    "word": "grow",
+                    "start": "3.251"
+                },
+                {
+                    "end": "6.62",
+                    "word": "on",
+                    "start": "5.037"
+                },
+                {
+                    "end": "8.014",
+                    "word": "a",
+                    "start": "6.62"
+                },
+                {
+                    "end": "9.708",
+                    "word": "tree",
+                    "start": "8.014"
+                },
+                {
+                    "end": "11.36",
+                    "word": "no",
+                    "start": "9.708"
+                },
+                {
+                    "end": "12.86",
+                    "word": "ít",
+                    "start": "11.36"
+                },
+                {
+                    "end": "14.65",
+                    "word": "grow",
+                    "start": "12.86"
+                },
+                {
+                    "end": "16.23",
+                    "word": "on",
+                    "start": "14.65"
+                },
+                {
+                    "end": "17.63",
+                    "word": "a",
+                    "start": "16.23"
+                },
+                {
+                    "end": "19.32",
+                    "word": "tree",
+                    "start": "17.63"
+                },
+                {
+                    "end": "21.07",
+                    "word": "does",
+                    "start": "19.32"
+                },
+                {
+                    "end": "22.72",
+                    "word": "no",
+                    "start": "21.07"
+                }
+            ],
+            "trans_vocab_audio": "VI_dictionary_4.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.756",
+                    "word": "nó",
+                    "start": "0"
+                },
+                {
+                    "end": "3.104",
+                    "word": "mọc",
+                    "start": "1.756"
+                },
+                {
+                    "end": "4.812",
+                    "word": "ở trên",
+                    "start": "3.104"
+                },
+                {
+                    "end": "6.16",
+                    "word": "một",
+                    "start": "4.812"
+                },
+                {
+                    "end": "8.011",
+                    "word": "cái cây",
+                    "start": "6.16"
+                },
+                {
+                    "end": "9.935",
+                    "word": "phải không",
+                    "start": "8.011"
+                },
+                {
+                    "end": "11.835",
+                    "word": "không đâu",
+                    "start": "9.935"
+                },
+                {
+                    "end": "13.76",
+                    "word": "phải không",
+                    "start": "11.84"
+                },
+                {
+                    "end": "15.5",
+                    "word": "nó",
+                    "start": "13.76"
+                },
+                {
+                    "end": "16.84",
+                    "word": "mọc",
+                    "start": "15.5"
+                },
+                {
+                    "end": "18.38",
+                    "word": "trên",
+                    "start": "16.84"
+                },
+                {
+                    "end": "19.73",
+                    "word": "một",
+                    "start": "18.38"
+                },
+                {
+                    "end": "21.34",
+                    "word": "cây",
+                    "start": "19.73"
+                },
+                {
+                    "end": "22.98",
+                    "word": "không",
+                    "start": "21.34"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p3.mp3",
+            "nar_audio_trans": "VI_nar_9917cc1f-a135-40d2-8c3e-dc5f1cd64563.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Nó",
+                    "narrator": 0
+                },
+                {
+                    "word": "mọc",
+                    "narrator": 0.41
+                },
+                {
+                    "word": "ở trên",
+                    "narrator": 0.81
+                },
+                {
+                    "word": "một",
+                    "narrator": 1.62
+                },
+                {
+                    "word": "cái cây",
+                    "narrator": 2.03
+                },
+                {
+                    "word": "phải không?",
+                    "narrator": 2.84
+                },
+                {
+                    "word": "không? đâu!",
+                    "narrator": 3.65
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Does",
+                    "narrator": 0
+                },
+                {
+                    "word": "it",
+                    "narrator": 0.56
+                },
+                {
+                    "word": "grow",
+                    "narrator": 1.12
+                },
+                {
+                    "word": "on",
+                    "narrator": 1.68
+                },
+                {
+                    "word": "a",
+                    "narrator": 2.24
+                },
+                {
+                    "word": "tree?",
+                    "narrator": 2.8
+                },
+                {
+                    "word": "No!",
+                    "narrator": 3.36
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Does it grow on a bush? No! ",
+            "en_trans": "does_có phải,it_nó,grow_mọc,on_trên,a_một,bush_bụi cây,no_không",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p04.jpg",
+            "page_no": "5",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "có phải_does,nó_it,mọc_grow,ở trên_on,một_a,bụi cây_bush,không_no,không đâu_no",
+            "trans_text": "Có phải nó mọc ở trên một bụi cây không? Không đâu!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_5.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.747",
+                    "word": "does",
+                    "start": "0"
+                },
+                {
+                    "end": "3.251",
+                    "word": "it",
+                    "start": "1.747"
+                },
+                {
+                    "end": "5.037",
+                    "word": "grow",
+                    "start": "3.251"
+                },
+                {
+                    "end": "6.62",
+                    "word": "on",
+                    "start": "5.037"
+                },
+                {
+                    "end": "8.014",
+                    "word": "a",
+                    "start": "6.62"
+                },
+                {
+                    "end": "9.81",
+                    "word": "bush",
+                    "start": "8.014"
+                },
+                {
+                    "end": "11.462",
+                    "word": "no",
+                    "start": "9.81"
+                },
+                {
+                    "end": "13.21",
+                    "word": "does",
+                    "start": "11.46"
+                },
+                {
+                    "end": "14.71",
+                    "word": "it",
+                    "start": "13.21"
+                },
+                {
+                    "end": "16.5",
+                    "word": "grow",
+                    "start": "14.71"
+                },
+                {
+                    "end": "18.08",
+                    "word": "on",
+                    "start": "16.5"
+                },
+                {
+                    "end": "19.47",
+                    "word": "a",
+                    "start": "18.08"
+                },
+                {
+                    "end": "21.27",
+                    "word": "bush",
+                    "start": "19.47"
+                },
+                {
+                    "end": "22.92",
+                    "word": "no",
+                    "start": "21.27"
+                },
+                {
+                    "end": "24.57",
+                    "word": "no",
+                    "start": "22.92"
+                }
+            ],
+            "trans_vocab_audio": "VI_dictionary_5.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.828",
+                    "word": "có phải",
+                    "start": "0"
+                },
+                {
+                    "end": "3.56",
+                    "word": "nó",
+                    "start": "1.828"
+                },
+                {
+                    "end": "4.908",
+                    "word": "mọc",
+                    "start": "3.56"
+                },
+                {
+                    "end": "6.615",
+                    "word": "ở trên",
+                    "start": "4.908"
+                },
+                {
+                    "end": "7.963",
+                    "word": "một",
+                    "start": "6.615"
+                },
+                {
+                    "end": "9.887",
+                    "word": "bụi cây",
+                    "start": "7.963"
+                },
+                {
+                    "end": "11.523",
+                    "word": "không",
+                    "start": "9.887"
+                },
+                {
+                    "end": "13.423",
+                    "word": "không đâu",
+                    "start": "11.523"
+                },
+                {
+                    "end": "15.25",
+                    "word": "có phải",
+                    "start": "13.42"
+                },
+                {
+                    "end": "16.98",
+                    "word": "nó",
+                    "start": "15.25"
+                },
+                {
+                    "end": "18.33",
+                    "word": "mọc",
+                    "start": "16.98"
+                },
+                {
+                    "end": "19.87",
+                    "word": "trên",
+                    "start": "18.33"
+                },
+                {
+                    "end": "21.21",
+                    "word": "một",
+                    "start": "19.87"
+                },
+                {
+                    "end": "23.14",
+                    "word": "bụi cây",
+                    "start": "21.21"
+                },
+                {
+                    "end": "24.77",
+                    "word": "không",
+                    "start": "23.14"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p4.mp3",
+            "nar_audio_trans": "VI_nar_e2574cb3-93f6-440c-a766-5ee89476f972.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Có phải",
+                    "narrator": 0
+                },
+                {
+                    "word": "nó",
+                    "narrator": 0.76
+                },
+                {
+                    "word": "mọc",
+                    "narrator": 1.15
+                },
+                {
+                    "word": "ở trên",
+                    "narrator": 1.53
+                },
+                {
+                    "word": "một",
+                    "narrator": 2.29
+                },
+                {
+                    "word": "bụi cây",
+                    "narrator": 2.67
+                },
+                {
+                    "word": "không?",
+                    "narrator": 3.44
+                },
+                {
+                    "word": "không? đâu!",
+                    "narrator": 3.82
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Does",
+                    "narrator": 0
+                },
+                {
+                    "word": "it",
+                    "narrator": 0.59
+                },
+                {
+                    "word": "grow",
+                    "narrator": 1.18
+                },
+                {
+                    "word": "on",
+                    "narrator": 1.77
+                },
+                {
+                    "word": "a",
+                    "narrator": 2.36
+                },
+                {
+                    "word": "bush?",
+                    "narrator": 2.95
+                },
+                {
+                    "word": "No!",
+                    "narrator": 3.54
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Does it grow on a vine? Yes! ",
+            "en_trans": "does_có phải,it_nó,grow_mọc,on_trên,a_một,vine_dây leo,yes_đúng",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p05.jpg",
+            "page_no": "6",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "có phải_does,nó_it,mọc_grow,ở trên_on,một_a,cây leo_vine,không_no,đúng rồi_yes",
+            "trans_text": "Có phải nó mọc ở trên một cây leo không? Đúng rồi!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_6.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.747",
+                    "word": "does",
+                    "start": "0"
+                },
+                {
+                    "end": "3.251",
+                    "word": "it",
+                    "start": "1.747"
+                },
+                {
+                    "end": "5.037",
+                    "word": "grow",
+                    "start": "3.251"
+                },
+                {
+                    "end": "6.62",
+                    "word": "on",
+                    "start": "5.037"
+                },
+                {
+                    "end": "8.014",
+                    "word": "a",
+                    "start": "6.62"
+                },
+                {
+                    "end": "9.794",
+                    "word": "vine",
+                    "start": "8.014"
+                },
+                {
+                    "end": "11.592",
+                    "word": "yes",
+                    "start": "9.794"
+                },
+                {
+                    "end": "13.34",
+                    "word": "does",
+                    "start": "11.59"
+                },
+                {
+                    "end": "14.84",
+                    "word": "it",
+                    "start": "13.34"
+                },
+                {
+                    "end": "16.63",
+                    "word": "grow",
+                    "start": "14.84"
+                },
+                {
+                    "end": "18.21",
+                    "word": "on",
+                    "start": "16.63"
+                },
+                {
+                    "end": "19.6",
+                    "word": "a",
+                    "start": "18.21"
+                },
+                {
+                    "end": "21.38",
+                    "word": "vine",
+                    "start": "19.6"
+                },
+                {
+                    "end": "23.04",
+                    "word": "no",
+                    "start": "21.38"
+                },
+                {
+                    "end": "24.83",
+                    "word": "yes",
+                    "start": "23.04"
+                }
+            ],
+            "trans_vocab_audio": "VI_dictionary_6.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.828",
+                    "word": "có phải",
+                    "start": "0"
+                },
+                {
+                    "end": "3.56",
+                    "word": "nó",
+                    "start": "1.828"
+                },
+                {
+                    "end": "4.908",
+                    "word": "mọc",
+                    "start": "3.56"
+                },
+                {
+                    "end": "6.615",
+                    "word": "ở trên",
+                    "start": "4.908"
+                },
+                {
+                    "end": "7.963",
+                    "word": "một",
+                    "start": "6.615"
+                },
+                {
+                    "end": "9.719",
+                    "word": "cây leo",
+                    "start": "7.963"
+                },
+                {
+                    "end": "11.355",
+                    "word": "không",
+                    "start": "9.719"
+                },
+                {
+                    "end": "13.447",
+                    "word": "đúng rồi",
+                    "start": "11.355"
+                },
+                {
+                    "end": "15.28",
+                    "word": "có phải",
+                    "start": "13.45"
+                },
+                {
+                    "end": "17.01",
+                    "word": "nó",
+                    "start": "15.28"
+                },
+                {
+                    "end": "18.36",
+                    "word": "mọc",
+                    "start": "17.01"
+                },
+                {
+                    "end": "19.9",
+                    "word": "trên",
+                    "start": "18.36"
+                },
+                {
+                    "end": "21.24",
+                    "word": "một",
+                    "start": "19.9"
+                },
+                {
+                    "end": "23.12",
+                    "word": "dây leo",
+                    "start": "21.24"
+                },
+                {
+                    "end": "24.71",
+                    "word": "đúng",
+                    "start": "23.12"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p5.mp3",
+            "nar_audio_trans": "VI_nar_6a20c35f-d522-47ba-8a8f-f750bd0ed142.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Có phải",
+                    "narrator": 0
+                },
+                {
+                    "word": "nó",
+                    "narrator": 0.79
+                },
+                {
+                    "word": "mọc",
+                    "narrator": 1.18
+                },
+                {
+                    "word": "ở trên",
+                    "narrator": 1.58
+                },
+                {
+                    "word": "một",
+                    "narrator": 2.36
+                },
+                {
+                    "word": "cây leo",
+                    "narrator": 2.76
+                },
+                {
+                    "word": "không?",
+                    "narrator": 3.55
+                },
+                {
+                    "word": "Đúng rồi!",
+                    "narrator": 3.94
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Does",
+                    "narrator": 0
+                },
+                {
+                    "word": "it",
+                    "narrator": 0.59
+                },
+                {
+                    "word": "grow",
+                    "narrator": 1.17
+                },
+                {
+                    "word": "on",
+                    "narrator": 1.76
+                },
+                {
+                    "word": "a",
+                    "narrator": 2.34
+                },
+                {
+                    "word": "vine?",
+                    "narrator": 2.93
+                },
+                {
+                    "word": "Yes!",
+                    "narrator": 3.52
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Does it grow under the ground? Yes! ",
+            "en_trans": "does_có phải,it_nó,grow_mọc,under_dưới,the ground_lòng đất,yes_đúng",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p06.jpg",
+            "page_no": "7",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "có phải_does,nó_it,mọc_grow,ở dưới_under,lòng đất_the ground,không_no,đúng rồi_yes",
+            "trans_text": "Có phải nó mọc ở dưới lòng đất không? Đúng rồi!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_7.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.747",
+                    "word": "does",
+                    "start": "0"
+                },
+                {
+                    "end": "3.251",
+                    "word": "it",
+                    "start": "1.747"
+                },
+                {
+                    "end": "5.037",
+                    "word": "grow",
+                    "start": "3.251"
+                },
+                {
+                    "end": "6.73",
+                    "word": "under",
+                    "start": "5.037"
+                },
+                {
+                    "end": "8.732",
+                    "word": "the ground",
+                    "start": "6.73"
+                },
+                {
+                    "end": "10.53",
+                    "word": "yes",
+                    "start": "8.732"
+                },
+                {
+                    "end": "12.28",
+                    "word": "does",
+                    "start": "10.53"
+                },
+                {
+                    "end": "13.78",
+                    "word": "it",
+                    "start": "12.28"
+                },
+                {
+                    "end": "15.57",
+                    "word": "grow",
+                    "start": "13.78"
+                },
+                {
+                    "end": "17.26",
+                    "word": "under",
+                    "start": "15.57"
+                },
+                {
+                    "end": "19.26",
+                    "word": "the ground",
+                    "start": "17.26"
+                },
+                {
+                    "end": "20.91",
+                    "word": "no",
+                    "start": "19.26"
+                },
+                {
+                    "end": "22.71",
+                    "word": "yes",
+                    "start": "20.91"
+                }
+            ],
+            "trans_vocab_audio": "VI_dictionary_7.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.828",
+                    "word": "có phải",
+                    "start": "0"
+                },
+                {
+                    "end": "3.56",
+                    "word": "nó",
+                    "start": "1.828"
+                },
+                {
+                    "end": "4.908",
+                    "word": "mọc",
+                    "start": "3.56"
+                },
+                {
+                    "end": "6.88",
+                    "word": "ở dưới",
+                    "start": "4.908"
+                },
+                {
+                    "end": "8.611",
+                    "word": "lòng đất",
+                    "start": "6.88"
+                },
+                {
+                    "end": "10.247",
+                    "word": "không",
+                    "start": "8.611"
+                },
+                {
+                    "end": "12.339",
+                    "word": "đúng rồi",
+                    "start": "10.247"
+                },
+                {
+                    "end": "14.17",
+                    "word": "có phải",
+                    "start": "12.34"
+                },
+                {
+                    "end": "15.9",
+                    "word": "nó",
+                    "start": "14.17"
+                },
+                {
+                    "end": "17.25",
+                    "word": "mọc",
+                    "start": "15.9"
+                },
+                {
+                    "end": "19.0",
+                    "word": "dưới",
+                    "start": "17.25"
+                },
+                {
+                    "end": "20.73",
+                    "word": "lòng đất",
+                    "start": "19.0"
+                },
+                {
+                    "end": "22.32",
+                    "word": "đúng",
+                    "start": "20.73"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p6.mp3",
+            "nar_audio_trans": "VI_nar_6626888c-4058-4208-aeb4-1ede87e03ed3.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Có phải",
+                    "narrator": 0
+                },
+                {
+                    "word": "nó",
+                    "narrator": 0.83
+                },
+                {
+                    "word": "mọc",
+                    "narrator": 1.24
+                },
+                {
+                    "word": "ở dưới",
+                    "narrator": 1.66
+                },
+                {
+                    "word": "lòng đất",
+                    "narrator": 2.49
+                },
+                {
+                    "word": "không?",
+                    "narrator": 3.32
+                },
+                {
+                    "word": "Đúng rồi!",
+                    "narrator": 3.73
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Does",
+                    "narrator": 0
+                },
+                {
+                    "word": "it",
+                    "narrator": 0.63
+                },
+                {
+                    "word": "grow",
+                    "narrator": 1.25
+                },
+                {
+                    "word": "under",
+                    "narrator": 1.88
+                },
+                {
+                    "word": "the ground?",
+                    "narrator": 2.51
+                },
+                {
+                    "word": "Yes!",
+                    "narrator": 3.76
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " First, that potato is a seed. ",
+            "en_trans": "first_đầu tiên,that_đó,potato_khoai tây,is_là,a_một,seed_hạt giống",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p07.jpg",
+            "page_no": "8",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "đầu tiên_first,củ khoai tây_potato,đó_that,là_is,một_a,hạt giống_seed",
+            "trans_text": "Đầu tiên, củ khoai tây đó là một hạt giống.",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_8.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.992",
+                    "word": "first",
+                    "start": "0"
+                },
+                {
+                    "end": "3.712",
+                    "word": "that",
+                    "start": "1.992"
+                },
+                {
+                    "end": "5.744",
+                    "word": "potato",
+                    "start": "3.712"
+                },
+                {
+                    "end": "7.349",
+                    "word": "is",
+                    "start": "5.744"
+                },
+                {
+                    "end": "8.743",
+                    "word": "a",
+                    "start": "7.349"
+                },
+                {
+                    "end": "10.575",
+                    "word": "seed",
+                    "start": "8.743"
+                },
+                {
+                    "end": "12.57",
+                    "word": "first",
+                    "start": "10.58"
+                },
+                {
+                    "end": "14.6",
+                    "word": "potato",
+                    "start": "12.57"
+                },
+                {
+                    "end": "16.32",
+                    "word": "that",
+                    "start": "14.6"
+                },
+                {
+                    "end": "17.93",
+                    "word": "is",
+                    "start": "16.32"
+                },
+                {
+                    "end": "19.32",
+                    "word": "a",
+                    "start": "17.93"
+                },
+                {
+                    "end": "21.16",
+                    "word": "seed",
+                    "start": "19.32"
+                }
+            ],
+            "trans_vocab_audio": "VI_dictionary_8.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.828",
+                    "word": "đầu tiên",
+                    "start": "0"
+                },
+                {
+                    "end": "4.088",
+                    "word": "củ khoai tây",
+                    "start": "1.828"
+                },
+                {
+                    "end": "5.82",
+                    "word": "đó",
+                    "start": "4.088"
+                },
+                {
+                    "end": "7.383",
+                    "word": "là",
+                    "start": "5.82"
+                },
+                {
+                    "end": "8.731",
+                    "word": "một",
+                    "start": "7.383"
+                },
+                {
+                    "end": "10.703",
+                    "word": "hạt giống",
+                    "start": "8.731"
+                },
+                {
+                    "end": "12.53",
+                    "word": "đầu tiên",
+                    "start": "10.7"
+                },
+                {
+                    "end": "14.26",
+                    "word": "đó",
+                    "start": "12.53"
+                },
+                {
+                    "end": "16.23",
+                    "word": "khoai tây",
+                    "start": "14.26"
+                },
+                {
+                    "end": "17.8",
+                    "word": "là",
+                    "start": "16.23"
+                },
+                {
+                    "end": "19.14",
+                    "word": "một",
+                    "start": "17.8"
+                },
+                {
+                    "end": "21.11",
+                    "word": "hạt giống",
+                    "start": "19.14"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p7.mp3",
+            "nar_audio_trans": "VI_nar_b9618d6f-f642-41c3-8a83-2b17c78aa00a.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Đầu tiên,",
+                    "narrator": 0
+                },
+                {
+                    "word": "củ khoai tây",
+                    "narrator": 0.78
+                },
+                {
+                    "word": "đó",
+                    "narrator": 1.96
+                },
+                {
+                    "word": "là",
+                    "narrator": 2.35
+                },
+                {
+                    "word": "một",
+                    "narrator": 2.74
+                },
+                {
+                    "word": "hạt giống.",
+                    "narrator": 3.13
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "First,",
+                    "narrator": 0
+                },
+                {
+                    "word": "that",
+                    "narrator": 0.59
+                },
+                {
+                    "word": "potato",
+                    "narrator": 1.18
+                },
+                {
+                    "word": "is",
+                    "narrator": 1.78
+                },
+                {
+                    "word": "a",
+                    "narrator": 2.37
+                },
+                {
+                    "word": "seed.",
+                    "narrator": 2.96
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Then, it grows roots. ",
+            "en_trans": "then_sau đó,it_nó,grows_mọc,roots_rễ",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p08.jpg",
+            "page_no": "9",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "sau đó_then,nó_it,mọc_grows,rễ_roots,ra_out",
+            "trans_text": " Sau đó, nó mọc rễ ra.",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_9.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.764",
+                    "word": "then",
+                    "start": "0"
+                },
+                {
+                    "end": "3.268",
+                    "word": "it",
+                    "start": "1.764"
+                },
+                {
+                    "end": "5.204",
+                    "word": "grows",
+                    "start": "3.268"
+                },
+                {
+                    "end": "7.051",
+                    "word": "roots",
+                    "start": "5.204"
+                },
+                {
+                    "end": "8.81",
+                    "word": "then",
+                    "start": "7.05"
+                },
+                {
+                    "end": "10.32",
+                    "word": "it",
+                    "start": "8.81"
+                },
+                {
+                    "end": "12.25",
+                    "word": "grows",
+                    "start": "10.32"
+                },
+                {
+                    "end": "14.1",
+                    "word": "roots",
+                    "start": "12.25"
+                },
+                {
+                    "end": "15.62",
+                    "word": "out",
+                    "start": "14.1"
+                }
+            ],
+            "trans_vocab_audio": "VI_dictionary_9.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.972",
+                    "word": "sau đó",
+                    "start": "0"
+                },
+                {
+                    "end": "3.704",
+                    "word": "nó",
+                    "start": "1.972"
+                },
+                {
+                    "end": "5.028",
+                    "word": "mọc",
+                    "start": "3.704"
+                },
+                {
+                    "end": "6.712",
+                    "word": "rễ",
+                    "start": "5.028"
+                },
+                {
+                    "end": "8.395",
+                    "word": "ra",
+                    "start": "6.712"
+                },
+                {
+                    "end": "10.37",
+                    "word": "sau đó",
+                    "start": "8.4"
+                },
+                {
+                    "end": "12.1",
+                    "word": "nó",
+                    "start": "10.37"
+                },
+                {
+                    "end": "13.43",
+                    "word": "mọc",
+                    "start": "12.1"
+                },
+                {
+                    "end": "15.11",
+                    "word": "rễ",
+                    "start": "13.43"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p8.mp3",
+            "nar_audio_trans": "VI_nar_af55d473-5e6b-4363-b236-98e3e56e2fb7.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Sau đó,",
+                    "narrator": 0
+                },
+                {
+                    "word": "nó",
+                    "narrator": 1.03
+                },
+                {
+                    "word": "mọc",
+                    "narrator": 1.55
+                },
+                {
+                    "word": "rễ",
+                    "narrator": 2.06
+                },
+                {
+                    "word": "ra.",
+                    "narrator": 2.58
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Then,",
+                    "narrator": 0
+                },
+                {
+                    "word": "it",
+                    "narrator": 0.61
+                },
+                {
+                    "word": "grows",
+                    "narrator": 1.21
+                },
+                {
+                    "word": "roots.",
+                    "narrator": 1.82
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Then, it grows leaves. ",
+            "en_trans": "then_tiếp theo,it_nó,grows_mọc,leaves_lá",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p09.jpg",
+            "page_no": "10",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "tiếp theo_then,nó_it,mọc_grows,thêm_add,lá_leaves",
+            "trans_text": "Tiếp theo, nó mọc thêm lá.",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_10.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.764",
+                    "word": "then",
+                    "start": "0"
+                },
+                {
+                    "end": "3.268",
+                    "word": "it",
+                    "start": "1.764"
+                },
+                {
+                    "end": "5.204",
+                    "word": "grows",
+                    "start": "3.268"
+                },
+                {
+                    "end": "7.155",
+                    "word": "leaves",
+                    "start": "5.204"
+                },
+                {
+                    "end": "8.92",
+                    "word": "then",
+                    "start": "7.16"
+                },
+                {
+                    "end": "10.43",
+                    "word": "it",
+                    "start": "8.92"
+                },
+                {
+                    "end": "12.36",
+                    "word": "grows",
+                    "start": "10.43"
+                },
+                {
+                    "end": "13.87",
+                    "word": "add",
+                    "start": "12.36"
+                },
+                {
+                    "end": "15.82",
+                    "word": "leaves",
+                    "start": "13.87"
+                }
+            ],
+            "trans_vocab_audio": "VI_dictionary_10.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.804",
+                    "word": "tiếp theo",
+                    "start": "0"
+                },
+                {
+                    "end": "3.536",
+                    "word": "nó",
+                    "start": "1.804"
+                },
+                {
+                    "end": "4.86",
+                    "word": "mọc",
+                    "start": "3.536"
+                },
+                {
+                    "end": "6.351",
+                    "word": "thêm",
+                    "start": "4.86"
+                },
+                {
+                    "end": "8.035",
+                    "word": "lá",
+                    "start": "6.351"
+                },
+                {
+                    "end": "9.84",
+                    "word": "tiếp theo",
+                    "start": "8.04"
+                },
+                {
+                    "end": "11.58",
+                    "word": "nó",
+                    "start": "9.84"
+                },
+                {
+                    "end": "12.9",
+                    "word": "mọc",
+                    "start": "11.58"
+                },
+                {
+                    "end": "14.58",
+                    "word": "lá",
+                    "start": "12.9"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p9.mp3",
+            "nar_audio_trans": "VI_nar_6583bb42-4ae1-4cf7-9c62-186dfc207b67.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Tiếp theo,",
+                    "narrator": 0
+                },
+                {
+                    "word": "nó",
+                    "narrator": 0.93
+                },
+                {
+                    "word": "mọc",
+                    "narrator": 1.39
+                },
+                {
+                    "word": "thêm",
+                    "narrator": 1.86
+                },
+                {
+                    "word": "lá.",
+                    "narrator": 2.32
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Then,",
+                    "narrator": 0
+                },
+                {
+                    "word": "it",
+                    "narrator": 0.66
+                },
+                {
+                    "word": "grows",
+                    "narrator": 1.32
+                },
+                {
+                    "word": "leaves.",
+                    "narrator": 1.98
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Every day, the potato becomes bigger, and bigger, ",
+            "en_trans": "every_mỗi,day_ngày,the potato_củ khoai tâu,becomes_trở nên,bigger_to hơn,and_và,bigger_lớn hơn",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p10.jpg",
+            "page_no": "11",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "mỗi_every,ngày_day,củ khoai tây_the potato,trở nên_becomes,to hơn_bigger,và_and,lớn hơn_bigger",
+            "trans_text": " Mỗi ngày, củ khoai tây trở nên to hơn, và lớn hơn,",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_11.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.73",
+                    "word": "every",
+                    "start": "0"
+                },
+                {
+                    "end": "3.274",
+                    "word": "day",
+                    "start": "1.73"
+                },
+                {
+                    "end": "5.496",
+                    "word": "the potato",
+                    "start": "3.274"
+                },
+                {
+                    "end": "7.533",
+                    "word": "becomes",
+                    "start": "5.496"
+                },
+                {
+                    "end": "9.309",
+                    "word": "bigger",
+                    "start": "7.533"
+                },
+                {
+                    "end": "10.915",
+                    "word": "and",
+                    "start": "9.309"
+                },
+                {
+                    "end": "12.691",
+                    "word": "bigger",
+                    "start": "10.915"
+                },
+                {
+                    "end": "14.42",
+                    "word": "every",
+                    "start": "12.69"
+                },
+                {
+                    "end": "15.96",
+                    "word": "day",
+                    "start": "14.42"
+                },
+                {
+                    "end": "18.19",
+                    "word": "the potato",
+                    "start": "15.96"
+                },
+                {
+                    "end": "20.22",
+                    "word": "becomes",
+                    "start": "18.19"
+                },
+                {
+                    "end": "22.0",
+                    "word": "bigger",
+                    "start": "20.22"
+                },
+                {
+                    "end": "23.6",
+                    "word": "and",
+                    "start": "22.0"
+                },
+                {
+                    "end": "25.38",
+                    "word": "bigger",
+                    "start": "23.6"
+                }
+            ],
+            "trans_vocab_audio": "VI_dictionary_11.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.66",
+                    "word": "mỗi",
+                    "start": "0"
+                },
+                {
+                    "end": "3.2",
+                    "word": "ngày",
+                    "start": "1.66"
+                },
+                {
+                    "end": "5.412",
+                    "word": "củ khoai tây",
+                    "start": "3.2"
+                },
+                {
+                    "end": "7.168",
+                    "word": "trở nên",
+                    "start": "5.412"
+                },
+                {
+                    "end": "9.067",
+                    "word": "to hơn",
+                    "start": "7.168"
+                },
+                {
+                    "end": "10.751",
+                    "word": "và",
+                    "start": "9.067"
+                },
+                {
+                    "end": "12.699",
+                    "word": "lớn hơn",
+                    "start": "10.751"
+                },
+                {
+                    "end": "14.36",
+                    "word": "mỗi",
+                    "start": "12.7"
+                },
+                {
+                    "end": "15.9",
+                    "word": "ngày",
+                    "start": "14.36"
+                },
+                {
+                    "end": "18.09",
+                    "word": "củ khoai tâu",
+                    "start": "15.9"
+                },
+                {
+                    "end": "19.84",
+                    "word": "trở nên",
+                    "start": "18.09"
+                },
+                {
+                    "end": "21.74",
+                    "word": "to hơn",
+                    "start": "19.84"
+                },
+                {
+                    "end": "23.43",
+                    "word": "và",
+                    "start": "21.74"
+                },
+                {
+                    "end": "25.38",
+                    "word": "lớn hơn",
+                    "start": "23.43"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p10.mp3",
+            "nar_audio_trans": "VI_nar_6f9daef8-f767-4f6d-bf3e-d6f5edb94ea8.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Mỗi",
+                    "narrator": 0
+                },
+                {
+                    "word": "ngày,",
+                    "narrator": 0.38
+                },
+                {
+                    "word": "củ khoai tây",
+                    "narrator": 0.77
+                },
+                {
+                    "word": "trở nên",
+                    "narrator": 1.91
+                },
+                {
+                    "word": "to hơn,",
+                    "narrator": 2.68
+                },
+                {
+                    "word": "và",
+                    "narrator": 3.45
+                },
+                {
+                    "word": "lớn hơn,",
+                    "narrator": 3.83
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Every",
+                    "narrator": 0
+                },
+                {
+                    "word": "day,",
+                    "narrator": 0.72
+                },
+                {
+                    "word": "the potato",
+                    "narrator": 1.45
+                },
+                {
+                    "word": "becomes",
+                    "narrator": 2.9
+                },
+                {
+                    "word": "bigger,",
+                    "narrator": 3.62
+                },
+                {
+                    "word": "and",
+                    "narrator": 4.35
+                },
+                {
+                    "word": "bigger,",
+                    "narrator": 5.07
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " and bigger! ",
+            "en_trans": "and_và,bigger_lớn hơn",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p11.jpg",
+            "page_no": "12",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "và_and,lớn hơn_bigger,nữa_more",
+            "trans_text": "và lớn hơn nữa!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_12.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.606",
+                    "word": "and",
+                    "start": "0"
+                },
+                {
+                    "end": "3.382",
+                    "word": "bigger",
+                    "start": "1.606"
+                },
+                {
+                    "end": "4.99",
+                    "word": "and",
+                    "start": "3.38"
+                },
+                {
+                    "end": "6.76",
+                    "word": "bigger",
+                    "start": "4.99"
+                },
+                {
+                    "end": "8.53",
+                    "word": "more",
+                    "start": "6.76"
+                }
+            ],
+            "trans_vocab_audio": "VI_dictionary_12.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.684",
+                    "word": "và",
+                    "start": "0"
+                },
+                {
+                    "end": "3.632",
+                    "word": "lớn hơn",
+                    "start": "1.684"
+                },
+                {
+                    "end": "5.388",
+                    "word": "nữa",
+                    "start": "3.632"
+                },
+                {
+                    "end": "7.07",
+                    "word": "và",
+                    "start": "5.39"
+                },
+                {
+                    "end": "9.02",
+                    "word": "lớn hơn",
+                    "start": "7.07"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p11.mp3",
+            "nar_audio_trans": "VI_nar_8d043a34-9e3f-4f23-8555-d4c0e732de3a.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "và",
+                    "narrator": 0
+                },
+                {
+                    "word": "lớn hơn",
+                    "narrator": 0.49
+                },
+                {
+                    "word": "nữa!",
+                    "narrator": 1.46
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "and",
+                    "narrator": 0
+                },
+                {
+                    "word": "bigger!",
+                    "narrator": 0.98
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Finally, it is time to dig it up. ",
+            "en_trans": "finally_cuối cùng,it is time_đã đến lúc,to_để,dig_đào,it_nó,up_lên",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p12.jpg",
+            "page_no": "13",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "cuối cùng_finally,đã đến lúc_it is time,để_to,đào_dig,nó_it,lên_up",
+            "trans_text": " Cuối cùng, đã đến lúc để đào nó lên.",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_13.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.963",
+                    "word": "finally",
+                    "start": "0"
+                },
+                {
+                    "end": "4.145",
+                    "word": "it is time",
+                    "start": "1.963"
+                },
+                {
+                    "end": "5.702",
+                    "word": "to",
+                    "start": "4.145"
+                },
+                {
+                    "end": "7.38",
+                    "word": "dig",
+                    "start": "5.702"
+                },
+                {
+                    "end": "8.884",
+                    "word": "it",
+                    "start": "7.38"
+                },
+                {
+                    "end": "10.352",
+                    "word": "up",
+                    "start": "8.884"
+                },
+                {
+                    "end": "12.31",
+                    "word": "finally",
+                    "start": "10.35"
+                },
+                {
+                    "end": "14.49",
+                    "word": "it is time",
+                    "start": "12.31"
+                },
+                {
+                    "end": "16.05",
+                    "word": "to",
+                    "start": "14.49"
+                },
+                {
+                    "end": "17.73",
+                    "word": "dig",
+                    "start": "16.05"
+                },
+                {
+                    "end": "19.23",
+                    "word": "it",
+                    "start": "17.73"
+                },
+                {
+                    "end": "20.7",
+                    "word": "up",
+                    "start": "19.23"
+                }
+            ],
+            "trans_vocab_audio": "VI_dictionary_13.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.876",
+                    "word": "cuối cùng",
+                    "start": "0"
+                },
+                {
+                    "end": "3.728",
+                    "word": "đã đến lúc",
+                    "start": "1.876"
+                },
+                {
+                    "end": "5.292",
+                    "word": "để",
+                    "start": "3.728"
+                },
+                {
+                    "end": "6.928",
+                    "word": "đào",
+                    "start": "5.292"
+                },
+                {
+                    "end": "8.659",
+                    "word": "nó",
+                    "start": "6.928"
+                },
+                {
+                    "end": "10.175",
+                    "word": "lên",
+                    "start": "8.659"
+                },
+                {
+                    "end": "12.06",
+                    "word": "cuối cùng",
+                    "start": "10.18"
+                },
+                {
+                    "end": "13.91",
+                    "word": "đã đến lúc",
+                    "start": "12.06"
+                },
+                {
+                    "end": "15.47",
+                    "word": "để",
+                    "start": "13.91"
+                },
+                {
+                    "end": "17.11",
+                    "word": "đào",
+                    "start": "15.47"
+                },
+                {
+                    "end": "18.84",
+                    "word": "nó",
+                    "start": "17.11"
+                },
+                {
+                    "end": "20.36",
+                    "word": "lên",
+                    "start": "18.84"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p12.mp3",
+            "nar_audio_trans": "VI_nar_7a2bb173-cb60-4cd6-b6a4-7513beb2f97c.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Cuối cùng,",
+                    "narrator": 0
+                },
+                {
+                    "word": "đã đến lúc",
+                    "narrator": 0.81
+                },
+                {
+                    "word": "để",
+                    "narrator": 2.01
+                },
+                {
+                    "word": "đào",
+                    "narrator": 2.42
+                },
+                {
+                    "word": "nó",
+                    "narrator": 2.82
+                },
+                {
+                    "word": "lên.",
+                    "narrator": 3.22
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Finally,",
+                    "narrator": 0
+                },
+                {
+                    "word": "it is time",
+                    "narrator": 0.48
+                },
+                {
+                    "word": "to",
+                    "narrator": 1.93
+                },
+                {
+                    "word": "dig",
+                    "narrator": 2.42
+                },
+                {
+                    "word": "it",
+                    "narrator": 2.9
+                },
+                {
+                    "word": "up.",
+                    "narrator": 3.38
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " So, what do you do with a potato? ",
+            "en_trans": "so_vậy,what do_làm gì,you_bạn,do_làm,with_với,a_một,potato_khoai tây",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p13.jpg",
+            "page_no": "14",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "vậy thì_so,bạn_you,làm_do,gì_what,với_with,củ khoai tây_potato",
+            "trans_text": " Vậy thì, bạn làm gì với củ khoai tây?",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_14.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.698",
+                    "word": "so",
+                    "start": "0"
+                },
+                {
+                    "end": "3.648",
+                    "word": "what do",
+                    "start": "1.698"
+                },
+                {
+                    "end": "5.304",
+                    "word": "you",
+                    "start": "3.648"
+                },
+                {
+                    "end": "6.929",
+                    "word": "do",
+                    "start": "5.304"
+                },
+                {
+                    "end": "8.496",
+                    "word": "with",
+                    "start": "6.929"
+                },
+                {
+                    "end": "9.89",
+                    "word": "a",
+                    "start": "8.496"
+                },
+                {
+                    "end": "11.922",
+                    "word": "potato",
+                    "start": "9.89"
+                },
+                {
+                    "end": "13.62",
+                    "word": "so",
+                    "start": "11.92"
+                },
+                {
+                    "end": "15.27",
+                    "word": "you",
+                    "start": "13.62"
+                },
+                {
+                    "end": "16.9",
+                    "word": "do",
+                    "start": "15.27"
+                },
+                {
+                    "end": "18.66",
+                    "word": "what",
+                    "start": "16.9"
+                },
+                {
+                    "end": "20.23",
+                    "word": "with",
+                    "start": "18.66"
+                },
+                {
+                    "end": "22.26",
+                    "word": "potato",
+                    "start": "20.23"
+                }
+            ],
+            "trans_vocab_audio": "VI_dictionary_14.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.924",
+                    "word": "vậy thì",
+                    "start": "0"
+                },
+                {
+                    "end": "3.392",
+                    "word": "bạn",
+                    "start": "1.924"
+                },
+                {
+                    "end": "4.956",
+                    "word": "làm",
+                    "start": "3.392"
+                },
+                {
+                    "end": "6.615",
+                    "word": "gì",
+                    "start": "4.956"
+                },
+                {
+                    "end": "8.323",
+                    "word": "với",
+                    "start": "6.615"
+                },
+                {
+                    "end": "10.583",
+                    "word": "củ khoai tây",
+                    "start": "8.323"
+                },
+                {
+                    "end": "12.12",
+                    "word": "vậy",
+                    "start": "10.58"
+                },
+                {
+                    "end": "14.02",
+                    "word": "làm gì",
+                    "start": "12.12"
+                },
+                {
+                    "end": "15.49",
+                    "word": "bạn",
+                    "start": "14.02"
+                },
+                {
+                    "end": "17.05",
+                    "word": "làm",
+                    "start": "15.49"
+                },
+                {
+                    "end": "18.76",
+                    "word": "với",
+                    "start": "17.05"
+                },
+                {
+                    "end": "20.11",
+                    "word": "một",
+                    "start": "18.76"
+                },
+                {
+                    "end": "22.08",
+                    "word": "khoai tây",
+                    "start": "20.11"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p13.mp3",
+            "nar_audio_trans": "VI_nar_9f8a8d8a-ae47-4116-bf68-e778e441c670.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Vậy thì,",
+                    "narrator": 0
+                },
+                {
+                    "word": "bạn",
+                    "narrator": 0.84
+                },
+                {
+                    "word": "làm",
+                    "narrator": 1.26
+                },
+                {
+                    "word": "gì",
+                    "narrator": 1.69
+                },
+                {
+                    "word": "với",
+                    "narrator": 2.11
+                },
+                {
+                    "word": "củ khoai tây?",
+                    "narrator": 2.53
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "So,",
+                    "narrator": 0
+                },
+                {
+                    "word": "what do",
+                    "narrator": 0.55
+                },
+                {
+                    "word": "you",
+                    "narrator": 1.65
+                },
+                {
+                    "word": "do",
+                    "narrator": 2.19
+                },
+                {
+                    "word": "with",
+                    "narrator": 2.74
+                },
+                {
+                    "word": "a",
+                    "narrator": 3.29
+                },
+                {
+                    "word": "potato?",
+                    "narrator": 3.84
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Eat it! ",
+            "en_trans": "eat_ăn,it_nó",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p14.jpg",
+            "page_no": "15",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "ăn_eat,nó_ít",
+            "trans_text": " Ăn nó!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_15.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.596",
+                    "word": "eat",
+                    "start": "0"
+                },
+                {
+                    "end": "3.1",
+                    "word": "it",
+                    "start": "1.596"
+                },
+                {
+                    "end": "4.7",
+                    "word": "eat",
+                    "start": "3.1"
+                },
+                {
+                    "end": "6.2",
+                    "word": "ít",
+                    "start": "4.7"
+                }
+            ],
+            "trans_vocab_audio": "VI_dictionary_15.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.492",
+                    "word": "ăn",
+                    "start": "0"
+                },
+                {
+                    "end": "3.248",
+                    "word": "nó",
+                    "start": "1.492"
+                },
+                {
+                    "end": "4.74",
+                    "word": "ăn",
+                    "start": "3.25"
+                },
+                {
+                    "end": "6.47",
+                    "word": "nó",
+                    "start": "4.74"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p14.mp3",
+            "nar_audio_trans": "VI_nar_4497e8aa-df2d-4b04-806f-93a10c09d331.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Ăn",
+                    "narrator": 0
+                },
+                {
+                    "word": "nó!",
+                    "narrator": 0.62
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Eat",
+                    "narrator": 0
+                },
+                {
+                    "word": "it!",
+                    "narrator": 0.39
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " You can make french fries, potato chips, mashed potatoes, and much more! ",
+            "en_trans": "you_bạn,can_có thể,make_làm,french fries_khoai tây chiên,potato_khoai tây,chips_phồng tôm,mashed_nghiền,potatoes_khoai tây,and_và,much_nhiều,more_hơn",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p15.jpg",
+            "page_no": "16",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "bạn_you,có thể_can,làm_make,khoai tây chiên_french fries,phồng tôm_chips,khoai tây_potato,khoai tây_potatoes,nghiền_mashed,và_and,nhiều_many,món_dishes,hơn nữa_more",
+            "trans_text": "Bạn có thể làm khoai tây chiên, phồng tôm khoai tây, khoai tây nghiền, và nhiều món hơn nữa!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_16.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.656",
+                    "word": "you",
+                    "start": "0"
+                },
+                {
+                    "end": "3.43",
+                    "word": "can",
+                    "start": "1.656"
+                },
+                {
+                    "end": "5.206",
+                    "word": "make",
+                    "start": "3.43"
+                },
+                {
+                    "end": "7.672",
+                    "word": "french fries",
+                    "start": "5.206"
+                },
+                {
+                    "end": "9.704",
+                    "word": "potato",
+                    "start": "7.672"
+                },
+                {
+                    "end": "11.538",
+                    "word": "chips",
+                    "start": "9.704"
+                },
+                {
+                    "end": "13.504",
+                    "word": "mashed",
+                    "start": "11.538"
+                },
+                {
+                    "end": "15.732",
+                    "word": "potatoes",
+                    "start": "13.504"
+                },
+                {
+                    "end": "17.338",
+                    "word": "and",
+                    "start": "15.732"
+                },
+                {
+                    "end": "19.134",
+                    "word": "much",
+                    "start": "17.338"
+                },
+                {
+                    "end": "20.899",
+                    "word": "more",
+                    "start": "19.134"
+                },
+                {
+                    "end": "22.56",
+                    "word": "you",
+                    "start": "20.9"
+                },
+                {
+                    "end": "24.33",
+                    "word": "can",
+                    "start": "22.56"
+                },
+                {
+                    "end": "26.11",
+                    "word": "make",
+                    "start": "24.33"
+                },
+                {
+                    "end": "28.57",
+                    "word": "french fries",
+                    "start": "26.11"
+                },
+                {
+                    "end": "30.41",
+                    "word": "chips",
+                    "start": "28.57"
+                },
+                {
+                    "end": "32.44",
+                    "word": "potato",
+                    "start": "30.41"
+                },
+                {
+                    "end": "34.67",
+                    "word": "potatoes",
+                    "start": "32.44"
+                },
+                {
+                    "end": "36.63",
+                    "word": "mashed",
+                    "start": "34.67"
+                },
+                {
+                    "end": "38.24",
+                    "word": "and",
+                    "start": "36.63"
+                },
+                {
+                    "end": "39.89",
+                    "word": "many",
+                    "start": "38.24"
+                },
+                {
+                    "end": "41.96",
+                    "word": "dishes",
+                    "start": "39.89"
+                },
+                {
+                    "end": "43.72",
+                    "word": "more",
+                    "start": "41.96"
+                }
+            ],
+            "trans_vocab_audio": "VI_dictionary_16.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.468",
+                    "word": "bạn",
+                    "start": "0"
+                },
+                {
+                    "end": "3.2",
+                    "word": "có thể",
+                    "start": "1.468"
+                },
+                {
+                    "end": "4.788",
+                    "word": "làm",
+                    "start": "3.2"
+                },
+                {
+                    "end": "6.976",
+                    "word": "khoai tây chiên",
+                    "start": "4.788"
+                },
+                {
+                    "end": "9.043",
+                    "word": "phồng tôm",
+                    "start": "6.976"
+                },
+                {
+                    "end": "11.015",
+                    "word": "khoai tây",
+                    "start": "9.043"
+                },
+                {
+                    "end": "12.963",
+                    "word": "khoai tây",
+                    "start": "11.015"
+                },
+                {
+                    "end": "14.527",
+                    "word": "nghiền",
+                    "start": "12.963"
+                },
+                {
+                    "end": "16.211",
+                    "word": "và",
+                    "start": "14.527"
+                },
+                {
+                    "end": "17.823",
+                    "word": "nhiều",
+                    "start": "16.211"
+                },
+                {
+                    "end": "19.531",
+                    "word": "món",
+                    "start": "17.823"
+                },
+                {
+                    "end": "21.622",
+                    "word": "hơn nữa",
+                    "start": "19.531"
+                },
+                {
+                    "end": "23.09",
+                    "word": "bạn",
+                    "start": "21.62"
+                },
+                {
+                    "end": "24.82",
+                    "word": "có thể",
+                    "start": "23.09"
+                },
+                {
+                    "end": "26.41",
+                    "word": "làm",
+                    "start": "24.82"
+                },
+                {
+                    "end": "28.6",
+                    "word": "khoai tây chiên",
+                    "start": "26.41"
+                },
+                {
+                    "end": "30.57",
+                    "word": "khoai tây",
+                    "start": "28.6"
+                },
+                {
+                    "end": "32.64",
+                    "word": "phồng tôm",
+                    "start": "30.57"
+                },
+                {
+                    "end": "34.2",
+                    "word": "nghiền",
+                    "start": "32.64"
+                },
+                {
+                    "end": "36.15",
+                    "word": "khoai tây",
+                    "start": "34.2"
+                },
+                {
+                    "end": "37.83",
+                    "word": "và",
+                    "start": "36.15"
+                },
+                {
+                    "end": "39.44",
+                    "word": "nhiều",
+                    "start": "37.83"
+                },
+                {
+                    "end": "41.08",
+                    "word": "hơn",
+                    "start": "39.44"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p15.mp3",
+            "nar_audio_trans": "VI_nar_be16af59-a2c0-4150-aff0-8feca56ea46b.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Bạn",
+                    "narrator": 0
+                },
+                {
+                    "word": "có thể",
+                    "narrator": 0.38
+                },
+                {
+                    "word": "làm",
+                    "narrator": 1.13
+                },
+                {
+                    "word": "khoai tây chiên,",
+                    "narrator": 1.51
+                },
+                {
+                    "word": "phồng tôm",
+                    "narrator": 2.64
+                },
+                {
+                    "word": "khoai tây,",
+                    "narrator": 3.39
+                },
+                {
+                    "word": "khoai tây",
+                    "narrator": 4.15
+                },
+                {
+                    "word": "nghiền,",
+                    "narrator": 4.9
+                },
+                {
+                    "word": "và",
+                    "narrator": 5.28
+                },
+                {
+                    "word": "nhiều",
+                    "narrator": 5.65
+                },
+                {
+                    "word": "món",
+                    "narrator": 6.03
+                },
+                {
+                    "word": "hơn nữa!",
+                    "narrator": 6.41
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "You",
+                    "narrator": 0
+                },
+                {
+                    "word": "can",
+                    "narrator": 0.73
+                },
+                {
+                    "word": "make",
+                    "narrator": 1.47
+                },
+                {
+                    "word": "french fries,",
+                    "narrator": 2.2
+                },
+                {
+                    "word": "potato",
+                    "narrator": 3.67
+                },
+                {
+                    "word": "chips,",
+                    "narrator": 4.4
+                },
+                {
+                    "word": "mashed",
+                    "narrator": 5.14
+                },
+                {
+                    "word": "potatoes,",
+                    "narrator": 5.87
+                },
+                {
+                    "word": "and",
+                    "narrator": 6.6
+                },
+                {
+                    "word": "much",
+                    "narrator": 7.34
+                },
+                {
+                    "word": "more!",
+                    "narrator": 8.07
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Wow! I love potatoes! ",
+            "en_trans": "wow_chà,i_tôi,love_yêu,potatoes_những củ khoai tây",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p16.jpg",
+            "page_no": "17",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "chà_wow,tôi_I,yêu_love,những củ khoai tây_potatoes",
+            "trans_text": "Chà! Tôi yêu những củ khoai tây!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_17.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.58",
+                    "word": "wow",
+                    "start": "0"
+                },
+                {
+                    "end": "3.006",
+                    "word": "i",
+                    "start": "1.58"
+                },
+                {
+                    "end": "4.854",
+                    "word": "love",
+                    "start": "3.006"
+                },
+                {
+                    "end": "7.081",
+                    "word": "potatoes",
+                    "start": "4.854"
+                },
+                {
+                    "end": "8.66",
+                    "word": "wow",
+                    "start": "7.08"
+                },
+                {
+                    "end": "10.09",
+                    "word": "I",
+                    "start": "8.66"
+                },
+                {
+                    "end": "11.93",
+                    "word": "love",
+                    "start": "10.09"
+                },
+                {
+                    "end": "14.16",
+                    "word": "potatoes",
+                    "start": "11.93"
+                }
+            ],
+            "trans_vocab_audio": "VI_dictionary_17.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.732",
+                    "word": "chà",
+                    "start": "0"
+                },
+                {
+                    "end": "3.344",
+                    "word": "tôi",
+                    "start": "1.732"
+                },
+                {
+                    "end": "4.884",
+                    "word": "yêu",
+                    "start": "3.344"
+                },
+                {
+                    "end": "7.407",
+                    "word": "những củ khoai tây",
+                    "start": "4.884"
+                },
+                {
+                    "end": "9.14",
+                    "word": "chà",
+                    "start": "7.41"
+                },
+                {
+                    "end": "10.75",
+                    "word": "tôi",
+                    "start": "9.14"
+                },
+                {
+                    "end": "12.29",
+                    "word": "yêu",
+                    "start": "10.75"
+                },
+                {
+                    "end": "14.82",
+                    "word": "những củ khoai tây",
+                    "start": "12.29"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p16.mp3",
+            "nar_audio_trans": "VI_nar_f242114b-8dcd-459e-94ee-f5277d0ed8db.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Chà!",
+                    "narrator": 0
+                },
+                {
+                    "word": "Tôi",
+                    "narrator": 0.54
+                },
+                {
+                    "word": "yêu",
+                    "narrator": 1.08
+                },
+                {
+                    "word": "những củ khoai tây!",
+                    "narrator": 1.61
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Wow!",
+                    "narrator": 0
+                },
+                {
+                    "word": "I",
+                    "narrator": 1.03
+                },
+                {
+                    "word": "love",
+                    "narrator": 2.06
+                },
+                {
+                    "word": "potatoes!",
+                    "narrator": 3.1
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "What is this picture?",
+            "en_trans": "potato_khoai tây,seed_hạt giống,vine_cây leo,tree_cái cây",
+            "en_headline_id": 1,
+            "trans_headline_id": 1,
+            "image": "Potato-POTATO-games.jpg",
+            "page_no": "18",
+            "page_type": "game-comprehension",
+            "page_type_id": 4,
+            "sw_name": "Comp-Vocab",
+            "skill": "read",
+            "trans_answer": "potato_khoai tây",
+            "trans_en": "",
+            "trans_text": "Bức ảnh này là gì?",
+            "en_headline_audio": "EN_headline_1.mp3",
+            "trans_headline_audio": "VI_headline_1.mp3",
+            "en_headline_text": "What is this picture?",
+            "trans_headline_text": "Bức ảnh này là gì?",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_18.mp3",
+            "trans_vocab_audio": "VI_choice_18.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "2.032",
+                    "word": "potato",
+                    "start": "0"
+                },
+                {
+                    "end": "3.864",
+                    "word": "seed",
+                    "start": "2.032"
+                },
+                {
+                    "end": "5.644",
+                    "word": "vine",
+                    "start": "3.864"
+                },
+                {
+                    "end": "7.338",
+                    "word": "tree",
+                    "start": "5.644"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.972",
+                    "word": "khoai tây",
+                    "start": "0"
+                },
+                {
+                    "end": "3.944",
+                    "word": "hạt giống",
+                    "start": "1.972"
+                },
+                {
+                    "end": "5.7",
+                    "word": "cây leo",
+                    "start": "3.944"
+                },
+                {
+                    "end": "7.551",
+                    "word": "cái cây",
+                    "start": "5.7"
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "What is this picture?",
+            "en_trans": "leaves_lá,potato chips_phồng tôm khoai tây,roots_rễ cây,vines_dây leo",
+            "en_headline_id": 1,
+            "trans_headline_id": 1,
+            "image": "Potato-ROOTS-games.jpg",
+            "page_no": "19",
+            "page_type": "game-comprehension",
+            "page_type_id": 4,
+            "sw_name": "Comp-Vocab",
+            "skill": "read",
+            "trans_answer": "roots_rễ cây",
+            "trans_en": "",
+            "trans_text": "Bức ảnh này là gì?",
+            "en_headline_audio": "EN_headline_1.mp3",
+            "trans_headline_audio": "VI_headline_1.mp3",
+            "en_headline_text": "What is this picture?",
+            "trans_headline_text": "Bức ảnh này là gì?",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_19.mp3",
+            "trans_vocab_audio": "VI_choice_19.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.952",
+                    "word": "leaves",
+                    "start": "0"
+                },
+                {
+                    "end": "4.546",
+                    "word": "potato chips",
+                    "start": "1.952"
+                },
+                {
+                    "end": "6.394",
+                    "word": "roots",
+                    "start": "4.546"
+                },
+                {
+                    "end": "8.339",
+                    "word": "vines",
+                    "start": "6.394"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.684",
+                    "word": "lá",
+                    "start": "0"
+                },
+                {
+                    "end": "4.376",
+                    "word": "phồng tôm khoai tây",
+                    "start": "1.684"
+                },
+                {
+                    "end": "6.348",
+                    "word": "rễ cây",
+                    "start": "4.376"
+                },
+                {
+                    "end": "8.223",
+                    "word": "dây leo",
+                    "start": "6.348"
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "What is this picture?",
+            "en_trans": "potato chips_phồng tôm khoai tây,leaves_lá cây,mashed potatoes_khoai tây nghiền,french fries_khoai tây chiên",
+            "en_headline_id": 1,
+            "trans_headline_id": 1,
+            "image": "Potato-FRENCH FRIES-games.jpg",
+            "page_no": "20",
+            "page_type": "game-comprehension",
+            "page_type_id": 4,
+            "sw_name": "Comp-Vocab",
+            "skill": "read",
+            "trans_answer": "french fries_khoai tây chiên",
+            "trans_en": "",
+            "trans_text": "Bức ảnh này là gì?",
+            "en_headline_audio": "EN_headline_1.mp3",
+            "trans_headline_audio": "VI_headline_1.mp3",
+            "en_headline_text": "What is this picture?",
+            "trans_headline_text": "Bức ảnh này là gì?",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_20.mp3",
+            "trans_vocab_audio": "VI_choice_20.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "2.594",
+                    "word": "potato chips",
+                    "start": "0"
+                },
+                {
+                    "end": "4.546",
+                    "word": "leaves",
+                    "start": "2.594"
+                },
+                {
+                    "end": "7.366",
+                    "word": "mashed potatoes",
+                    "start": "4.546"
+                },
+                {
+                    "end": "9.832",
+                    "word": "french fries",
+                    "start": "7.366"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "2.692",
+                    "word": "phồng tôm khoai tây",
+                    "start": "0"
+                },
+                {
+                    "end": "4.544",
+                    "word": "lá cây",
+                    "start": "2.692"
+                },
+                {
+                    "end": "6.708",
+                    "word": "khoai tây nghiền",
+                    "start": "4.544"
+                },
+                {
+                    "end": "8.896",
+                    "word": "khoai tây chiên",
+                    "start": "6.708"
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": "10",
+            "en_text": "What plant does a potato come from?",
+            "en_trans": "a tree_một cái cây,a bush_một bụi cây,french fries_khoai tây chiên,a vine_một cây leo",
+            "en_headline_id": 2,
+            "trans_headline_id": 2,
+            "image": "final_p02.jpg",
+            "page_no": "21",
+            "page_type": "game-comprehension",
+            "page_type_id": 5,
+            "sw_name": "Comp-Listen",
+            "skill": "read, listen",
+            "trans_answer": "a vine_một cây leo",
+            "trans_en": "",
+            "trans_text": "Củ khoai tây đến từ cây nào?",
+            "en_headline_audio": "EN_headline_2.mp3",
+            "trans_headline_audio": "VI_headline_2.mp3",
+            "en_headline_text": "Click the picture. Listen to the question.",
+            "trans_headline_text": "Hãy nhấp vào bức ảnh và lắng nghe câu hỏi",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_21.mp3",
+            "trans_vocab_audio": "VI_choice_21.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.956",
+                    "word": "a tree",
+                    "start": "0"
+                },
+                {
+                    "end": "3.916",
+                    "word": "a bush",
+                    "start": "1.956"
+                },
+                {
+                    "end": "6.382",
+                    "word": "french fries",
+                    "start": "3.916"
+                },
+                {
+                    "end": "8.3",
+                    "word": "a vine",
+                    "start": "6.382"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "2.092",
+                    "word": "một cái cây",
+                    "start": "0"
+                },
+                {
+                    "end": "4.28",
+                    "word": "một bụi cây",
+                    "start": "2.092"
+                },
+                {
+                    "end": "6.468",
+                    "word": "khoai tây chiên",
+                    "start": "4.28"
+                },
+                {
+                    "end": "8.536",
+                    "word": "một cây leo",
+                    "start": "6.468"
+                }
+            ],
+            "nar_audio_en": "WAP-listen-1-en.mp3",
+            "nar_audio_trans": "VI_nar_143336af-db8c-4440-b001-5c2871b51f0c.mp3",
+            "nar_timecode_trans": null,
+            "nar_timecode_en": null
+        },
+        {
+            "assessment": "None",
+            "crop": "0 0",
+            "en_text": "What can you make with potatoes?",
+            "en_trans": "leaves_lá cây,mashed potatoes_khoai tây nghiền,a bush_một bụi cây,roots_rễ cây",
+            "en_headline_id": 2,
+            "trans_headline_id": 2,
+            "image": "Potato-mashpotato-games.jpg",
+            "page_no": "22",
+            "page_type": "game-comprehension",
+            "page_type_id": 5,
+            "sw_name": "Comp-Listen",
+            "skill": "read, listen",
+            "trans_answer": "mashed potatoes_khoai tây nghiền",
+            "trans_en": "",
+            "trans_text": "Bạn có thể làm gì với củ khoai tây?",
+            "en_headline_audio": "EN_headline_2.mp3",
+            "trans_headline_audio": "VI_headline_2.mp3",
+            "en_headline_text": "Click the picture. Listen to the question.",
+            "trans_headline_text": "Hãy nhấp vào bức ảnh và lắng nghe câu hỏi",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_22.mp3",
+            "trans_vocab_audio": "VI_choice_22.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.952",
+                    "word": "leaves",
+                    "start": "0"
+                },
+                {
+                    "end": "4.772",
+                    "word": "mashed potatoes",
+                    "start": "1.952"
+                },
+                {
+                    "end": "6.731",
+                    "word": "a bush",
+                    "start": "4.772"
+                },
+                {
+                    "end": "8.579",
+                    "word": "roots",
+                    "start": "6.731"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.852",
+                    "word": "lá cây",
+                    "start": "0"
+                },
+                {
+                    "end": "4.016",
+                    "word": "khoai tây nghiền",
+                    "start": "1.852"
+                },
+                {
+                    "end": "6.204",
+                    "word": "một bụi cây",
+                    "start": "4.016"
+                },
+                {
+                    "end": "8.175",
+                    "word": "rễ cây",
+                    "start": "6.204"
+                }
+            ],
+            "nar_audio_en": "WAP-listen-2-en.mp3",
+            "nar_audio_trans": "VI_nar_5f52f924-84c4-45be-9bc5-7d70247e9835.mp3",
+            "nar_timecode_trans": null,
+            "nar_timecode_en": null
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "First, that potato is a **.",
+            "en_trans": "leaf_chiếc lá,seed_hạt giống,vine_cây leo,bush_bụi cây",
+            "en_headline_id": 3,
+            "trans_headline_id": 3,
+            "image": "Potato-SEED-games.jpg",
+            "page_no": "23",
+            "page_type": "game-sentence",
+            "page_type_id": 6,
+            "sw_name": "Comp-Read",
+            "skill": "read, listen",
+            "trans_answer": "seed_hạt giống",
+            "trans_en": "",
+            "trans_text": "Đầu tiên, củ khoai tây đó là một **.",
+            "en_headline_audio": "EN_headline_3.mp3",
+            "trans_headline_audio": "VI_headline_3.mp3",
+            "en_headline_text": "Complete the sentence!",
+            "trans_headline_text": "Hãy hoàn thành câu!",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_23.mp3",
+            "trans_vocab_audio": "VI_choice_23.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.74",
+                    "word": "leaf",
+                    "start": "0"
+                },
+                {
+                    "end": "3.572",
+                    "word": "seed",
+                    "start": "1.74"
+                },
+                {
+                    "end": "5.352",
+                    "word": "vine",
+                    "start": "3.572"
+                },
+                {
+                    "end": "7.147",
+                    "word": "bush",
+                    "start": "5.352"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.9",
+                    "word": "chiếc lá",
+                    "start": "0"
+                },
+                {
+                    "end": "3.872",
+                    "word": "hạt giống",
+                    "start": "1.9"
+                },
+                {
+                    "end": "5.628",
+                    "word": "cây leo",
+                    "start": "3.872"
+                },
+                {
+                    "end": "7.551",
+                    "word": "bụi cây",
+                    "start": "5.628"
+                }
+            ],
+            "nar_audio_en": "WAP-sentence-1-en.mp3",
+            "nar_audio_trans": "VI_nar_79bc1fb9-43a0-42a3-b880-92abb8de9065.mp3",
+            "nar_timecode_trans": null,
+            "nar_timecode_en": null
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "Does it grow under the **? Yes!",
+            "en_trans": "bush_bụi cây,leaves_lá cây,tree_cái cây,ground_lòng đất",
+            "en_headline_id": 3,
+            "trans_headline_id": 3,
+            "image": "Potato-GROUND-games.jpg",
+            "page_no": "24",
+            "page_type": "game-sentence",
+            "page_type_id": 6,
+            "sw_name": "Comp-Read",
+            "skill": "read, listen",
+            "trans_answer": "ground_lòng đất",
+            "trans_en": "",
+            "trans_text": "Có phải nó mọc ở dưới ** không? Đúng rồi!",
+            "en_headline_audio": "EN_headline_3.mp3",
+            "trans_headline_audio": "VI_headline_3.mp3",
+            "en_headline_text": "Complete the sentence!",
+            "trans_headline_text": "Hãy hoàn thành câu!",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_24.mp3",
+            "trans_vocab_audio": "VI_choice_24.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.796",
+                    "word": "bush",
+                    "start": "0"
+                },
+                {
+                    "end": "3.748",
+                    "word": "leaves",
+                    "start": "1.796"
+                },
+                {
+                    "end": "5.442",
+                    "word": "tree",
+                    "start": "3.748"
+                },
+                {
+                    "end": "7.263",
+                    "word": "ground",
+                    "start": "5.442"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.924",
+                    "word": "bụi cây",
+                    "start": "0"
+                },
+                {
+                    "end": "3.776",
+                    "word": "lá cây",
+                    "start": "1.924"
+                },
+                {
+                    "end": "5.628",
+                    "word": "cái cây",
+                    "start": "3.776"
+                },
+                {
+                    "end": "7.359",
+                    "word": "lòng đất",
+                    "start": "5.628"
+                }
+            ],
+            "nar_audio_en": "WAP-sentence-2-en.mp3",
+            "nar_audio_trans": "VI_nar_fe25be4d-5e31-4022-b2da-8ebaaa1cd368.mp3",
+            "nar_timecode_trans": null,
+            "nar_timecode_en": null
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "Does it grow on a **? Yes!",
+            "en_trans": "vine_cây leo,bush_bụi cây,tree_cái cây,seed_hạt giống",
+            "en_headline_id": 3,
+            "trans_headline_id": 3,
+            "image": "Potato-VINE-games.jpg",
+            "page_no": "25",
+            "page_type": "game-sentence",
+            "page_type_id": 6,
+            "sw_name": "Comp-Read",
+            "skill": "read, listen",
+            "trans_answer": "vine_cây leo",
+            "trans_en": "",
+            "trans_text": "Có phải nó mọc ở trên một **? Đúng rồi!",
+            "en_headline_audio": "EN_headline_3.mp3",
+            "trans_headline_audio": "VI_headline_3.mp3",
+            "en_headline_text": "Complete the sentence!",
+            "trans_headline_text": "Hãy hoàn thành câu!",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_25.mp3",
+            "trans_vocab_audio": "VI_choice_25.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.78",
+                    "word": "vine",
+                    "start": "0"
+                },
+                {
+                    "end": "3.576",
+                    "word": "bush",
+                    "start": "1.78"
+                },
+                {
+                    "end": "5.27",
+                    "word": "tree",
+                    "start": "3.576"
+                },
+                {
+                    "end": "7.101",
+                    "word": "seed",
+                    "start": "5.27"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.756",
+                    "word": "cây leo",
+                    "start": "0"
+                },
+                {
+                    "end": "3.68",
+                    "word": "bụi cây",
+                    "start": "1.756"
+                },
+                {
+                    "end": "5.532",
+                    "word": "cái cây",
+                    "start": "3.68"
+                },
+                {
+                    "end": "7.503",
+                    "word": "hạt giống",
+                    "start": "5.532"
+                }
+            ],
+            "nar_audio_en": "WAP-sentence-3-en.mp3",
+            "nar_audio_trans": "VI_nar_a5484272-2fea-4f66-ad85-2a84bf976406.mp3",
+            "nar_timecode_trans": null,
+            "nar_timecode_en": null
+        },
+        {
+            "assessment": "RECALL",
+            "crop": "0 15,0 15,0 15,0 15",
+            "en_text": "Retell the story!",
+            "en_trans": "First ..._Đầu tiên...,Next ..._Tiếp theo...,Then ..._Sau đó...,Last ..._Cuối cùng...",
+            "en_headline_id": 4,
+            "trans_headline_id": 4,
+            "image": "final_p08.jpg,final_p09.jpg,final_p11.jpg,final_p14.jpg",
+            "page_no": "26",
+            "page_type": "game-comprehension",
+            "page_type_id": 7,
+            "sw_name": "Speak-Retell",
+            "skill": "read,speak",
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "Kể lại câu chuyện đi!",
+            "en_headline_audio": "EN_headline_4.mp3",
+            "trans_headline_audio": "VI_headline_4.mp3",
+            "en_headline_text": "Retell the story!",
+            "trans_headline_text": "Hãy kể lại câu chuyện.",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null
+        },
+        {
+            "assessment": "READ_ALOUD",
+            "crop": null,
+            "en_text": "||\t\tWhere does that potato come from?||\t\tDoes it grow on a tree? No!  Does it grow on a bush?  No!||\t\tDoes it grow on a vine? Yes!||\t\tFirst, that potato is a seed.  Then, it grows roots.||\t\tThen it grows leaves. Every day the potato grows bigger.||\t\tFinally, it is time to dig it up.||\t\tSo, what do you do with a potato? Eat it!||  ",
+            "en_trans": "",
+            "en_headline_id": 6,
+            "trans_headline_id": 6,
+            "image": null,
+            "page_no": "27",
+            "page_type": "game-comprehension",
+            "page_type_id": 8,
+            "sw_name": "Speak-Read aloud",
+            "skill": "read,speak",
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "|| Củ khoai tây đó đến từ đâu vậy?|| Có phải nó mọc ở trên một cái cây không? Không đâu! Có phải nó mọc ở trên một bụi cây không? Không đâu!|| Có phải nó mọc ở trên một cây leo không? Đúng rồi!|| Đầu tiên, củ khoai tây đó là một hạt giống. Sau đó, nó mọc rễ ra.|| Sau đó nó mọc thêm lá. Mỗi ngày củ khoai tây lớn hơn.|| Cuối cùng, đã đến lúc để đào nó lên.|| Vậy thì, bạn làm gì với một củ khoai tây? Ăn nó!||",
+            "en_headline_audio": "EN_headline_6.mp3",
+            "trans_headline_audio": "VI_headline_6.mp3",
+            "en_headline_text": "Read out loud!",
+            "trans_headline_text": "Hãy đọc to!",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null
+        },
+        {
+            "assessment": "DEPTH_OF_KNOWLEDGE",
+            "crop": "10",
+            "en_text": "Where do potatoes grow?",
+            "en_trans": "",
+            "en_headline_id": 7,
+            "trans_headline_id": 7,
+            "image": "final_p06.jpg",
+            "page_no": "28",
+            "page_type": "game-comprehension",
+            "page_type_id": 9,
+            "sw_name": "Speak-Depth of Knowledge",
+            "skill": "read,speak",
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "Củ khoai tây mọc lên ở đâu?",
+            "en_headline_audio": "EN_headline_7.mp3",
+            "trans_headline_audio": "VI_headline_7.mp3",
+            "en_headline_text": "Record your answer.",
+            "trans_headline_text": "Hãy ghi lại câu trả lời của bạn.",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "nar_audio_en": "WAP-speak-3-en.mp3",
+            "nar_audio_trans": "VI_qn_3cfd15eb-7801-457b-8c06-52dc3f64eb95.mp3"
+        },
+        {
+            "assessment": "RECOUNT",
+            "crop": "10",
+            "en_text": "Write a sentence about this picture.",
+            "en_trans": "",
+            "en_headline_id": 8,
+            "trans_headline_id": 8,
+            "image": "final_p06.jpg",
+            "page_no": "29",
+            "page_type": "game-comprehension",
+            "page_type_id": 10,
+            "sw_name": "Write-Recount",
+            "skill": "write",
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "Viết một câu về bức tranh này.",
+            "en_headline_audio": "EN_headline_8.mp3",
+            "trans_headline_audio": "VI_headline_8.mp3",
+            "en_headline_text": "Write a sentence about this picture.",
+            "trans_headline_text": "Hãy viết một câu về bức ảnh này.",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null
+        },
+        {
+            "assessment": "INFERENCE",
+            "crop": "10",
+            "en_text": "When is it time to dig up a potato?",
+            "en_trans": "",
+            "en_headline_id": 9,
+            "trans_headline_id": 9,
+            "image": "final_p12.jpg",
+            "page_no": "30",
+            "page_type": "game-comprehension",
+            "page_type_id": 11,
+            "sw_name": "Write-Inference",
+            "skill": "read,write,listen",
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "Khi nào là lúc để đào một củ khoai tây lên?",
+            "en_headline_audio": "EN_headline_9.mp3",
+            "trans_headline_audio": "VI_headline_9.mp3",
+            "en_headline_text": "Write  your answer.",
+            "trans_headline_text": "Hãy viết câu trả lời của bạn.",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "nar_audio_en": "WAP-write-2-en.mp3",
+            "nar_audio_trans": "VI_qn_6c1b7187-6bc2-47a3-a0d5-4a7e924c01be.mp3"
+        },
+        {
+            "assessment": "OPINION",
+            "crop": "10",
+            "en_text": "What did you like about the story?",
+            "en_trans": "",
+            "en_headline_id": 10,
+            "trans_headline_id": 10,
+            "image": "Potato-Title.jpg",
+            "page_no": "31",
+            "page_type": "game-comprehension",
+            "page_type_id": 12,
+            "sw_name": "Write-Opinion",
+            "skill": "write",
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "Bạn thích điều gì về câu chuyện?",
+            "en_headline_audio": "EN_headline_10.mp3",
+            "trans_headline_audio": "VI_headline_10.mp3",
+            "en_headline_text": "Write  your answer.",
+            "trans_headline_text": "Hãy viết câu trả lời của bạn.",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "nar_audio_en": "WhatDidYouLike-EN.mp3",
+            "nar_audio_trans": "VI_qn_461be031-0c8b-4b65-815e-5405bd2edc05.mp3"
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "Match the words",
+            "en_trans": "the potato_khoai tây,the vine_cây leo,the root_rễ cây,the leaf_cái lá,the ground_lòng đất,the seed_hạt giống",
+            "en_headline_id": 11,
+            "trans_headline_id": 11,
+            "image": null,
+            "page_no": "32",
+            "page_type": "game-words",
+            "page_type_id": 13,
+            "sw_name": "Match the Words",
+            "skill": null,
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "Khớp các từ",
+            "en_headline_audio": "EN_headline_11.mp3",
+            "trans_headline_audio": "VI_headline_11.mp3",
+            "en_headline_text": "Match the words!",
+            "trans_headline_text": "Hãy nối các từ với nhau!",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "Cynthia Harrison Barbera||Mafe Pulido Duarte||Stephanie Lin",
+            "en_trans": "",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "Potato-Title.jpg",
+            "page_no": "33",
+            "page_type": "credits",
+            "page_type_id": 14,
+            "sw_name": "Credits",
+            "skill": null,
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": [
+                "Written by:Cynthia Harrison Barbera",
+                "Translated by:Mafe Pulido Duarte",
+                "Illustrated by:Stephanie Lin"
+            ],
+            "credit_data_trans": [
+                "Được viết bởi:Cynthia Harrison Barbera",
+                "Được dịch bởi:Mafe Pulido Duarte",
+                "Minh họa bởi:Stephanie Lin"
+            ],
+            "book_name": "WowAPotato"
+        }
+    ]
+}

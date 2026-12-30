@@ -1,0 +1,3841 @@
+{
+    "data": [
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "Wow! A Potato!",
+            "en_trans": "",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "thumbnail.jpg",
+            "page_no": "0",
+            "page_type": "meta",
+            "page_type_id": 1,
+            "sw_name": "Thumbnail",
+            "skill": null,
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "Wow! May Patatas!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Wow! A Potato! ",
+            "en_trans": "wow_wow,a_isa,potato_patatas",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "Potato-Title.jpg",
+            "page_no": "1",
+            "page_type": "title",
+            "page_type_id": 3,
+            "sw_name": "Title",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "wow_wow,may_there is,patatas_potato",
+            "trans_text": "Wow! May Patatas!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_1.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.58",
+                    "word": "wow",
+                    "start": "0"
+                },
+                {
+                    "end": "2.974",
+                    "word": "a",
+                    "start": "1.58"
+                },
+                {
+                    "end": "5.006",
+                    "word": "potato",
+                    "start": "2.974"
+                },
+                {
+                    "end": "6.59",
+                    "word": "wow",
+                    "start": "5.01"
+                },
+                {
+                    "end": "8.51",
+                    "word": "there is",
+                    "start": "6.59"
+                },
+                {
+                    "end": "10.54",
+                    "word": "potato",
+                    "start": "8.51"
+                }
+            ],
+            "trans_vocab_audio": "TL_dictionary_1.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.564",
+                    "word": "wow",
+                    "start": "0"
+                },
+                {
+                    "end": "3.056",
+                    "word": "may",
+                    "start": "1.564"
+                },
+                {
+                    "end": "5.244",
+                    "word": "patatas",
+                    "start": "3.056"
+                },
+                {
+                    "end": "6.8",
+                    "word": "wow",
+                    "start": "5.24"
+                },
+                {
+                    "end": "8.37",
+                    "word": "isa",
+                    "start": "6.8"
+                },
+                {
+                    "end": "10.56",
+                    "word": "patatas",
+                    "start": "8.37"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-Title.mp3",
+            "nar_audio_trans": "TL_nar_45e3a67b-a8fb-451d-a8be-8340eef1535f.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Wow!",
+                    "narrator": 0
+                },
+                {
+                    "word": "May",
+                    "narrator": 0.9
+                },
+                {
+                    "word": "Patatas!",
+                    "narrator": 1.81
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Wow!",
+                    "narrator": 0
+                },
+                {
+                    "word": "A",
+                    "narrator": 1.03
+                },
+                {
+                    "word": "Potato!",
+                    "narrator": 2.05
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Wow! A potato! ",
+            "en_trans": "wow_wow,a_isa,potato_patatas",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "final_p01.jpg",
+            "page_no": "2",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "wow_wow,may_there is,patatas_potato",
+            "trans_text": "Wow! May patatas!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_2.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.58",
+                    "word": "wow",
+                    "start": "0"
+                },
+                {
+                    "end": "2.974",
+                    "word": "a",
+                    "start": "1.58"
+                },
+                {
+                    "end": "5.006",
+                    "word": "potato",
+                    "start": "2.974"
+                },
+                {
+                    "end": "6.59",
+                    "word": "wow",
+                    "start": "5.01"
+                },
+                {
+                    "end": "8.51",
+                    "word": "there is",
+                    "start": "6.59"
+                },
+                {
+                    "end": "10.54",
+                    "word": "potato",
+                    "start": "8.51"
+                }
+            ],
+            "trans_vocab_audio": "TL_dictionary_2.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.564",
+                    "word": "wow",
+                    "start": "0"
+                },
+                {
+                    "end": "3.056",
+                    "word": "may",
+                    "start": "1.564"
+                },
+                {
+                    "end": "5.244",
+                    "word": "patatas",
+                    "start": "3.056"
+                },
+                {
+                    "end": "6.8",
+                    "word": "wow",
+                    "start": "5.24"
+                },
+                {
+                    "end": "8.37",
+                    "word": "isa",
+                    "start": "6.8"
+                },
+                {
+                    "end": "10.56",
+                    "word": "patatas",
+                    "start": "8.37"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p1.mp3",
+            "nar_audio_trans": "TL_nar_9c2b09b1-66d1-42bc-9984-6a9bda673272.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Wow!",
+                    "narrator": 0
+                },
+                {
+                    "word": "May",
+                    "narrator": 0.9
+                },
+                {
+                    "word": "patatas!",
+                    "narrator": 1.81
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Wow!",
+                    "narrator": 0
+                },
+                {
+                    "word": "A",
+                    "narrator": 0.9
+                },
+                {
+                    "word": "potato!",
+                    "narrator": 1.79
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Where does that potato come from? ",
+            "en_trans": "where does_saan,that_iyan,potato_patatas,come from_galing",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "final_p02.jpg",
+            "page_no": "3",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "saan_where,galing_come from,ang patatas_potato,na iyan_that",
+            "trans_text": "Saan galing ang patatas na iyan?",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_3.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "2.168",
+                    "word": "where does",
+                    "start": "0"
+                },
+                {
+                    "end": "3.888",
+                    "word": "that",
+                    "start": "2.168"
+                },
+                {
+                    "end": "5.92",
+                    "word": "potato",
+                    "start": "3.888"
+                },
+                {
+                    "end": "7.859",
+                    "word": "come from",
+                    "start": "5.92"
+                },
+                {
+                    "end": "9.55",
+                    "word": "where",
+                    "start": "7.86"
+                },
+                {
+                    "end": "11.49",
+                    "word": "come from",
+                    "start": "9.55"
+                },
+                {
+                    "end": "13.53",
+                    "word": "potato",
+                    "start": "11.49"
+                },
+                {
+                    "end": "15.25",
+                    "word": "that",
+                    "start": "13.53"
+                }
+            ],
+            "trans_vocab_audio": "TL_dictionary_3.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.828",
+                    "word": "saan",
+                    "start": "0"
+                },
+                {
+                    "end": "3.512",
+                    "word": "galing",
+                    "start": "1.828"
+                },
+                {
+                    "end": "5.916",
+                    "word": "ang patatas",
+                    "start": "3.512"
+                },
+                {
+                    "end": "7.84",
+                    "word": "na iyan",
+                    "start": "5.916"
+                },
+                {
+                    "end": "9.67",
+                    "word": "saan",
+                    "start": "7.84"
+                },
+                {
+                    "end": "11.38",
+                    "word": "iyan",
+                    "start": "9.67"
+                },
+                {
+                    "end": "13.56",
+                    "word": "patatas",
+                    "start": "11.38"
+                },
+                {
+                    "end": "15.25",
+                    "word": "galing",
+                    "start": "13.56"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p2.mp3",
+            "nar_audio_trans": "TL_nar_b7eaedcd-7dea-429a-979c-011d96395a35.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Saan",
+                    "narrator": 0
+                },
+                {
+                    "word": "galing",
+                    "narrator": 0.54
+                },
+                {
+                    "word": "ang patatas",
+                    "narrator": 1.08
+                },
+                {
+                    "word": "na iyan?",
+                    "narrator": 2.16
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Where does",
+                    "narrator": 0
+                },
+                {
+                    "word": "that",
+                    "narrator": 1.0
+                },
+                {
+                    "word": "potato",
+                    "narrator": 1.5
+                },
+                {
+                    "word": "come from?",
+                    "narrator": 2.0
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Does it grow on a tree? No! ",
+            "en_trans": "does it_ito,grow_tumutubo,on_sa,a_isa,tree_puno,no_hindi",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "final_p03.jpg",
+            "page_no": "4",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "tumutubo ba_grow,ito_it,sa_on,puno_tree,hindi_no",
+            "trans_text": "Tumutubo ba ito sa puno? Hindi!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_4.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.812",
+                    "word": "does it",
+                    "start": "0"
+                },
+                {
+                    "end": "3.598",
+                    "word": "grow",
+                    "start": "1.812"
+                },
+                {
+                    "end": "5.182",
+                    "word": "on",
+                    "start": "3.598"
+                },
+                {
+                    "end": "6.575",
+                    "word": "a",
+                    "start": "5.182"
+                },
+                {
+                    "end": "8.269",
+                    "word": "tree",
+                    "start": "6.575"
+                },
+                {
+                    "end": "9.921",
+                    "word": "no",
+                    "start": "8.269"
+                },
+                {
+                    "end": "11.71",
+                    "word": "grow",
+                    "start": "9.92"
+                },
+                {
+                    "end": "13.21",
+                    "word": "it",
+                    "start": "11.71"
+                },
+                {
+                    "end": "14.79",
+                    "word": "on",
+                    "start": "13.21"
+                },
+                {
+                    "end": "16.49",
+                    "word": "tree",
+                    "start": "14.79"
+                },
+                {
+                    "end": "18.14",
+                    "word": "no",
+                    "start": "16.49"
+                }
+            ],
+            "trans_vocab_audio": "TL_dictionary_4.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "2.236",
+                    "word": "tumutubo ba",
+                    "start": "0"
+                },
+                {
+                    "end": "3.776",
+                    "word": "ito",
+                    "start": "2.236"
+                },
+                {
+                    "end": "5.244",
+                    "word": "sa",
+                    "start": "3.776"
+                },
+                {
+                    "end": "6.808",
+                    "word": "puno",
+                    "start": "5.244"
+                },
+                {
+                    "end": "8.467",
+                    "word": "hindi",
+                    "start": "6.808"
+                },
+                {
+                    "end": "10.01",
+                    "word": "ito",
+                    "start": "8.47"
+                },
+                {
+                    "end": "11.98",
+                    "word": "tumutubo",
+                    "start": "10.01"
+                },
+                {
+                    "end": "13.45",
+                    "word": "sa",
+                    "start": "11.98"
+                },
+                {
+                    "end": "15.01",
+                    "word": "isa",
+                    "start": "13.45"
+                },
+                {
+                    "end": "16.58",
+                    "word": "puno",
+                    "start": "15.01"
+                },
+                {
+                    "end": "18.24",
+                    "word": "hindi",
+                    "start": "16.58"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p3.mp3",
+            "nar_audio_trans": "TL_nar_214c99a6-fc16-453d-a32a-50d871a5c2b0.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Tumutubo ba",
+                    "narrator": 0
+                },
+                {
+                    "word": "ito",
+                    "narrator": 1.26
+                },
+                {
+                    "word": "sa",
+                    "narrator": 1.88
+                },
+                {
+                    "word": "puno?",
+                    "narrator": 2.51
+                },
+                {
+                    "word": "Hindi!",
+                    "narrator": 3.14
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Does it",
+                    "narrator": 0
+                },
+                {
+                    "word": "grow",
+                    "narrator": 1.12
+                },
+                {
+                    "word": "on",
+                    "narrator": 1.68
+                },
+                {
+                    "word": "a",
+                    "narrator": 2.24
+                },
+                {
+                    "word": "tree?",
+                    "narrator": 2.8
+                },
+                {
+                    "word": "No!",
+                    "narrator": 3.36
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Does it grow on a bush? No! ",
+            "en_trans": "does it_ito,grow_tumutubo,on_sa,a_isa,bush_palumpong,no_hindi",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "final_p04.jpg",
+            "page_no": "5",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "tumutubo ba_grow,ito_it,sa_on,palumpong_bush,hindi_no",
+            "trans_text": "Tumutubo ba ito sa palumpong? Hindi!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_5.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.812",
+                    "word": "does it",
+                    "start": "0"
+                },
+                {
+                    "end": "3.598",
+                    "word": "grow",
+                    "start": "1.812"
+                },
+                {
+                    "end": "5.182",
+                    "word": "on",
+                    "start": "3.598"
+                },
+                {
+                    "end": "6.575",
+                    "word": "a",
+                    "start": "5.182"
+                },
+                {
+                    "end": "8.371",
+                    "word": "bush",
+                    "start": "6.575"
+                },
+                {
+                    "end": "10.023",
+                    "word": "no",
+                    "start": "8.371"
+                },
+                {
+                    "end": "11.81",
+                    "word": "grow",
+                    "start": "10.02"
+                },
+                {
+                    "end": "13.31",
+                    "word": "it",
+                    "start": "11.81"
+                },
+                {
+                    "end": "14.89",
+                    "word": "on",
+                    "start": "13.31"
+                },
+                {
+                    "end": "16.69",
+                    "word": "bush",
+                    "start": "14.89"
+                },
+                {
+                    "end": "18.34",
+                    "word": "no",
+                    "start": "16.69"
+                }
+            ],
+            "trans_vocab_audio": "TL_dictionary_5.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "2.236",
+                    "word": "tumutubo ba",
+                    "start": "0"
+                },
+                {
+                    "end": "3.776",
+                    "word": "ito",
+                    "start": "2.236"
+                },
+                {
+                    "end": "5.244",
+                    "word": "sa",
+                    "start": "3.776"
+                },
+                {
+                    "end": "7.072",
+                    "word": "palumpong",
+                    "start": "5.244"
+                },
+                {
+                    "end": "8.731",
+                    "word": "hindi",
+                    "start": "7.072"
+                },
+                {
+                    "end": "10.27",
+                    "word": "ito",
+                    "start": "8.73"
+                },
+                {
+                    "end": "12.24",
+                    "word": "tumutubo",
+                    "start": "10.27"
+                },
+                {
+                    "end": "13.71",
+                    "word": "sa",
+                    "start": "12.24"
+                },
+                {
+                    "end": "15.27",
+                    "word": "isa",
+                    "start": "13.71"
+                },
+                {
+                    "end": "17.1",
+                    "word": "palumpong",
+                    "start": "15.27"
+                },
+                {
+                    "end": "18.76",
+                    "word": "hindi",
+                    "start": "17.1"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p4.mp3",
+            "nar_audio_trans": "TL_nar_4fa9dc28-a03c-4136-aa74-fd750f702772.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Tumutubo ba",
+                    "narrator": 0
+                },
+                {
+                    "word": "ito",
+                    "narrator": 1.36
+                },
+                {
+                    "word": "sa",
+                    "narrator": 2.04
+                },
+                {
+                    "word": "palumpong?",
+                    "narrator": 2.72
+                },
+                {
+                    "word": "Hindi!",
+                    "narrator": 3.4
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Does it",
+                    "narrator": 0
+                },
+                {
+                    "word": "grow",
+                    "narrator": 1.18
+                },
+                {
+                    "word": "on",
+                    "narrator": 1.77
+                },
+                {
+                    "word": "a",
+                    "narrator": 2.36
+                },
+                {
+                    "word": "bush?",
+                    "narrator": 2.95
+                },
+                {
+                    "word": "No!",
+                    "narrator": 3.54
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Does it grow on a vine? Yes! ",
+            "en_trans": "does it_ito,grow_tumutubo,on_sa,a_isa,vine_baging,yes_oo",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "final_p05.jpg",
+            "page_no": "6",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "tumutubo ba_grow,ito_it,sa_on,baging_vine,oo_yes",
+            "trans_text": "Tumutubo ba ito sa baging? Oo!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_6.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.812",
+                    "word": "does it",
+                    "start": "0"
+                },
+                {
+                    "end": "3.598",
+                    "word": "grow",
+                    "start": "1.812"
+                },
+                {
+                    "end": "5.182",
+                    "word": "on",
+                    "start": "3.598"
+                },
+                {
+                    "end": "6.575",
+                    "word": "a",
+                    "start": "5.182"
+                },
+                {
+                    "end": "8.355",
+                    "word": "vine",
+                    "start": "6.575"
+                },
+                {
+                    "end": "10.153",
+                    "word": "yes",
+                    "start": "8.355"
+                },
+                {
+                    "end": "11.94",
+                    "word": "grow",
+                    "start": "10.15"
+                },
+                {
+                    "end": "13.44",
+                    "word": "it",
+                    "start": "11.94"
+                },
+                {
+                    "end": "15.02",
+                    "word": "on",
+                    "start": "13.44"
+                },
+                {
+                    "end": "16.8",
+                    "word": "vine",
+                    "start": "15.02"
+                },
+                {
+                    "end": "18.6",
+                    "word": "yes",
+                    "start": "16.8"
+                }
+            ],
+            "trans_vocab_audio": "TL_dictionary_6.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "2.236",
+                    "word": "tumutubo ba",
+                    "start": "0"
+                },
+                {
+                    "end": "3.776",
+                    "word": "ito",
+                    "start": "2.236"
+                },
+                {
+                    "end": "5.244",
+                    "word": "sa",
+                    "start": "3.776"
+                },
+                {
+                    "end": "6.952",
+                    "word": "baging",
+                    "start": "5.244"
+                },
+                {
+                    "end": "8.587",
+                    "word": "oo",
+                    "start": "6.952"
+                },
+                {
+                    "end": "10.13",
+                    "word": "ito",
+                    "start": "8.59"
+                },
+                {
+                    "end": "12.1",
+                    "word": "tumutubo",
+                    "start": "10.13"
+                },
+                {
+                    "end": "13.57",
+                    "word": "sa",
+                    "start": "12.1"
+                },
+                {
+                    "end": "15.13",
+                    "word": "isa",
+                    "start": "13.57"
+                },
+                {
+                    "end": "16.84",
+                    "word": "baging",
+                    "start": "15.13"
+                },
+                {
+                    "end": "18.48",
+                    "word": "oo",
+                    "start": "16.84"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p5.mp3",
+            "nar_audio_trans": "TL_nar_f0f1953a-3b6c-4916-be4b-1e24b005bb00.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Tumutubo ba",
+                    "narrator": 0
+                },
+                {
+                    "word": "ito",
+                    "narrator": 1.3
+                },
+                {
+                    "word": "sa",
+                    "narrator": 1.94
+                },
+                {
+                    "word": "baging?",
+                    "narrator": 2.59
+                },
+                {
+                    "word": "Oo!",
+                    "narrator": 3.24
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Does it",
+                    "narrator": 0
+                },
+                {
+                    "word": "grow",
+                    "narrator": 1.17
+                },
+                {
+                    "word": "on",
+                    "narrator": 1.76
+                },
+                {
+                    "word": "a",
+                    "narrator": 2.34
+                },
+                {
+                    "word": "vine?",
+                    "narrator": 2.93
+                },
+                {
+                    "word": "Yes!",
+                    "narrator": 3.52
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Does it grow under the ground? Yes! ",
+            "en_trans": "does it_ito,grow_tumutubo,under_sa ilalim,the ground_lupa,yes_oo",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "final_p06.jpg",
+            "page_no": "7",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "tumutubo ba_grow,ito_it,sa ilalim_under,ng_the,lupa_ground,oo_yes",
+            "trans_text": "Tumutubo ba ito sa ilalim ng lupa? Oo!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_7.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.812",
+                    "word": "does it",
+                    "start": "0"
+                },
+                {
+                    "end": "3.598",
+                    "word": "grow",
+                    "start": "1.812"
+                },
+                {
+                    "end": "5.292",
+                    "word": "under",
+                    "start": "3.598"
+                },
+                {
+                    "end": "7.293",
+                    "word": "the ground",
+                    "start": "5.292"
+                },
+                {
+                    "end": "9.091",
+                    "word": "yes",
+                    "start": "7.293"
+                },
+                {
+                    "end": "10.88",
+                    "word": "grow",
+                    "start": "9.09"
+                },
+                {
+                    "end": "12.38",
+                    "word": "it",
+                    "start": "10.88"
+                },
+                {
+                    "end": "14.07",
+                    "word": "under",
+                    "start": "12.38"
+                },
+                {
+                    "end": "15.7",
+                    "word": "the",
+                    "start": "14.07"
+                },
+                {
+                    "end": "17.52",
+                    "word": "ground",
+                    "start": "15.7"
+                },
+                {
+                    "end": "19.32",
+                    "word": "yes",
+                    "start": "17.52"
+                }
+            ],
+            "trans_vocab_audio": "TL_dictionary_7.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "2.236",
+                    "word": "tumutubo ba",
+                    "start": "0"
+                },
+                {
+                    "end": "3.776",
+                    "word": "ito",
+                    "start": "2.236"
+                },
+                {
+                    "end": "5.868",
+                    "word": "sa ilalim",
+                    "start": "3.776"
+                },
+                {
+                    "end": "7.311",
+                    "word": "ng",
+                    "start": "5.868"
+                },
+                {
+                    "end": "8.923",
+                    "word": "lupa",
+                    "start": "7.311"
+                },
+                {
+                    "end": "10.559",
+                    "word": "oo",
+                    "start": "8.923"
+                },
+                {
+                    "end": "12.1",
+                    "word": "ito",
+                    "start": "10.56"
+                },
+                {
+                    "end": "14.07",
+                    "word": "tumutubo",
+                    "start": "12.1"
+                },
+                {
+                    "end": "16.16",
+                    "word": "sa ilalim",
+                    "start": "14.07"
+                },
+                {
+                    "end": "17.77",
+                    "word": "lupa",
+                    "start": "16.16"
+                },
+                {
+                    "end": "19.41",
+                    "word": "oo",
+                    "start": "17.77"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p6.mp3",
+            "nar_audio_trans": "TL_nar_16016005-970a-4397-9743-0e525a065e92.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Tumutubo ba",
+                    "narrator": 0
+                },
+                {
+                    "word": "ito",
+                    "narrator": 1.16
+                },
+                {
+                    "word": "sa ilalim",
+                    "narrator": 1.75
+                },
+                {
+                    "word": "ng",
+                    "narrator": 2.91
+                },
+                {
+                    "word": "lupa?",
+                    "narrator": 3.49
+                },
+                {
+                    "word": "Oo!",
+                    "narrator": 4.07
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Does it",
+                    "narrator": 0
+                },
+                {
+                    "word": "grow",
+                    "narrator": 1.25
+                },
+                {
+                    "word": "under",
+                    "narrator": 1.88
+                },
+                {
+                    "word": "the ground?",
+                    "narrator": 2.51
+                },
+                {
+                    "word": "Yes!",
+                    "narrator": 3.76
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " First, that potato is a seed. ",
+            "en_trans": "first_una,that_iyan,potato_patatas,is_ay,a_isa,seed_buto",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "final_p07.jpg",
+            "page_no": "8",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "nagsimula_started,ang patatas_potato,na iyan_that,bilang_as,buto_seed",
+            "trans_text": "Nagsimula ang patatas na iyan bilang buto.",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_8.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.992",
+                    "word": "first",
+                    "start": "0"
+                },
+                {
+                    "end": "3.712",
+                    "word": "that",
+                    "start": "1.992"
+                },
+                {
+                    "end": "5.744",
+                    "word": "potato",
+                    "start": "3.712"
+                },
+                {
+                    "end": "7.349",
+                    "word": "is",
+                    "start": "5.744"
+                },
+                {
+                    "end": "8.743",
+                    "word": "a",
+                    "start": "7.349"
+                },
+                {
+                    "end": "10.575",
+                    "word": "seed",
+                    "start": "8.743"
+                },
+                {
+                    "end": "12.47",
+                    "word": "started",
+                    "start": "10.58"
+                },
+                {
+                    "end": "14.51",
+                    "word": "potato",
+                    "start": "12.47"
+                },
+                {
+                    "end": "16.23",
+                    "word": "that",
+                    "start": "14.51"
+                },
+                {
+                    "end": "17.85",
+                    "word": "as",
+                    "start": "16.23"
+                },
+                {
+                    "end": "19.68",
+                    "word": "seed",
+                    "start": "17.85"
+                }
+            ],
+            "trans_vocab_audio": "TL_dictionary_8.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "2.02",
+                    "word": "nagsimula",
+                    "start": "0"
+                },
+                {
+                    "end": "4.424",
+                    "word": "ang patatas",
+                    "start": "2.02"
+                },
+                {
+                    "end": "6.348",
+                    "word": "na iyan",
+                    "start": "4.424"
+                },
+                {
+                    "end": "8.008",
+                    "word": "bilang",
+                    "start": "6.348"
+                },
+                {
+                    "end": "9.667",
+                    "word": "buto",
+                    "start": "8.008"
+                },
+                {
+                    "end": "11.21",
+                    "word": "una",
+                    "start": "9.67"
+                },
+                {
+                    "end": "12.92",
+                    "word": "iyan",
+                    "start": "11.21"
+                },
+                {
+                    "end": "15.11",
+                    "word": "patatas",
+                    "start": "12.92"
+                },
+                {
+                    "end": "16.53",
+                    "word": "ay",
+                    "start": "15.11"
+                },
+                {
+                    "end": "18.09",
+                    "word": "isa",
+                    "start": "16.53"
+                },
+                {
+                    "end": "19.75",
+                    "word": "buto",
+                    "start": "18.09"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p7.mp3",
+            "nar_audio_trans": "TL_nar_89663303-1f70-40da-b906-0b3d85708569.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Nagsimula",
+                    "narrator": 0
+                },
+                {
+                    "word": "ang patatas",
+                    "narrator": 0.57
+                },
+                {
+                    "word": "na iyan",
+                    "narrator": 1.7
+                },
+                {
+                    "word": "bilang",
+                    "narrator": 2.83
+                },
+                {
+                    "word": "buto.",
+                    "narrator": 3.39
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "First,",
+                    "narrator": 0
+                },
+                {
+                    "word": "that",
+                    "narrator": 0.59
+                },
+                {
+                    "word": "potato",
+                    "narrator": 1.18
+                },
+                {
+                    "word": "is",
+                    "narrator": 1.78
+                },
+                {
+                    "word": "a",
+                    "narrator": 2.37
+                },
+                {
+                    "word": "seed.",
+                    "narrator": 2.96
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Then, it grows roots. ",
+            "en_trans": "then_pagkatapos,it_ito,grows_tinutubuan,roots_mga ugat",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "final_p08.jpg",
+            "page_no": "9",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "pagkatapos_then,tinutubuan_grow,ito_it,ng mga ugat_roots",
+            "trans_text": "Pagkatapos, tinutubuan ito ng mga ugat.",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_9.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.764",
+                    "word": "then",
+                    "start": "0"
+                },
+                {
+                    "end": "3.268",
+                    "word": "it",
+                    "start": "1.764"
+                },
+                {
+                    "end": "5.204",
+                    "word": "grows",
+                    "start": "3.268"
+                },
+                {
+                    "end": "7.051",
+                    "word": "roots",
+                    "start": "5.204"
+                },
+                {
+                    "end": "8.81",
+                    "word": "then",
+                    "start": "7.05"
+                },
+                {
+                    "end": "10.6",
+                    "word": "grow",
+                    "start": "8.81"
+                },
+                {
+                    "end": "12.1",
+                    "word": "it",
+                    "start": "10.6"
+                },
+                {
+                    "end": "13.95",
+                    "word": "roots",
+                    "start": "12.1"
+                }
+            ],
+            "trans_vocab_audio": "TL_dictionary_9.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "2.356",
+                    "word": "pagkatapos",
+                    "start": "0"
+                },
+                {
+                    "end": "4.664",
+                    "word": "tinutubuan",
+                    "start": "2.356"
+                },
+                {
+                    "end": "6.204",
+                    "word": "ito",
+                    "start": "4.664"
+                },
+                {
+                    "end": "8.271",
+                    "word": "ng mga ugat",
+                    "start": "6.204"
+                },
+                {
+                    "end": "10.63",
+                    "word": "pagkatapos",
+                    "start": "8.27"
+                },
+                {
+                    "end": "12.17",
+                    "word": "ito",
+                    "start": "10.63"
+                },
+                {
+                    "end": "14.47",
+                    "word": "tinutubuan",
+                    "start": "12.17"
+                },
+                {
+                    "end": "16.37",
+                    "word": "mga ugat",
+                    "start": "14.47"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p8.mp3",
+            "nar_audio_trans": "TL_nar_aa1cb21a-027e-4538-a5f7-36c80e665b4f.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Pagkatapos,",
+                    "narrator": 0
+                },
+                {
+                    "word": "tinutubuan",
+                    "narrator": 0.73
+                },
+                {
+                    "word": "ito",
+                    "narrator": 1.46
+                },
+                {
+                    "word": "ng mga ugat.",
+                    "narrator": 2.2
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Then,",
+                    "narrator": 0
+                },
+                {
+                    "word": "it",
+                    "narrator": 0.61
+                },
+                {
+                    "word": "grows",
+                    "narrator": 1.21
+                },
+                {
+                    "word": "roots.",
+                    "narrator": 1.82
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Then, it grows leaves. ",
+            "en_trans": "then_pagkatapos,it_ito,grows_tinutubuan,leaves_dahon",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "final_p09.jpg",
+            "page_no": "10",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "pagkatapos_then,tinutubuan_grow,ito_it,ng mga dahon_leaves",
+            "trans_text": "Pagkatapos, tinutubuan ito ng mga dahon.",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_10.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.764",
+                    "word": "then",
+                    "start": "0"
+                },
+                {
+                    "end": "3.268",
+                    "word": "it",
+                    "start": "1.764"
+                },
+                {
+                    "end": "5.204",
+                    "word": "grows",
+                    "start": "3.268"
+                },
+                {
+                    "end": "7.155",
+                    "word": "leaves",
+                    "start": "5.204"
+                },
+                {
+                    "end": "8.92",
+                    "word": "then",
+                    "start": "7.16"
+                },
+                {
+                    "end": "10.71",
+                    "word": "grow",
+                    "start": "8.92"
+                },
+                {
+                    "end": "12.21",
+                    "word": "it",
+                    "start": "10.71"
+                },
+                {
+                    "end": "14.16",
+                    "word": "leaves",
+                    "start": "12.21"
+                }
+            ],
+            "trans_vocab_audio": "TL_dictionary_10.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "2.356",
+                    "word": "pagkatapos",
+                    "start": "0"
+                },
+                {
+                    "end": "4.664",
+                    "word": "tinutubuan",
+                    "start": "2.356"
+                },
+                {
+                    "end": "6.204",
+                    "word": "ito",
+                    "start": "4.664"
+                },
+                {
+                    "end": "8.584",
+                    "word": "ng mga dahon",
+                    "start": "6.204"
+                },
+                {
+                    "end": "10.94",
+                    "word": "pagkatapos",
+                    "start": "8.58"
+                },
+                {
+                    "end": "12.48",
+                    "word": "ito",
+                    "start": "10.94"
+                },
+                {
+                    "end": "14.78",
+                    "word": "tinutubuan",
+                    "start": "12.48"
+                },
+                {
+                    "end": "16.66",
+                    "word": "dahon",
+                    "start": "14.78"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p9.mp3",
+            "nar_audio_trans": "TL_nar_68082ce8-80fc-4205-b327-2446765c1fad.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Pagkatapos,",
+                    "narrator": 0
+                },
+                {
+                    "word": "tinutubuan",
+                    "narrator": 0.8
+                },
+                {
+                    "word": "ito",
+                    "narrator": 1.59
+                },
+                {
+                    "word": "ng mga dahon.",
+                    "narrator": 2.39
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Then,",
+                    "narrator": 0
+                },
+                {
+                    "word": "it",
+                    "narrator": 0.66
+                },
+                {
+                    "word": "grows",
+                    "narrator": 1.32
+                },
+                {
+                    "word": "leaves.",
+                    "narrator": 1.98
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Every day, the potato becomes bigger, and bigger, ",
+            "en_trans": "every_bawat,day_araw,the_ang,potato_patatas,becomes_nagiging,bigger_mas malaki,and_at,bigger_mas malaki",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "final_p10.jpg",
+            "page_no": "11",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "bawat_every,araw_day,ang_the,patatas_potato,ay_is ,lumalaki_getting bigger,at_and,lumalaki_getting bigger",
+            "trans_text": "Bawat araw, ang patatas ay lumalaki, at lumalaki, ",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_11.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.73",
+                    "word": "every",
+                    "start": "0"
+                },
+                {
+                    "end": "3.274",
+                    "word": "day",
+                    "start": "1.73"
+                },
+                {
+                    "end": "4.904",
+                    "word": "the",
+                    "start": "3.274"
+                },
+                {
+                    "end": "6.935",
+                    "word": "potato",
+                    "start": "4.904"
+                },
+                {
+                    "end": "8.973",
+                    "word": "becomes",
+                    "start": "6.935"
+                },
+                {
+                    "end": "10.749",
+                    "word": "bigger",
+                    "start": "8.973"
+                },
+                {
+                    "end": "12.355",
+                    "word": "and",
+                    "start": "10.749"
+                },
+                {
+                    "end": "14.131",
+                    "word": "bigger",
+                    "start": "12.355"
+                },
+                {
+                    "end": "15.86",
+                    "word": "every",
+                    "start": "14.13"
+                },
+                {
+                    "end": "17.4",
+                    "word": "day",
+                    "start": "15.86"
+                },
+                {
+                    "end": "19.03",
+                    "word": "the",
+                    "start": "17.4"
+                },
+                {
+                    "end": "21.07",
+                    "word": "potato",
+                    "start": "19.03"
+                },
+                {
+                    "end": "22.67",
+                    "word": "is ",
+                    "start": "21.07"
+                },
+                {
+                    "end": "25.13",
+                    "word": "getting bigger",
+                    "start": "22.67"
+                },
+                {
+                    "end": "26.74",
+                    "word": "and",
+                    "start": "25.13"
+                },
+                {
+                    "end": "29.2",
+                    "word": "getting bigger",
+                    "start": "26.74"
+                }
+            ],
+            "trans_vocab_audio": "TL_dictionary_11.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.612",
+                    "word": "bawat",
+                    "start": "0"
+                },
+                {
+                    "end": "3.272",
+                    "word": "araw",
+                    "start": "1.612"
+                },
+                {
+                    "end": "4.644",
+                    "word": "ang",
+                    "start": "3.272"
+                },
+                {
+                    "end": "6.832",
+                    "word": "patatas",
+                    "start": "4.644"
+                },
+                {
+                    "end": "8.251",
+                    "word": "ay",
+                    "start": "6.832"
+                },
+                {
+                    "end": "10.247",
+                    "word": "lumalaki",
+                    "start": "8.251"
+                },
+                {
+                    "end": "11.499",
+                    "word": "at",
+                    "start": "10.247"
+                },
+                {
+                    "end": "13.495",
+                    "word": "lumalaki",
+                    "start": "11.499"
+                },
+                {
+                    "end": "15.1",
+                    "word": "bawat",
+                    "start": "13.49"
+                },
+                {
+                    "end": "16.76",
+                    "word": "araw",
+                    "start": "15.1"
+                },
+                {
+                    "end": "18.13",
+                    "word": "ang",
+                    "start": "16.76"
+                },
+                {
+                    "end": "20.32",
+                    "word": "patatas",
+                    "start": "18.13"
+                },
+                {
+                    "end": "22.1",
+                    "word": "nagiging",
+                    "start": "20.32"
+                },
+                {
+                    "end": "24.12",
+                    "word": "mas malaki",
+                    "start": "22.1"
+                },
+                {
+                    "end": "25.37",
+                    "word": "at",
+                    "start": "24.12"
+                },
+                {
+                    "end": "27.39",
+                    "word": "mas malaki",
+                    "start": "25.37"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p10.mp3",
+            "nar_audio_trans": "TL_nar_b9cbea77-21ee-4f88-ab89-85f051fda939.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Bawat",
+                    "narrator": 0
+                },
+                {
+                    "word": "araw,",
+                    "narrator": 0.73
+                },
+                {
+                    "word": "ang",
+                    "narrator": 1.45
+                },
+                {
+                    "word": "patatas",
+                    "narrator": 2.18
+                },
+                {
+                    "word": "ay",
+                    "narrator": 2.9
+                },
+                {
+                    "word": "lumalaki,",
+                    "narrator": 3.63
+                },
+                {
+                    "word": "at",
+                    "narrator": 4.36
+                },
+                {
+                    "word": "lumalaki,",
+                    "narrator": 5.08
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Every",
+                    "narrator": 0
+                },
+                {
+                    "word": "day,",
+                    "narrator": 0.72
+                },
+                {
+                    "word": "the",
+                    "narrator": 1.45
+                },
+                {
+                    "word": "potato",
+                    "narrator": 2.17
+                },
+                {
+                    "word": "becomes",
+                    "narrator": 2.9
+                },
+                {
+                    "word": "bigger,",
+                    "narrator": 3.62
+                },
+                {
+                    "word": "and",
+                    "narrator": 4.35
+                },
+                {
+                    "word": "bigger,",
+                    "narrator": 5.07
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " and bigger! ",
+            "en_trans": "and_at,bigger_mas malaki",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "final_p11.jpg",
+            "page_no": "12",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "at_and,lumalaki_getting bigger",
+            "trans_text": "at lumalaki!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_12.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.606",
+                    "word": "and",
+                    "start": "0"
+                },
+                {
+                    "end": "3.382",
+                    "word": "bigger",
+                    "start": "1.606"
+                },
+                {
+                    "end": "4.99",
+                    "word": "and",
+                    "start": "3.38"
+                },
+                {
+                    "end": "7.45",
+                    "word": "getting bigger",
+                    "start": "4.99"
+                }
+            ],
+            "trans_vocab_audio": "TL_dictionary_12.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.252",
+                    "word": "at",
+                    "start": "0"
+                },
+                {
+                    "end": "3.248",
+                    "word": "lumalaki",
+                    "start": "1.252"
+                },
+                {
+                    "end": "4.5",
+                    "word": "at",
+                    "start": "3.25"
+                },
+                {
+                    "end": "6.52",
+                    "word": "mas malaki",
+                    "start": "4.5"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p11.mp3",
+            "nar_audio_trans": "TL_nar_6151a954-3a4b-483d-847e-9c975612d2f5.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "at",
+                    "narrator": 0
+                },
+                {
+                    "word": "lumalaki!",
+                    "narrator": 0.77
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "and",
+                    "narrator": 0
+                },
+                {
+                    "word": "bigger!",
+                    "narrator": 0.98
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Finally, it is time to dig it up. ",
+            "en_trans": "finally_sa wakas,it is time_oras na,to_para,dig_hukayin,it_ito,up_pataas",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "final_p12.jpg",
+            "page_no": "13",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "sa wakas_finally,oras_time,na_now,para_to,hukayin_dig,ito_it",
+            "trans_text": "Sa wakas, oras na para hukayin ito.",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_13.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.963",
+                    "word": "finally",
+                    "start": "0"
+                },
+                {
+                    "end": "4.145",
+                    "word": "it is time",
+                    "start": "1.963"
+                },
+                {
+                    "end": "5.702",
+                    "word": "to",
+                    "start": "4.145"
+                },
+                {
+                    "end": "7.38",
+                    "word": "dig",
+                    "start": "5.702"
+                },
+                {
+                    "end": "8.884",
+                    "word": "it",
+                    "start": "7.38"
+                },
+                {
+                    "end": "10.352",
+                    "word": "up",
+                    "start": "8.884"
+                },
+                {
+                    "end": "12.31",
+                    "word": "finally",
+                    "start": "10.35"
+                },
+                {
+                    "end": "14.07",
+                    "word": "time",
+                    "start": "12.31"
+                },
+                {
+                    "end": "15.68",
+                    "word": "now",
+                    "start": "14.07"
+                },
+                {
+                    "end": "17.24",
+                    "word": "to",
+                    "start": "15.68"
+                },
+                {
+                    "end": "18.92",
+                    "word": "dig",
+                    "start": "17.24"
+                },
+                {
+                    "end": "20.42",
+                    "word": "it",
+                    "start": "18.92"
+                }
+            ],
+            "trans_vocab_audio": "TL_dictionary_13.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "2.212",
+                    "word": "sa wakas",
+                    "start": "0"
+                },
+                {
+                    "end": "4.04",
+                    "word": "oras",
+                    "start": "2.212"
+                },
+                {
+                    "end": "5.388",
+                    "word": "na",
+                    "start": "4.04"
+                },
+                {
+                    "end": "6.904",
+                    "word": "para",
+                    "start": "5.388"
+                },
+                {
+                    "end": "8.947",
+                    "word": "hukayin",
+                    "start": "6.904"
+                },
+                {
+                    "end": "10.487",
+                    "word": "ito",
+                    "start": "8.947"
+                },
+                {
+                    "end": "12.7",
+                    "word": "sa wakas",
+                    "start": "10.49"
+                },
+                {
+                    "end": "14.58",
+                    "word": "oras na",
+                    "start": "12.7"
+                },
+                {
+                    "end": "16.09",
+                    "word": "para",
+                    "start": "14.58"
+                },
+                {
+                    "end": "18.14",
+                    "word": "hukayin",
+                    "start": "16.09"
+                },
+                {
+                    "end": "19.68",
+                    "word": "ito",
+                    "start": "18.14"
+                },
+                {
+                    "end": "21.7",
+                    "word": "pataas",
+                    "start": "19.68"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p12.mp3",
+            "nar_audio_trans": "TL_nar_de39fdca-c2f1-4fab-8391-72447273614c.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Sa wakas,",
+                    "narrator": 0
+                },
+                {
+                    "word": "oras",
+                    "narrator": 1.17
+                },
+                {
+                    "word": "na",
+                    "narrator": 1.75
+                },
+                {
+                    "word": "para",
+                    "narrator": 2.33
+                },
+                {
+                    "word": "hukayin",
+                    "narrator": 2.91
+                },
+                {
+                    "word": "ito.",
+                    "narrator": 3.5
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Finally,",
+                    "narrator": 0
+                },
+                {
+                    "word": "it is time",
+                    "narrator": 0.48
+                },
+                {
+                    "word": "to",
+                    "narrator": 1.93
+                },
+                {
+                    "word": "dig",
+                    "narrator": 2.42
+                },
+                {
+                    "word": "it",
+                    "narrator": 2.9
+                },
+                {
+                    "word": "up.",
+                    "narrator": 3.38
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " So, what do you do with a potato? ",
+            "en_trans": "so_kaya,what_ano,do_gawa,you_mo,do_gawa,with_sa,a_isa,potato_patatas",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "final_p13.jpg",
+            "page_no": "14",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "kaya_so,ano_what,ang gagawin_will do,mo_you,sa_with,patatas_potato",
+            "trans_text": "Kaya, ano ang gagawin mo sa patatas?",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_14.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.698",
+                    "word": "so",
+                    "start": "0"
+                },
+                {
+                    "end": "3.464",
+                    "word": "what",
+                    "start": "1.698"
+                },
+                {
+                    "end": "5.09",
+                    "word": "do",
+                    "start": "3.464"
+                },
+                {
+                    "end": "6.745",
+                    "word": "you",
+                    "start": "5.09"
+                },
+                {
+                    "end": "8.371",
+                    "word": "do",
+                    "start": "6.745"
+                },
+                {
+                    "end": "9.938",
+                    "word": "with",
+                    "start": "8.371"
+                },
+                {
+                    "end": "11.332",
+                    "word": "a",
+                    "start": "9.938"
+                },
+                {
+                    "end": "13.364",
+                    "word": "potato",
+                    "start": "11.332"
+                },
+                {
+                    "end": "15.06",
+                    "word": "so",
+                    "start": "13.36"
+                },
+                {
+                    "end": "16.82",
+                    "word": "what",
+                    "start": "15.06"
+                },
+                {
+                    "end": "18.75",
+                    "word": "will do",
+                    "start": "16.82"
+                },
+                {
+                    "end": "20.4",
+                    "word": "you",
+                    "start": "18.75"
+                },
+                {
+                    "end": "21.97",
+                    "word": "with",
+                    "start": "20.4"
+                },
+                {
+                    "end": "24.0",
+                    "word": "potato",
+                    "start": "21.97"
+                }
+            ],
+            "trans_vocab_audio": "TL_dictionary_14.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.516",
+                    "word": "kaya",
+                    "start": "0"
+                },
+                {
+                    "end": "3.008",
+                    "word": "ano",
+                    "start": "1.516"
+                },
+                {
+                    "end": "5.22",
+                    "word": "ang gagawin",
+                    "start": "3.008"
+                },
+                {
+                    "end": "6.591",
+                    "word": "mo",
+                    "start": "5.22"
+                },
+                {
+                    "end": "8.059",
+                    "word": "sa",
+                    "start": "6.591"
+                },
+                {
+                    "end": "10.247",
+                    "word": "patatas",
+                    "start": "8.059"
+                },
+                {
+                    "end": "11.77",
+                    "word": "kaya",
+                    "start": "10.25"
+                },
+                {
+                    "end": "13.26",
+                    "word": "ano",
+                    "start": "11.77"
+                },
+                {
+                    "end": "14.87",
+                    "word": "gawa",
+                    "start": "13.26"
+                },
+                {
+                    "end": "16.24",
+                    "word": "mo",
+                    "start": "14.87"
+                },
+                {
+                    "end": "17.85",
+                    "word": "gawa",
+                    "start": "16.24"
+                },
+                {
+                    "end": "19.32",
+                    "word": "sa",
+                    "start": "17.85"
+                },
+                {
+                    "end": "20.88",
+                    "word": "isa",
+                    "start": "19.32"
+                },
+                {
+                    "end": "23.07",
+                    "word": "patatas",
+                    "start": "20.88"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p13.mp3",
+            "nar_audio_trans": "TL_nar_1f53d970-e6ab-49e5-9441-69a00fd9d596.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Kaya,",
+                    "narrator": 0
+                },
+                {
+                    "word": "ano",
+                    "narrator": 0.61
+                },
+                {
+                    "word": "ang gagawin",
+                    "narrator": 1.21
+                },
+                {
+                    "word": "mo",
+                    "narrator": 2.43
+                },
+                {
+                    "word": "sa",
+                    "narrator": 3.03
+                },
+                {
+                    "word": "patatas?",
+                    "narrator": 3.64
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "So,",
+                    "narrator": 0
+                },
+                {
+                    "word": "what",
+                    "narrator": 0.55
+                },
+                {
+                    "word": "do",
+                    "narrator": 1.1
+                },
+                {
+                    "word": "you",
+                    "narrator": 1.65
+                },
+                {
+                    "word": "do",
+                    "narrator": 2.19
+                },
+                {
+                    "word": "with",
+                    "narrator": 2.74
+                },
+                {
+                    "word": "a",
+                    "narrator": 3.29
+                },
+                {
+                    "word": "potato?",
+                    "narrator": 3.84
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Eat it! ",
+            "en_trans": "eat_kainin,it_ito",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "final_p14.jpg",
+            "page_no": "15",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "kainin_eat,mo_you,ito_it",
+            "trans_text": "Kainin mo ito!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_15.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.596",
+                    "word": "eat",
+                    "start": "0"
+                },
+                {
+                    "end": "3.1",
+                    "word": "it",
+                    "start": "1.596"
+                },
+                {
+                    "end": "4.7",
+                    "word": "eat",
+                    "start": "3.1"
+                },
+                {
+                    "end": "6.35",
+                    "word": "you",
+                    "start": "4.7"
+                },
+                {
+                    "end": "7.86",
+                    "word": "it",
+                    "start": "6.35"
+                }
+            ],
+            "trans_vocab_audio": "TL_dictionary_15.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.924",
+                    "word": "kainin",
+                    "start": "0"
+                },
+                {
+                    "end": "3.296",
+                    "word": "mo",
+                    "start": "1.924"
+                },
+                {
+                    "end": "4.836",
+                    "word": "ito",
+                    "start": "3.296"
+                },
+                {
+                    "end": "6.76",
+                    "word": "kainin",
+                    "start": "4.84"
+                },
+                {
+                    "end": "8.3",
+                    "word": "ito",
+                    "start": "6.76"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p14.mp3",
+            "nar_audio_trans": "TL_nar_c3001bd7-a852-49ba-8b2d-339c56b60297.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Kainin",
+                    "narrator": 0
+                },
+                {
+                    "word": "mo",
+                    "narrator": 0.54
+                },
+                {
+                    "word": "ito!",
+                    "narrator": 1.09
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Eat",
+                    "narrator": 0
+                },
+                {
+                    "word": "it!",
+                    "narrator": 0.39
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " You can make french fries, potato chips, mashed potatoes, and much more! ",
+            "en_trans": "you_ikaw,can_maaari,make_gumawa,french fries_pritong patatas,potato_patatas,chips_mga chip,mashed_minasa,potatoes_patatas,and_at,much more_higit pa",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "final_p15.jpg",
+            "page_no": "16",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "maaari_can,kang_you,gumawa ng_make,french fries_french fries,chips_chips,na patatas_potato,minasang_mashed,patatas_potato,at_and,marami pang iba_much more",
+            "trans_text": "Maaari kang gumawa ng french fries, chips na patatas, minasang patatas, at marami pang iba!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_16.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.656",
+                    "word": "you",
+                    "start": "0"
+                },
+                {
+                    "end": "3.43",
+                    "word": "can",
+                    "start": "1.656"
+                },
+                {
+                    "end": "5.206",
+                    "word": "make",
+                    "start": "3.43"
+                },
+                {
+                    "end": "7.672",
+                    "word": "french fries",
+                    "start": "5.206"
+                },
+                {
+                    "end": "9.704",
+                    "word": "potato",
+                    "start": "7.672"
+                },
+                {
+                    "end": "11.538",
+                    "word": "chips",
+                    "start": "9.704"
+                },
+                {
+                    "end": "13.504",
+                    "word": "mashed",
+                    "start": "11.538"
+                },
+                {
+                    "end": "15.732",
+                    "word": "potatoes",
+                    "start": "13.504"
+                },
+                {
+                    "end": "17.338",
+                    "word": "and",
+                    "start": "15.732"
+                },
+                {
+                    "end": "19.458",
+                    "word": "much more",
+                    "start": "17.338"
+                },
+                {
+                    "end": "21.23",
+                    "word": "can",
+                    "start": "19.46"
+                },
+                {
+                    "end": "22.89",
+                    "word": "you",
+                    "start": "21.23"
+                },
+                {
+                    "end": "24.67",
+                    "word": "make",
+                    "start": "22.89"
+                },
+                {
+                    "end": "27.13",
+                    "word": "french fries",
+                    "start": "24.67"
+                },
+                {
+                    "end": "28.97",
+                    "word": "chips",
+                    "start": "27.13"
+                },
+                {
+                    "end": "31.0",
+                    "word": "potato",
+                    "start": "28.97"
+                },
+                {
+                    "end": "32.96",
+                    "word": "mashed",
+                    "start": "31.0"
+                },
+                {
+                    "end": "35.0",
+                    "word": "potato",
+                    "start": "32.96"
+                },
+                {
+                    "end": "36.6",
+                    "word": "and",
+                    "start": "35.0"
+                },
+                {
+                    "end": "38.72",
+                    "word": "much more",
+                    "start": "36.6"
+                }
+            ],
+            "trans_vocab_audio": "TL_dictionary_16.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.9",
+                    "word": "maaari",
+                    "start": "0"
+                },
+                {
+                    "end": "3.32",
+                    "word": "kang",
+                    "start": "1.9"
+                },
+                {
+                    "end": "5.436",
+                    "word": "gumawa ng",
+                    "start": "3.32"
+                },
+                {
+                    "end": "7.936",
+                    "word": "french fries",
+                    "start": "5.436"
+                },
+                {
+                    "end": "9.811",
+                    "word": "chips",
+                    "start": "7.936"
+                },
+                {
+                    "end": "12.191",
+                    "word": "na patatas",
+                    "start": "9.811"
+                },
+                {
+                    "end": "14.115",
+                    "word": "minasang",
+                    "start": "12.191"
+                },
+                {
+                    "end": "16.303",
+                    "word": "patatas",
+                    "start": "14.115"
+                },
+                {
+                    "end": "17.555",
+                    "word": "at",
+                    "start": "16.303"
+                },
+                {
+                    "end": "19.887",
+                    "word": "marami pang iba",
+                    "start": "17.555"
+                },
+                {
+                    "end": "21.55",
+                    "word": "ikaw",
+                    "start": "19.89"
+                },
+                {
+                    "end": "23.45",
+                    "word": "maaari",
+                    "start": "21.55"
+                },
+                {
+                    "end": "25.21",
+                    "word": "gumawa",
+                    "start": "23.45"
+                },
+                {
+                    "end": "27.95",
+                    "word": "pritong patatas",
+                    "start": "25.21"
+                },
+                {
+                    "end": "30.13",
+                    "word": "patatas",
+                    "start": "27.95"
+                },
+                {
+                    "end": "31.89",
+                    "word": "mga chip",
+                    "start": "30.13"
+                },
+                {
+                    "end": "33.79",
+                    "word": "minasa",
+                    "start": "31.89"
+                },
+                {
+                    "end": "35.98",
+                    "word": "patatas",
+                    "start": "33.79"
+                },
+                {
+                    "end": "37.23",
+                    "word": "at",
+                    "start": "35.98"
+                },
+                {
+                    "end": "39.15",
+                    "word": "higit pa",
+                    "start": "37.23"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p15.mp3",
+            "nar_audio_trans": "TL_nar_e0f4f38e-3d39-4437-aff8-d762e7b1bfe2.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Maaari",
+                    "narrator": 0
+                },
+                {
+                    "word": "kang",
+                    "narrator": 0.6
+                },
+                {
+                    "word": "gumawa ng",
+                    "narrator": 1.19
+                },
+                {
+                    "word": "french fries,",
+                    "narrator": 2.39
+                },
+                {
+                    "word": "chips",
+                    "narrator": 3.58
+                },
+                {
+                    "word": "na patatas,",
+                    "narrator": 4.18
+                },
+                {
+                    "word": "minasang",
+                    "narrator": 5.38
+                },
+                {
+                    "word": "patatas,",
+                    "narrator": 5.97
+                },
+                {
+                    "word": "at",
+                    "narrator": 6.57
+                },
+                {
+                    "word": "marami pang iba!",
+                    "narrator": 7.17
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "You",
+                    "narrator": 0
+                },
+                {
+                    "word": "can",
+                    "narrator": 0.73
+                },
+                {
+                    "word": "make",
+                    "narrator": 1.47
+                },
+                {
+                    "word": "french fries,",
+                    "narrator": 2.2
+                },
+                {
+                    "word": "potato",
+                    "narrator": 3.67
+                },
+                {
+                    "word": "chips,",
+                    "narrator": 4.4
+                },
+                {
+                    "word": "mashed",
+                    "narrator": 5.14
+                },
+                {
+                    "word": "potatoes,",
+                    "narrator": 5.87
+                },
+                {
+                    "word": "and",
+                    "narrator": 6.6
+                },
+                {
+                    "word": "much more!",
+                    "narrator": 7.34
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Wow! I love potatoes! ",
+            "en_trans": "wow_wow,i_ako,love_gusto,potatoes_patatas",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "final_p16.jpg",
+            "page_no": "17",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "wow_wow,gusto_like,ko_i,ng patatas_potato",
+            "trans_text": "Wow! Gusto ko ng patatas!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_17.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.58",
+                    "word": "wow",
+                    "start": "0"
+                },
+                {
+                    "end": "3.006",
+                    "word": "i",
+                    "start": "1.58"
+                },
+                {
+                    "end": "4.854",
+                    "word": "love",
+                    "start": "3.006"
+                },
+                {
+                    "end": "7.081",
+                    "word": "potatoes",
+                    "start": "4.854"
+                },
+                {
+                    "end": "8.66",
+                    "word": "wow",
+                    "start": "7.08"
+                },
+                {
+                    "end": "10.44",
+                    "word": "like",
+                    "start": "8.66"
+                },
+                {
+                    "end": "11.86",
+                    "word": "i",
+                    "start": "10.44"
+                },
+                {
+                    "end": "13.89",
+                    "word": "potato",
+                    "start": "11.86"
+                }
+            ],
+            "trans_vocab_audio": "TL_dictionary_17.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.564",
+                    "word": "wow",
+                    "start": "0"
+                },
+                {
+                    "end": "3.272",
+                    "word": "gusto",
+                    "start": "1.564"
+                },
+                {
+                    "end": "4.62",
+                    "word": "ko",
+                    "start": "3.272"
+                },
+                {
+                    "end": "7.072",
+                    "word": "ng patatas",
+                    "start": "4.62"
+                },
+                {
+                    "end": "8.63",
+                    "word": "wow",
+                    "start": "7.07"
+                },
+                {
+                    "end": "10.15",
+                    "word": "ako",
+                    "start": "8.63"
+                },
+                {
+                    "end": "11.86",
+                    "word": "gusto",
+                    "start": "10.15"
+                },
+                {
+                    "end": "14.05",
+                    "word": "patatas",
+                    "start": "11.86"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p16.mp3",
+            "nar_audio_trans": "TL_nar_243e8228-e602-4a94-978e-beb43ce69564.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "Wow!",
+                    "narrator": 0
+                },
+                {
+                    "word": "Gusto",
+                    "narrator": 0.65
+                },
+                {
+                    "word": "ko",
+                    "narrator": 1.31
+                },
+                {
+                    "word": "ng patatas!",
+                    "narrator": 1.96
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Wow!",
+                    "narrator": 0
+                },
+                {
+                    "word": "I",
+                    "narrator": 1.03
+                },
+                {
+                    "word": "love",
+                    "narrator": 2.06
+                },
+                {
+                    "word": "potatoes!",
+                    "narrator": 3.1
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "What is this picture?",
+            "en_trans": "potato_patatas,seed_buto,vine_baging,tree_puno",
+            "en_headline_id": 1,
+            "trans_headline_id": 1,
+            "image": "Potato-POTATO-games.jpg",
+            "page_no": "18",
+            "page_type": "game-comprehension",
+            "page_type_id": 4,
+            "sw_name": "Comp-Vocab",
+            "skill": "read",
+            "trans_answer": "potato_patatas",
+            "trans_en": "",
+            "trans_text": "Ano ang larawang ito?",
+            "en_headline_audio": "EN_headline_1.mp3",
+            "trans_headline_audio": "TL_headline_1.mp3",
+            "en_headline_text": "What is this picture?",
+            "trans_headline_text": "Ano ang larawang ito?",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_18.mp3",
+            "trans_vocab_audio": "TL_choice_18.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "2.032",
+                    "word": "potato",
+                    "start": "0"
+                },
+                {
+                    "end": "3.864",
+                    "word": "seed",
+                    "start": "2.032"
+                },
+                {
+                    "end": "5.644",
+                    "word": "vine",
+                    "start": "3.864"
+                },
+                {
+                    "end": "7.338",
+                    "word": "tree",
+                    "start": "5.644"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "2.188",
+                    "word": "patatas",
+                    "start": "0"
+                },
+                {
+                    "end": "3.848",
+                    "word": "buto",
+                    "start": "2.188"
+                },
+                {
+                    "end": "5.556",
+                    "word": "baging",
+                    "start": "3.848"
+                },
+                {
+                    "end": "7.12",
+                    "word": "puno",
+                    "start": "5.556"
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "What is this picture?",
+            "en_trans": "leaves_mga dahon,potato chips_chips na patatas,roots_mga ugat,vines_mga baging",
+            "en_headline_id": 1,
+            "trans_headline_id": 1,
+            "image": "Potato-ROOTS-games.jpg",
+            "page_no": "19",
+            "page_type": "game-comprehension",
+            "page_type_id": 4,
+            "sw_name": "Comp-Vocab",
+            "skill": "read",
+            "trans_answer": "roots_mga ugat",
+            "trans_en": "",
+            "trans_text": "Ano ang larawang ito?",
+            "en_headline_audio": "EN_headline_1.mp3",
+            "trans_headline_audio": "TL_headline_1.mp3",
+            "en_headline_text": "What is this picture?",
+            "trans_headline_text": "Ano ang larawang ito?",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_19.mp3",
+            "trans_vocab_audio": "TL_choice_19.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.952",
+                    "word": "leaves",
+                    "start": "0"
+                },
+                {
+                    "end": "4.546",
+                    "word": "potato chips",
+                    "start": "1.952"
+                },
+                {
+                    "end": "6.394",
+                    "word": "roots",
+                    "start": "4.546"
+                },
+                {
+                    "end": "8.339",
+                    "word": "vines",
+                    "start": "6.394"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "2.164",
+                    "word": "mga dahon",
+                    "start": "0"
+                },
+                {
+                    "end": "5.048",
+                    "word": "chips na patatas",
+                    "start": "2.164"
+                },
+                {
+                    "end": "6.948",
+                    "word": "mga ugat",
+                    "start": "5.048"
+                },
+                {
+                    "end": "8.992",
+                    "word": "mga baging",
+                    "start": "6.948"
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "What is this picture?",
+            "en_trans": "potato chips_chips na patatas,leaves_mga dahon,mashed potatoes_minasang patatas,french fries_french fries",
+            "en_headline_id": 1,
+            "trans_headline_id": 1,
+            "image": "Potato-FRENCH FRIES-games.jpg",
+            "page_no": "20",
+            "page_type": "game-comprehension",
+            "page_type_id": 4,
+            "sw_name": "Comp-Vocab",
+            "skill": "read",
+            "trans_answer": "french fries_french fries",
+            "trans_en": "",
+            "trans_text": "Ano ang larawang ito?",
+            "en_headline_audio": "EN_headline_1.mp3",
+            "trans_headline_audio": "TL_headline_1.mp3",
+            "en_headline_text": "What is this picture?",
+            "trans_headline_text": "Ano ang larawang ito?",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_20.mp3",
+            "trans_vocab_audio": "TL_choice_20.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "2.594",
+                    "word": "potato chips",
+                    "start": "0"
+                },
+                {
+                    "end": "4.546",
+                    "word": "leaves",
+                    "start": "2.594"
+                },
+                {
+                    "end": "7.366",
+                    "word": "mashed potatoes",
+                    "start": "4.546"
+                },
+                {
+                    "end": "9.832",
+                    "word": "french fries",
+                    "start": "7.366"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "2.884",
+                    "word": "chips na patatas",
+                    "start": "0"
+                },
+                {
+                    "end": "5.048",
+                    "word": "mga dahon",
+                    "start": "2.884"
+                },
+                {
+                    "end": "8.028",
+                    "word": "minasang patatas",
+                    "start": "5.048"
+                },
+                {
+                    "end": "10.527",
+                    "word": "french fries",
+                    "start": "8.028"
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": "10",
+            "en_text": "What plant does a potato come from?",
+            "en_trans": "a tree_isang puno,a bush_isang palumpong,french fries_french fries,a vine_isang baging",
+            "en_headline_id": 2,
+            "trans_headline_id": 2,
+            "image": "final_p02.jpg",
+            "page_no": "21",
+            "page_type": "game-comprehension",
+            "page_type_id": 5,
+            "sw_name": "Comp-Listen",
+            "skill": "read, listen",
+            "trans_answer": "a vine_isang baging",
+            "trans_en": "",
+            "trans_text": "Saang halaman nagmula ang patatas?",
+            "en_headline_audio": "EN_headline_2.mp3",
+            "trans_headline_audio": "TL_headline_2.mp3",
+            "en_headline_text": "Click the picture. Listen to the question.",
+            "trans_headline_text": "I-click ang larawan. Pakinggan ang tanong.",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_21.mp3",
+            "trans_vocab_audio": "TL_choice_21.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.956",
+                    "word": "a tree",
+                    "start": "0"
+                },
+                {
+                    "end": "3.916",
+                    "word": "a bush",
+                    "start": "1.956"
+                },
+                {
+                    "end": "6.382",
+                    "word": "french fries",
+                    "start": "3.916"
+                },
+                {
+                    "end": "8.3",
+                    "word": "a vine",
+                    "start": "6.382"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "2.068",
+                    "word": "isang puno",
+                    "start": "0"
+                },
+                {
+                    "end": "4.352",
+                    "word": "isang palumpong",
+                    "start": "2.068"
+                },
+                {
+                    "end": "6.852",
+                    "word": "french fries",
+                    "start": "4.352"
+                },
+                {
+                    "end": "8.967",
+                    "word": "isang baging",
+                    "start": "6.852"
+                }
+            ],
+            "nar_audio_en": "WAP-listen-1-en.mp3",
+            "nar_audio_trans": "TL_nar_bf038904-2127-4c79-95ea-359274b7b8bb.mp3",
+            "nar_timecode_trans": null,
+            "nar_timecode_en": null
+        },
+        {
+            "assessment": "None",
+            "crop": "0 0",
+            "en_text": "What can you make with potatoes?",
+            "en_trans": "leaves_mga dahon,mashed potatoes_minasang patatas,a bush_isang palumpong,roots_mga ugat",
+            "en_headline_id": 2,
+            "trans_headline_id": 2,
+            "image": "Potato-mashpotato-games.jpg",
+            "page_no": "22",
+            "page_type": "game-comprehension",
+            "page_type_id": 5,
+            "sw_name": "Comp-Listen",
+            "skill": "read, listen",
+            "trans_answer": "mashed potatoes_minasang patatas",
+            "trans_en": "",
+            "trans_text": "Ano ang maaari mong gawin sa patatas?",
+            "en_headline_audio": "EN_headline_2.mp3",
+            "trans_headline_audio": "TL_headline_2.mp3",
+            "en_headline_text": "Click the picture. Listen to the question.",
+            "trans_headline_text": "I-click ang larawan. Pakinggan ang tanong.",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_22.mp3",
+            "trans_vocab_audio": "TL_choice_22.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.952",
+                    "word": "leaves",
+                    "start": "0"
+                },
+                {
+                    "end": "4.772",
+                    "word": "mashed potatoes",
+                    "start": "1.952"
+                },
+                {
+                    "end": "6.731",
+                    "word": "a bush",
+                    "start": "4.772"
+                },
+                {
+                    "end": "8.579",
+                    "word": "roots",
+                    "start": "6.731"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "2.164",
+                    "word": "mga dahon",
+                    "start": "0"
+                },
+                {
+                    "end": "5.144",
+                    "word": "minasang patatas",
+                    "start": "2.164"
+                },
+                {
+                    "end": "7.428",
+                    "word": "isang palumpong",
+                    "start": "5.144"
+                },
+                {
+                    "end": "9.328",
+                    "word": "mga ugat",
+                    "start": "7.428"
+                }
+            ],
+            "nar_audio_en": "WAP-listen-2-en.mp3",
+            "nar_audio_trans": "TL_nar_d3dd002a-0591-4139-b458-4402b13ab6f5.mp3",
+            "nar_timecode_trans": null,
+            "nar_timecode_en": null
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "First, that potato is a **.",
+            "en_trans": "leaf_dahon,seed_buto,vine_baging,bush_palumpong",
+            "en_headline_id": 3,
+            "trans_headline_id": 3,
+            "image": "Potato-SEED-games.jpg",
+            "page_no": "23",
+            "page_type": "game-sentence",
+            "page_type_id": 6,
+            "sw_name": "Comp-Read",
+            "skill": "read, listen",
+            "trans_answer": "seed_buto",
+            "trans_en": "",
+            "trans_text": "Nagsimula ang patatas na iyan bilang **.",
+            "en_headline_audio": "EN_headline_3.mp3",
+            "trans_headline_audio": "TL_headline_3.mp3",
+            "en_headline_text": "Complete the sentence!",
+            "trans_headline_text": "Kumpletuhin ang pangungusap!",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_23.mp3",
+            "trans_vocab_audio": "TL_choice_23.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.74",
+                    "word": "leaf",
+                    "start": "0"
+                },
+                {
+                    "end": "3.572",
+                    "word": "seed",
+                    "start": "1.74"
+                },
+                {
+                    "end": "5.352",
+                    "word": "vine",
+                    "start": "3.572"
+                },
+                {
+                    "end": "7.147",
+                    "word": "bush",
+                    "start": "5.352"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.876",
+                    "word": "dahon",
+                    "start": "0"
+                },
+                {
+                    "end": "3.536",
+                    "word": "buto",
+                    "start": "1.876"
+                },
+                {
+                    "end": "5.244",
+                    "word": "baging",
+                    "start": "3.536"
+                },
+                {
+                    "end": "7.072",
+                    "word": "palumpong",
+                    "start": "5.244"
+                }
+            ],
+            "nar_audio_en": "WAP-sentence-1-en.mp3",
+            "nar_audio_trans": "TL_nar_34abea8a-0cb9-4149-b41e-c3a5b459e23b.mp3",
+            "nar_timecode_trans": null,
+            "nar_timecode_en": null
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "Does it grow under the **? Yes!",
+            "en_trans": "bush_palumpong,leaves_mga dahon,tree_puno,ground_lupa",
+            "en_headline_id": 3,
+            "trans_headline_id": 3,
+            "image": "Potato-GROUND-games.jpg",
+            "page_no": "24",
+            "page_type": "game-sentence",
+            "page_type_id": 6,
+            "sw_name": "Comp-Read",
+            "skill": "read, listen",
+            "trans_answer": "ground_lupa",
+            "trans_en": "",
+            "trans_text": "Tumutubo ba ito sa ilalim ng **? Oo!",
+            "en_headline_audio": "EN_headline_3.mp3",
+            "trans_headline_audio": "TL_headline_3.mp3",
+            "en_headline_text": "Complete the sentence!",
+            "trans_headline_text": "Kumpletuhin ang pangungusap!",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_24.mp3",
+            "trans_vocab_audio": "TL_choice_24.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.796",
+                    "word": "bush",
+                    "start": "0"
+                },
+                {
+                    "end": "3.748",
+                    "word": "leaves",
+                    "start": "1.796"
+                },
+                {
+                    "end": "5.442",
+                    "word": "tree",
+                    "start": "3.748"
+                },
+                {
+                    "end": "7.263",
+                    "word": "ground",
+                    "start": "5.442"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.828",
+                    "word": "palumpong",
+                    "start": "0"
+                },
+                {
+                    "end": "3.992",
+                    "word": "mga dahon",
+                    "start": "1.828"
+                },
+                {
+                    "end": "5.556",
+                    "word": "puno",
+                    "start": "3.992"
+                },
+                {
+                    "end": "7.168",
+                    "word": "lupa",
+                    "start": "5.556"
+                }
+            ],
+            "nar_audio_en": "WAP-sentence-2-en.mp3",
+            "nar_audio_trans": "TL_nar_8c4b9e1a-84ff-4b79-818f-9671d32452bc.mp3",
+            "nar_timecode_trans": null,
+            "nar_timecode_en": null
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "Does it grow on a **? Yes!",
+            "en_trans": "vine_baging,bush_palumpong,tree_puno,seed_buto",
+            "en_headline_id": 3,
+            "trans_headline_id": 3,
+            "image": "Potato-VINE-games.jpg",
+            "page_no": "25",
+            "page_type": "game-sentence",
+            "page_type_id": 6,
+            "sw_name": "Comp-Read",
+            "skill": "read, listen",
+            "trans_answer": "vine_baging",
+            "trans_en": "",
+            "trans_text": "Tumutubo ba ito sa **? Oo!",
+            "en_headline_audio": "EN_headline_3.mp3",
+            "trans_headline_audio": "TL_headline_3.mp3",
+            "en_headline_text": "Complete the sentence!",
+            "trans_headline_text": "Kumpletuhin ang pangungusap!",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_25.mp3",
+            "trans_vocab_audio": "TL_choice_25.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.78",
+                    "word": "vine",
+                    "start": "0"
+                },
+                {
+                    "end": "3.576",
+                    "word": "bush",
+                    "start": "1.78"
+                },
+                {
+                    "end": "5.27",
+                    "word": "tree",
+                    "start": "3.576"
+                },
+                {
+                    "end": "7.101",
+                    "word": "seed",
+                    "start": "5.27"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.708",
+                    "word": "baging",
+                    "start": "0"
+                },
+                {
+                    "end": "3.536",
+                    "word": "palumpong",
+                    "start": "1.708"
+                },
+                {
+                    "end": "5.1",
+                    "word": "puno",
+                    "start": "3.536"
+                },
+                {
+                    "end": "6.76",
+                    "word": "buto",
+                    "start": "5.1"
+                }
+            ],
+            "nar_audio_en": "WAP-sentence-3-en.mp3",
+            "nar_audio_trans": "TL_nar_1afd656b-9001-4c8b-8fcc-755ad0a8032c.mp3",
+            "nar_timecode_trans": null,
+            "nar_timecode_en": null
+        },
+        {
+            "assessment": "RECALL",
+            "crop": "0 15,0 15,0 15,0 15",
+            "en_text": "Retell the story!",
+            "en_trans": "",
+            "en_headline_id": 4,
+            "trans_headline_id": 4,
+            "image": "final_p08.jpg,final_p09.jpg,final_p11.jpg,final_p14.jpg",
+            "page_no": "26",
+            "page_type": "game-comprehension",
+            "page_type_id": 7,
+            "sw_name": "Speak-Retell",
+            "skill": "read,speak",
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "Isalaysay muli ang kuwento!",
+            "en_headline_audio": "EN_headline_4.mp3",
+            "trans_headline_audio": "TL_headline_4.mp3",
+            "en_headline_text": "Retell the story!",
+            "trans_headline_text": "I-retell ang kuwento!",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null
+        },
+        {
+            "assessment": "READ_ALOUD",
+            "crop": null,
+            "en_text": "||\t\tWhere does that potato come from?||\t\tDoes it grow on a tree? No!  Does it grow on a bush?  No!||\t\tDoes it grow on a vine? Yes!||\t\tFirst, that potato is a seed.  Then, it grows roots.||\t\tThen it grows leaves. Every day the potato grows bigger.||\t\tFinally, it is time to dig it up.||\t\tSo, what do you do with a potato? Eat it!||  ",
+            "en_trans": "",
+            "en_headline_id": 6,
+            "trans_headline_id": 6,
+            "image": null,
+            "page_no": "27",
+            "page_type": "game-comprehension",
+            "page_type_id": 8,
+            "sw_name": "Speak-Read aloud",
+            "skill": "read,speak",
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "|| Saan galing ang patatas na iyan?|| Tumutubo ba ito sa puno? Hindi! Tumutubo ba ito sa palumpong? Hindi!|| Tumutubo ba ito sa baging? Oo!|| Nagsimula ang patatas na iyan bilang buto. Pagkatapos, tinutubuan ito ng mga ugat.|| Pagkatapos, tinutubuan ito ng mga dahon. Bawat araw, ang patatas ay lumalaki, at lumalaki, at lumalaki!|| Sa wakas, oras na para hukayin ito.|| Kaya, ano ang gagawin mo sa patatas? Kainin mo ito!||",
+            "en_headline_audio": "EN_headline_6.mp3",
+            "trans_headline_audio": "TL_headline_6.mp3",
+            "en_headline_text": "Read out loud!",
+            "trans_headline_text": "Basahin nang malakas!",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null
+        },
+        {
+            "assessment": "DEPTH_OF_KNOWLEDGE",
+            "crop": "10",
+            "en_text": "Where do potatoes grow?",
+            "en_trans": "",
+            "en_headline_id": 7,
+            "trans_headline_id": 7,
+            "image": "final_p06.jpg",
+            "page_no": "28",
+            "page_type": "game-comprehension",
+            "page_type_id": 9,
+            "sw_name": "Speak-Depth of Knowledge",
+            "skill": "read,speak",
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "Saan tumutubo ang mga patatas?",
+            "en_headline_audio": "EN_headline_7.mp3",
+            "trans_headline_audio": "TL_headline_7.mp3",
+            "en_headline_text": "Record your answer.",
+            "trans_headline_text": "I-record ang iyong sagot.",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "nar_audio_en": "WAP-speak-3-en.mp3",
+            "nar_audio_trans": "TL_qn_57005b73-225a-4021-82f6-4e5a90061241.mp3"
+        },
+        {
+            "assessment": "RECOUNT",
+            "crop": "10",
+            "en_text": "Write a sentence about this picture.",
+            "en_trans": "",
+            "en_headline_id": 8,
+            "trans_headline_id": 8,
+            "image": "final_p06.jpg",
+            "page_no": "29",
+            "page_type": "game-comprehension",
+            "page_type_id": 10,
+            "sw_name": "Write-Recount",
+            "skill": "write",
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "Sumulat ng pangungusap tungkol sa larawang ito.",
+            "en_headline_audio": "EN_headline_8.mp3",
+            "trans_headline_audio": "TL_headline_8.mp3",
+            "en_headline_text": "Write a sentence about this picture.",
+            "trans_headline_text": "Sumulat ng isang pangungusap tungkol sa larawang ito.",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null
+        },
+        {
+            "assessment": "INFERENCE",
+            "crop": "10",
+            "en_text": "When is it time to dig up a potato?",
+            "en_trans": "",
+            "en_headline_id": 9,
+            "trans_headline_id": 9,
+            "image": "final_p12.jpg",
+            "page_no": "30",
+            "page_type": "game-comprehension",
+            "page_type_id": 11,
+            "sw_name": "Write-Inference",
+            "skill": "read,write,listen",
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "Kailan puwede nang hukayin ang patatas?",
+            "en_headline_audio": "EN_headline_9.mp3",
+            "trans_headline_audio": "TL_headline_9.mp3",
+            "en_headline_text": "Write  your answer.",
+            "trans_headline_text": "Isulat ang iyong sagot.",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "nar_audio_en": "WAP-write-2-en.mp3",
+            "nar_audio_trans": "TL_qn_e2a3af0d-9660-48d6-9580-50ba36ed26e5.mp3"
+        },
+        {
+            "assessment": "OPINION",
+            "crop": "10",
+            "en_text": "What did you like about the story?",
+            "en_trans": "",
+            "en_headline_id": 10,
+            "trans_headline_id": 10,
+            "image": "Potato-Title.jpg",
+            "page_no": "31",
+            "page_type": "game-comprehension",
+            "page_type_id": 12,
+            "sw_name": "Write-Opinion",
+            "skill": "write",
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "Ano ang nagustuhan mo sa kuwento?",
+            "en_headline_audio": "EN_headline_10.mp3",
+            "trans_headline_audio": "TL_headline_10.mp3",
+            "en_headline_text": "Write  your answer.",
+            "trans_headline_text": "Isulat ang iyong sagot.",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "nar_audio_en": "WhatDidYouLike-EN.mp3",
+            "nar_audio_trans": "TL_qn_66bfe52b-6c67-4f4a-882b-7b77bae5edd4.mp3"
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "Match the words",
+            "en_trans": "the potato_ang patatas,the vine_ang baging,the root_ang ugat,the leaf_ang dahon,the ground_ang lupa,the seed_ang buto",
+            "en_headline_id": 11,
+            "trans_headline_id": 11,
+            "image": null,
+            "page_no": "32",
+            "page_type": "game-words",
+            "page_type_id": 13,
+            "sw_name": "Match the Words",
+            "skill": null,
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "Tumugma sa mga salita",
+            "en_headline_audio": "EN_headline_11.mp3",
+            "trans_headline_audio": "TL_headline_11.mp3",
+            "en_headline_text": "Match the words!",
+            "trans_headline_text": "Itugma ang mga salita!",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "Cynthia Harrison Barbera||Mafe Pulido Duarte||Stephanie Lin",
+            "en_trans": "",
+            "en_headline_id": null,
+            "trans_headline_id": 0,
+            "image": "Potato-Title.jpg",
+            "page_no": "33",
+            "page_type": "credits",
+            "page_type_id": 14,
+            "sw_name": "Credits",
+            "skill": null,
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": [
+                "Written by:Cynthia Harrison Barbera",
+                "Translated by:Mafe Pulido Duarte",
+                "Illustrated by:Stephanie Lin"
+            ],
+            "credit_data_trans": [
+                "Sinulat ni:Cynthia Harrison Barbera",
+                "Isinalin ni:Mafe Pulido Duarte",
+                "Iginuhit ni:Stephanie Lin"
+            ],
+            "book_name": "WowAPotato"
+        }
+    ]
+}

@@ -1,0 +1,3547 @@
+{
+    "data": [
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "Wow! A Potato!",
+            "en_trans": "",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "thumbnail.jpg",
+            "page_no": "0",
+            "page_type": "meta",
+            "page_type_id": 1,
+            "sw_name": "Thumbnail",
+            "skill": null,
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "কি দারুন! আলু!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Wow! A Potato! ",
+            "en_trans": "wow_কি দারুন,a_একটি,potato_আলু",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "Potato-Title.jpg",
+            "page_no": "1",
+            "page_type": "title",
+            "page_type_id": 3,
+            "sw_name": "Title",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "কি দারুন_wow,আলু_potatoes",
+            "trans_text": "কি দারুন! আলু!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_1.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.58",
+                    "word": "wow",
+                    "start": "0"
+                },
+                {
+                    "end": "2.974",
+                    "word": "a",
+                    "start": "1.58"
+                },
+                {
+                    "end": "5.006",
+                    "word": "potato",
+                    "start": "2.974"
+                },
+                {
+                    "end": "6.59",
+                    "word": "wow",
+                    "start": "5.01"
+                },
+                {
+                    "end": "8.82",
+                    "word": "potatoes",
+                    "start": "6.59"
+                }
+            ],
+            "trans_vocab_audio": "BN_dictionary_1.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "2.02",
+                    "word": "কি দারুন",
+                    "start": "0"
+                },
+                {
+                    "end": "3.56",
+                    "word": "আলু",
+                    "start": "2.02"
+                },
+                {
+                    "end": "5.58",
+                    "word": "কি দারুন",
+                    "start": "3.56"
+                },
+                {
+                    "end": "7.24",
+                    "word": "একটি",
+                    "start": "5.58"
+                },
+                {
+                    "end": "8.78",
+                    "word": "আলু",
+                    "start": "7.24"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-Title.mp3",
+            "nar_audio_trans": "BN_nar_39d9802e-f76f-4064-90a9-084ef289070c.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "কি দারুন!",
+                    "narrator": 0
+                },
+                {
+                    "word": "আলু!",
+                    "narrator": 1.5
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Wow!",
+                    "narrator": 0
+                },
+                {
+                    "word": "A",
+                    "narrator": 1.03
+                },
+                {
+                    "word": "Potato!",
+                    "narrator": 2.05
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Wow! A potato! ",
+            "en_trans": "wow_কি দারুন!,a_একটি,potato_আলু",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p01.jpg",
+            "page_no": "2",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "কি দারুন_wow,আলু_potato",
+            "trans_text": "কি দারুন! আলু!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_2.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.58",
+                    "word": "wow",
+                    "start": "0"
+                },
+                {
+                    "end": "2.974",
+                    "word": "a",
+                    "start": "1.58"
+                },
+                {
+                    "end": "5.006",
+                    "word": "potato",
+                    "start": "2.974"
+                },
+                {
+                    "end": "6.59",
+                    "word": "wow",
+                    "start": "5.01"
+                },
+                {
+                    "end": "8.62",
+                    "word": "potato",
+                    "start": "6.59"
+                }
+            ],
+            "trans_vocab_audio": "BN_dictionary_2.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "2.02",
+                    "word": "কি দারুন",
+                    "start": "0"
+                },
+                {
+                    "end": "3.56",
+                    "word": "আলু",
+                    "start": "2.02"
+                },
+                {
+                    "end": "5.58",
+                    "word": "কি দারুন!",
+                    "start": "3.56"
+                },
+                {
+                    "end": "7.24",
+                    "word": "একটি",
+                    "start": "5.58"
+                },
+                {
+                    "end": "8.78",
+                    "word": "আলু",
+                    "start": "7.24"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p1.mp3",
+            "nar_audio_trans": "BN_nar_beb271ec-64b8-4a02-a231-3b99e974d9ec.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "কি দারুন!",
+                    "narrator": 0
+                },
+                {
+                    "word": "আলু!",
+                    "narrator": 1.5
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Wow!",
+                    "narrator": 0
+                },
+                {
+                    "word": "A",
+                    "narrator": 0.9
+                },
+                {
+                    "word": "potato!",
+                    "narrator": 1.79
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Where does that potato come from? ",
+            "en_trans": "where does_কোথায়,that potato_ঐ আলুটা,come_আসা,from_থেকে",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p02.jpg",
+            "page_no": "3",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "ঐ আলুটা_that potato,কোথা থেকে_from where,এলো_came",
+            "trans_text": " ঐ আলুটা কোথা থেকে এলো?",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_3.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "2.168",
+                    "word": "where does",
+                    "start": "0"
+                },
+                {
+                    "end": "4.54",
+                    "word": "that potato",
+                    "start": "2.168"
+                },
+                {
+                    "end": "6.192",
+                    "word": "come",
+                    "start": "4.54"
+                },
+                {
+                    "end": "7.879",
+                    "word": "from",
+                    "start": "6.192"
+                },
+                {
+                    "end": "10.25",
+                    "word": "that potato",
+                    "start": "7.88"
+                },
+                {
+                    "end": "12.19",
+                    "word": "from where",
+                    "start": "10.25"
+                },
+                {
+                    "end": "13.95",
+                    "word": "came",
+                    "start": "12.19"
+                }
+            ],
+            "trans_vocab_audio": "BN_dictionary_3.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "2.188",
+                    "word": "ঐ আলুটা",
+                    "start": "0"
+                },
+                {
+                    "end": "4.328",
+                    "word": "কোথা থেকে",
+                    "start": "2.188"
+                },
+                {
+                    "end": "5.844",
+                    "word": "এলো",
+                    "start": "4.328"
+                },
+                {
+                    "end": "7.6",
+                    "word": "কোথায়",
+                    "start": "5.84"
+                },
+                {
+                    "end": "9.78",
+                    "word": "ঐ আলুটা",
+                    "start": "7.6"
+                },
+                {
+                    "end": "11.52",
+                    "word": "আসা",
+                    "start": "9.78"
+                },
+                {
+                    "end": "13.2",
+                    "word": "থেকে",
+                    "start": "11.52"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p2.mp3",
+            "nar_audio_trans": "BN_nar_53250498-ba39-4dfe-a9d5-fddd95ebf28f.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "ঐ আলুটা",
+                    "narrator": 0
+                },
+                {
+                    "word": "কোথা থেকে",
+                    "narrator": 1.24
+                },
+                {
+                    "word": "এলো?",
+                    "narrator": 2.48
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Where does",
+                    "narrator": 0
+                },
+                {
+                    "word": "that potato",
+                    "narrator": 1.0
+                },
+                {
+                    "word": "come",
+                    "narrator": 2.0
+                },
+                {
+                    "word": "from?",
+                    "narrator": 2.5
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Does it grow on a tree? No! ",
+            "en_trans": "does it_এটা কি,grow_জন্মানো,on_উপর,a tree_একটি গাছ,no_না",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p03.jpg",
+            "page_no": "4",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "এটা কি_does it,গাছে_on a tree,জন্মে_grow,না_No.",
+            "trans_text": "এটা কি গাছে জন্মে? না!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_4.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.812",
+                    "word": "does it",
+                    "start": "0"
+                },
+                {
+                    "end": "3.598",
+                    "word": "grow",
+                    "start": "1.812"
+                },
+                {
+                    "end": "5.182",
+                    "word": "on",
+                    "start": "3.598"
+                },
+                {
+                    "end": "7.137",
+                    "word": "a tree",
+                    "start": "5.182"
+                },
+                {
+                    "end": "8.789",
+                    "word": "no",
+                    "start": "7.137"
+                },
+                {
+                    "end": "10.6",
+                    "word": "does it",
+                    "start": "8.79"
+                },
+                {
+                    "end": "12.72",
+                    "word": "on a tree",
+                    "start": "10.6"
+                },
+                {
+                    "end": "14.51",
+                    "word": "grow",
+                    "start": "12.72"
+                },
+                {
+                    "end": "16.16",
+                    "word": "No.",
+                    "start": "14.51"
+                }
+            ],
+            "trans_vocab_audio": "BN_dictionary_4.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.9",
+                    "word": "এটা কি",
+                    "start": "0"
+                },
+                {
+                    "end": "3.776",
+                    "word": "গাছে",
+                    "start": "1.9"
+                },
+                {
+                    "end": "5.796",
+                    "word": "জন্মে",
+                    "start": "3.776"
+                },
+                {
+                    "end": "7.335",
+                    "word": "না",
+                    "start": "5.796"
+                },
+                {
+                    "end": "9.24",
+                    "word": "এটা কি",
+                    "start": "7.34"
+                },
+                {
+                    "end": "11.33",
+                    "word": "জন্মানো",
+                    "start": "9.24"
+                },
+                {
+                    "end": "13.02",
+                    "word": "উপর",
+                    "start": "11.33"
+                },
+                {
+                    "end": "15.23",
+                    "word": "একটি গাছ",
+                    "start": "13.02"
+                },
+                {
+                    "end": "16.77",
+                    "word": "না",
+                    "start": "15.23"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p3.mp3",
+            "nar_audio_trans": "BN_nar_c8e24706-756a-434e-af24-69b96b61d5d5.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "এটা কি",
+                    "narrator": 0
+                },
+                {
+                    "word": "গাছে",
+                    "narrator": 1.34
+                },
+                {
+                    "word": "জন্মে?",
+                    "narrator": 2.02
+                },
+                {
+                    "word": "না!",
+                    "narrator": 2.69
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Does it",
+                    "narrator": 0
+                },
+                {
+                    "word": "grow",
+                    "narrator": 1.12
+                },
+                {
+                    "word": "on",
+                    "narrator": 1.68
+                },
+                {
+                    "word": "a tree?",
+                    "narrator": 2.24
+                },
+                {
+                    "word": "No!",
+                    "narrator": 3.36
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Does it grow on a bush? No! ",
+            "en_trans": "does it_এটা কি,grow_জন্মানো,on_উপর,a bush_ঝোপ,no_না",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p04.jpg",
+            "page_no": "5",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "এটা কি_does it,ঝোপে_on bushes,জন্মে_grow,না_not",
+            "trans_text": "এটা কি ঝোপে জন্মে? না!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_5.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.812",
+                    "word": "does it",
+                    "start": "0"
+                },
+                {
+                    "end": "3.598",
+                    "word": "grow",
+                    "start": "1.812"
+                },
+                {
+                    "end": "5.182",
+                    "word": "on",
+                    "start": "3.598"
+                },
+                {
+                    "end": "7.141",
+                    "word": "a bush",
+                    "start": "5.182"
+                },
+                {
+                    "end": "8.793",
+                    "word": "no",
+                    "start": "7.141"
+                },
+                {
+                    "end": "10.6",
+                    "word": "does it",
+                    "start": "8.79"
+                },
+                {
+                    "end": "12.86",
+                    "word": "on bushes",
+                    "start": "10.6"
+                },
+                {
+                    "end": "14.65",
+                    "word": "grow",
+                    "start": "12.86"
+                },
+                {
+                    "end": "16.4",
+                    "word": "not",
+                    "start": "14.65"
+                }
+            ],
+            "trans_vocab_audio": "BN_dictionary_5.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.9",
+                    "word": "এটা কি",
+                    "start": "0"
+                },
+                {
+                    "end": "3.704",
+                    "word": "ঝোপে",
+                    "start": "1.9"
+                },
+                {
+                    "end": "5.724",
+                    "word": "জন্মে",
+                    "start": "3.704"
+                },
+                {
+                    "end": "7.263",
+                    "word": "না",
+                    "start": "5.724"
+                },
+                {
+                    "end": "9.16",
+                    "word": "এটা কি",
+                    "start": "7.26"
+                },
+                {
+                    "end": "11.25",
+                    "word": "জন্মানো",
+                    "start": "9.16"
+                },
+                {
+                    "end": "12.94",
+                    "word": "উপর",
+                    "start": "11.25"
+                },
+                {
+                    "end": "14.55",
+                    "word": "ঝোপ",
+                    "start": "12.94"
+                },
+                {
+                    "end": "16.09",
+                    "word": "না",
+                    "start": "14.55"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p4.mp3",
+            "nar_audio_trans": "BN_nar_d62af96d-4b06-4e56-87ae-dfa733f4df1e.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "এটা কি",
+                    "narrator": 0
+                },
+                {
+                    "word": "ঝোপে",
+                    "narrator": 1.34
+                },
+                {
+                    "word": "জন্মে?",
+                    "narrator": 2.02
+                },
+                {
+                    "word": "না!",
+                    "narrator": 2.69
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Does it",
+                    "narrator": 0
+                },
+                {
+                    "word": "grow",
+                    "narrator": 1.18
+                },
+                {
+                    "word": "on",
+                    "narrator": 1.77
+                },
+                {
+                    "word": "a bush?",
+                    "narrator": 2.36
+                },
+                {
+                    "word": "No!",
+                    "narrator": 3.54
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Does it grow on a vine? Yes! ",
+            "en_trans": "does it_এটা কি,grow_জন্মানো,on_উপর,a_একটি,vine_আঙ্গুরগাছ,yes_হ্যাঁ",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p05.jpg",
+            "page_no": "6",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "এটা কি_does it,লতা গাছে_ on a vine,জন্মে_grow,হ্যাঁ_yes",
+            "trans_text": "এটা কি লতা গাছে জন্মে? হ্যাঁ!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_6.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.812",
+                    "word": "does it",
+                    "start": "0"
+                },
+                {
+                    "end": "3.598",
+                    "word": "grow",
+                    "start": "1.812"
+                },
+                {
+                    "end": "5.182",
+                    "word": "on",
+                    "start": "3.598"
+                },
+                {
+                    "end": "6.575",
+                    "word": "a",
+                    "start": "5.182"
+                },
+                {
+                    "end": "8.355",
+                    "word": "vine",
+                    "start": "6.575"
+                },
+                {
+                    "end": "10.153",
+                    "word": "yes",
+                    "start": "8.355"
+                },
+                {
+                    "end": "11.96",
+                    "word": "does it",
+                    "start": "10.15"
+                },
+                {
+                    "end": "14.07",
+                    "word": " on a vine",
+                    "start": "11.96"
+                },
+                {
+                    "end": "15.85",
+                    "word": "grow",
+                    "start": "14.07"
+                },
+                {
+                    "end": "17.65",
+                    "word": "yes",
+                    "start": "15.85"
+                }
+            ],
+            "trans_vocab_audio": "BN_dictionary_6.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.9",
+                    "word": "এটা কি",
+                    "start": "0"
+                },
+                {
+                    "end": "4.256",
+                    "word": "লতা গাছে",
+                    "start": "1.9"
+                },
+                {
+                    "end": "6.276",
+                    "word": "জন্মে",
+                    "start": "4.256"
+                },
+                {
+                    "end": "7.744",
+                    "word": "হ্যাঁ",
+                    "start": "6.276"
+                },
+                {
+                    "end": "9.64",
+                    "word": "এটা কি",
+                    "start": "7.74"
+                },
+                {
+                    "end": "11.73",
+                    "word": "জন্মানো",
+                    "start": "9.64"
+                },
+                {
+                    "end": "13.42",
+                    "word": "উপর",
+                    "start": "11.73"
+                },
+                {
+                    "end": "15.07",
+                    "word": "একটি",
+                    "start": "13.42"
+                },
+                {
+                    "end": "17.29",
+                    "word": "আঙ্গুরগাছ",
+                    "start": "15.07"
+                },
+                {
+                    "end": "18.76",
+                    "word": "হ্যাঁ",
+                    "start": "17.29"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p5.mp3",
+            "nar_audio_trans": "BN_nar_e6b9e7f9-8fc2-4e0e-8e73-1e3b8c1deca3.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "এটা কি",
+                    "narrator": 0
+                },
+                {
+                    "word": "লতা গাছে",
+                    "narrator": 1.3
+                },
+                {
+                    "word": "জন্মে?",
+                    "narrator": 2.61
+                },
+                {
+                    "word": "হ্যাঁ!",
+                    "narrator": 3.26
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Does it",
+                    "narrator": 0
+                },
+                {
+                    "word": "grow",
+                    "narrator": 1.17
+                },
+                {
+                    "word": "on",
+                    "narrator": 1.76
+                },
+                {
+                    "word": "a",
+                    "narrator": 2.34
+                },
+                {
+                    "word": "vine?",
+                    "narrator": 2.93
+                },
+                {
+                    "word": "Yes!",
+                    "narrator": 3.52
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Does it grow under the ground? Yes! ",
+            "en_trans": "does it_এটা কি,grow_জন্মানো,under_নিচে,the ground_মাটি,yes_হ্যাঁ",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p06.jpg",
+            "page_no": "7",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "এটা কি_does it,মাটির_earthen,নিচে_down,জন্মে_grow,হ্যাঁ_yes",
+            "trans_text": "এটা কি মাটির নিচে জন্মে? হ্যাঁ!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_7.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.812",
+                    "word": "does it",
+                    "start": "0"
+                },
+                {
+                    "end": "3.598",
+                    "word": "grow",
+                    "start": "1.812"
+                },
+                {
+                    "end": "5.292",
+                    "word": "under",
+                    "start": "3.598"
+                },
+                {
+                    "end": "7.293",
+                    "word": "the ground",
+                    "start": "5.292"
+                },
+                {
+                    "end": "9.091",
+                    "word": "yes",
+                    "start": "7.293"
+                },
+                {
+                    "end": "10.9",
+                    "word": "does it",
+                    "start": "9.09"
+                },
+                {
+                    "end": "12.78",
+                    "word": "earthen",
+                    "start": "10.9"
+                },
+                {
+                    "end": "14.57",
+                    "word": "down",
+                    "start": "12.78"
+                },
+                {
+                    "end": "16.36",
+                    "word": "grow",
+                    "start": "14.57"
+                },
+                {
+                    "end": "18.16",
+                    "word": "yes",
+                    "start": "16.36"
+                }
+            ],
+            "trans_vocab_audio": "BN_dictionary_7.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.9",
+                    "word": "এটা কি",
+                    "start": "0"
+                },
+                {
+                    "end": "3.704",
+                    "word": "মাটির",
+                    "start": "1.9"
+                },
+                {
+                    "end": "5.508",
+                    "word": "নিচে",
+                    "start": "3.704"
+                },
+                {
+                    "end": "7.527",
+                    "word": "জন্মে",
+                    "start": "5.508"
+                },
+                {
+                    "end": "8.995",
+                    "word": "হ্যাঁ",
+                    "start": "7.527"
+                },
+                {
+                    "end": "10.9",
+                    "word": "এটা কি",
+                    "start": "9.0"
+                },
+                {
+                    "end": "12.99",
+                    "word": "জন্মানো",
+                    "start": "10.9"
+                },
+                {
+                    "end": "14.8",
+                    "word": "নিচে",
+                    "start": "12.99"
+                },
+                {
+                    "end": "16.57",
+                    "word": "মাটি",
+                    "start": "14.8"
+                },
+                {
+                    "end": "18.04",
+                    "word": "হ্যাঁ",
+                    "start": "16.57"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p6.mp3",
+            "nar_audio_trans": "BN_nar_162fda2f-0e86-4c30-bba3-ebfa77026bf1.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "এটা কি",
+                    "narrator": 0
+                },
+                {
+                    "word": "মাটির",
+                    "narrator": 1.34
+                },
+                {
+                    "word": "নিচে",
+                    "narrator": 2.0
+                },
+                {
+                    "word": "জন্মে?",
+                    "narrator": 2.67
+                },
+                {
+                    "word": "হ্যাঁ!",
+                    "narrator": 3.34
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Does it",
+                    "narrator": 0
+                },
+                {
+                    "word": "grow",
+                    "narrator": 1.25
+                },
+                {
+                    "word": "under",
+                    "narrator": 1.88
+                },
+                {
+                    "word": "the ground?",
+                    "narrator": 2.51
+                },
+                {
+                    "word": "Yes!",
+                    "narrator": 3.76
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " First, that potato is a seed. ",
+            "en_trans": "first_প্রথম,that_যে,potato_আলু,is_হয়,a_একটি,seed_বীজ",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p07.jpg",
+            "page_no": "8",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "প্রথমত_firstly,আলু_potatoes,হলো_is,একটি_a,বীজ_seeds",
+            "trans_text": " প্রথমত, আলু হলো একটি বীজ।",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_8.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.992",
+                    "word": "first",
+                    "start": "0"
+                },
+                {
+                    "end": "3.712",
+                    "word": "that",
+                    "start": "1.992"
+                },
+                {
+                    "end": "5.744",
+                    "word": "potato",
+                    "start": "3.712"
+                },
+                {
+                    "end": "7.349",
+                    "word": "is",
+                    "start": "5.744"
+                },
+                {
+                    "end": "8.743",
+                    "word": "a",
+                    "start": "7.349"
+                },
+                {
+                    "end": "10.575",
+                    "word": "seed",
+                    "start": "8.743"
+                },
+                {
+                    "end": "12.58",
+                    "word": "firstly",
+                    "start": "10.58"
+                },
+                {
+                    "end": "14.81",
+                    "word": "potatoes",
+                    "start": "12.58"
+                },
+                {
+                    "end": "16.41",
+                    "word": "is",
+                    "start": "14.81"
+                },
+                {
+                    "end": "17.81",
+                    "word": "a",
+                    "start": "16.41"
+                },
+                {
+                    "end": "19.79",
+                    "word": "seeds",
+                    "start": "17.81"
+                }
+            ],
+            "trans_vocab_audio": "BN_dictionary_8.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "2.116",
+                    "word": "প্রথমত",
+                    "start": "0"
+                },
+                {
+                    "end": "3.656",
+                    "word": "আলু",
+                    "start": "2.116"
+                },
+                {
+                    "end": "5.316",
+                    "word": "হলো",
+                    "start": "3.656"
+                },
+                {
+                    "end": "6.976",
+                    "word": "একটি",
+                    "start": "5.316"
+                },
+                {
+                    "end": "8.707",
+                    "word": "বীজ",
+                    "start": "6.976"
+                },
+                {
+                    "end": "10.56",
+                    "word": "প্রথম",
+                    "start": "8.71"
+                },
+                {
+                    "end": "12.08",
+                    "word": "যে",
+                    "start": "10.56"
+                },
+                {
+                    "end": "13.62",
+                    "word": "আলু",
+                    "start": "12.08"
+                },
+                {
+                    "end": "15.23",
+                    "word": "হয়",
+                    "start": "13.62"
+                },
+                {
+                    "end": "16.89",
+                    "word": "একটি",
+                    "start": "15.23"
+                },
+                {
+                    "end": "18.62",
+                    "word": "বীজ",
+                    "start": "16.89"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p7.mp3",
+            "nar_audio_trans": "BN_nar_a27a83fe-8963-4606-8ace-f59cb165bbc2.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "প্রথমত,",
+                    "narrator": 0
+                },
+                {
+                    "word": "আলু",
+                    "narrator": 0.74
+                },
+                {
+                    "word": "হলো",
+                    "narrator": 1.49
+                },
+                {
+                    "word": "একটি",
+                    "narrator": 2.23
+                },
+                {
+                    "word": "বীজ।",
+                    "narrator": 2.98
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "First,",
+                    "narrator": 0
+                },
+                {
+                    "word": "that",
+                    "narrator": 0.59
+                },
+                {
+                    "word": "potato",
+                    "narrator": 1.18
+                },
+                {
+                    "word": "is",
+                    "narrator": 1.78
+                },
+                {
+                    "word": "a",
+                    "narrator": 2.37
+                },
+                {
+                    "word": "seed.",
+                    "narrator": 2.96
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Then, it grows roots. ",
+            "en_trans": "then_তারপর,it_এটা,grows_জন্মানো,roots_শিকড়",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p08.jpg",
+            "page_no": "9",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "তারপর_then,এটা থেকে_from this,শিকড়_roots,বের হয়_come out",
+            "trans_text": "তারপর, এটা থেকে শিকড় বের হয়।",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_9.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.764",
+                    "word": "then",
+                    "start": "0"
+                },
+                {
+                    "end": "3.268",
+                    "word": "it",
+                    "start": "1.764"
+                },
+                {
+                    "end": "5.204",
+                    "word": "grows",
+                    "start": "3.268"
+                },
+                {
+                    "end": "7.051",
+                    "word": "roots",
+                    "start": "5.204"
+                },
+                {
+                    "end": "8.81",
+                    "word": "then",
+                    "start": "7.05"
+                },
+                {
+                    "end": "10.74",
+                    "word": "from this",
+                    "start": "8.81"
+                },
+                {
+                    "end": "12.59",
+                    "word": "roots",
+                    "start": "10.74"
+                },
+                {
+                    "end": "14.51",
+                    "word": "come out",
+                    "start": "12.59"
+                }
+            ],
+            "trans_vocab_audio": "BN_dictionary_9.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.9",
+                    "word": "তারপর",
+                    "start": "0"
+                },
+                {
+                    "end": "4.016",
+                    "word": "এটা থেকে",
+                    "start": "1.9"
+                },
+                {
+                    "end": "5.892",
+                    "word": "শিকড়",
+                    "start": "4.016"
+                },
+                {
+                    "end": "7.936",
+                    "word": "বের হয়",
+                    "start": "5.892"
+                },
+                {
+                    "end": "9.84",
+                    "word": "তারপর",
+                    "start": "7.94"
+                },
+                {
+                    "end": "11.43",
+                    "word": "এটা",
+                    "start": "9.84"
+                },
+                {
+                    "end": "13.52",
+                    "word": "জন্মানো",
+                    "start": "11.43"
+                },
+                {
+                    "end": "15.39",
+                    "word": "শিকড়",
+                    "start": "13.52"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p8.mp3",
+            "nar_audio_trans": "BN_nar_0ebb9b57-347d-4fd3-9d98-df745d4cce7d.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "তারপর,",
+                    "narrator": 0
+                },
+                {
+                    "word": "এটা থেকে",
+                    "narrator": 0.64
+                },
+                {
+                    "word": "শিকড়",
+                    "narrator": 1.93
+                },
+                {
+                    "word": "বের হয়।",
+                    "narrator": 2.58
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Then,",
+                    "narrator": 0
+                },
+                {
+                    "word": "it",
+                    "narrator": 0.61
+                },
+                {
+                    "word": "grows",
+                    "narrator": 1.21
+                },
+                {
+                    "word": "roots.",
+                    "narrator": 1.82
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Then, it grows leaves. ",
+            "en_trans": "then_তারপর,it_এটা,grows_জন্মানো,leaves_পাতা",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p09.jpg",
+            "page_no": "10",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "তারপর_then,এটা থেকে_from this,পাতা_leaves,বের হয়_come out",
+            "trans_text": " তারপর, এটা থেকে পাতা বের হয়।",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_10.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.764",
+                    "word": "then",
+                    "start": "0"
+                },
+                {
+                    "end": "3.268",
+                    "word": "it",
+                    "start": "1.764"
+                },
+                {
+                    "end": "5.204",
+                    "word": "grows",
+                    "start": "3.268"
+                },
+                {
+                    "end": "7.155",
+                    "word": "leaves",
+                    "start": "5.204"
+                },
+                {
+                    "end": "8.92",
+                    "word": "then",
+                    "start": "7.16"
+                },
+                {
+                    "end": "10.85",
+                    "word": "from this",
+                    "start": "8.92"
+                },
+                {
+                    "end": "12.8",
+                    "word": "leaves",
+                    "start": "10.85"
+                },
+                {
+                    "end": "14.72",
+                    "word": "come out",
+                    "start": "12.8"
+                }
+            ],
+            "trans_vocab_audio": "BN_dictionary_10.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.9",
+                    "word": "তারপর",
+                    "start": "0"
+                },
+                {
+                    "end": "4.016",
+                    "word": "এটা থেকে",
+                    "start": "1.9"
+                },
+                {
+                    "end": "5.7",
+                    "word": "পাতা",
+                    "start": "4.016"
+                },
+                {
+                    "end": "7.744",
+                    "word": "বের হয়",
+                    "start": "5.7"
+                },
+                {
+                    "end": "9.64",
+                    "word": "তারপর",
+                    "start": "7.74"
+                },
+                {
+                    "end": "11.23",
+                    "word": "এটা",
+                    "start": "9.64"
+                },
+                {
+                    "end": "13.32",
+                    "word": "জন্মানো",
+                    "start": "11.23"
+                },
+                {
+                    "end": "15.0",
+                    "word": "পাতা",
+                    "start": "13.32"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p9.mp3",
+            "nar_audio_trans": "BN_nar_b84b5ab6-a64b-4ef4-9a03-9e318bbf3807.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "তারপর,",
+                    "narrator": 0
+                },
+                {
+                    "word": "এটা থেকে",
+                    "narrator": 0.63
+                },
+                {
+                    "word": "পাতা",
+                    "narrator": 1.88
+                },
+                {
+                    "word": "বের হয়।",
+                    "narrator": 2.51
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Then,",
+                    "narrator": 0
+                },
+                {
+                    "word": "it",
+                    "narrator": 0.66
+                },
+                {
+                    "word": "grows",
+                    "narrator": 1.32
+                },
+                {
+                    "word": "leaves.",
+                    "narrator": 1.98
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Every day, the potato becomes bigger, and bigger, ",
+            "en_trans": "every_প্রতি,day_দিন,the_দ্য,potato_আলু,becomes_হয়ে ওঠে,bigger_আরও বড়,and_এবং,bigger_অধিক বড়",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p10.jpg",
+            "page_no": "11",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "প্রতিদিন_everyday,আলু_potatoes,বড় হতে থাকে_become bigger,এবং_and,আরও বড় হয়_become bigger",
+            "trans_text": " প্রতিদিন, আলু বড় হতে থাকে, এবং আরও বড় হয়",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_11.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.73",
+                    "word": "every",
+                    "start": "0"
+                },
+                {
+                    "end": "3.274",
+                    "word": "day",
+                    "start": "1.73"
+                },
+                {
+                    "end": "4.904",
+                    "word": "the",
+                    "start": "3.274"
+                },
+                {
+                    "end": "6.935",
+                    "word": "potato",
+                    "start": "4.904"
+                },
+                {
+                    "end": "8.973",
+                    "word": "becomes",
+                    "start": "6.935"
+                },
+                {
+                    "end": "10.749",
+                    "word": "bigger",
+                    "start": "8.973"
+                },
+                {
+                    "end": "12.355",
+                    "word": "and",
+                    "start": "10.749"
+                },
+                {
+                    "end": "14.131",
+                    "word": "bigger",
+                    "start": "12.355"
+                },
+                {
+                    "end": "16.06",
+                    "word": "everyday",
+                    "start": "14.13"
+                },
+                {
+                    "end": "18.29",
+                    "word": "potatoes",
+                    "start": "16.06"
+                },
+                {
+                    "end": "20.53",
+                    "word": "become bigger",
+                    "start": "18.29"
+                },
+                {
+                    "end": "22.13",
+                    "word": "and",
+                    "start": "20.53"
+                },
+                {
+                    "end": "24.37",
+                    "word": "become bigger",
+                    "start": "22.13"
+                }
+            ],
+            "trans_vocab_audio": "BN_dictionary_11.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.948",
+                    "word": "প্রতিদিন",
+                    "start": "0"
+                },
+                {
+                    "end": "3.488",
+                    "word": "আলু",
+                    "start": "1.948"
+                },
+                {
+                    "end": "6.156",
+                    "word": "বড় হতে থাকে",
+                    "start": "3.488"
+                },
+                {
+                    "end": "7.84",
+                    "word": "এবং",
+                    "start": "6.156"
+                },
+                {
+                    "end": "10.219",
+                    "word": "আরও বড় হয়",
+                    "start": "7.84"
+                },
+                {
+                    "end": "11.98",
+                    "word": "প্রতি",
+                    "start": "10.22"
+                },
+                {
+                    "end": "13.64",
+                    "word": "দিন",
+                    "start": "11.98"
+                },
+                {
+                    "end": "15.18",
+                    "word": "দ্য",
+                    "start": "13.64"
+                },
+                {
+                    "end": "16.71",
+                    "word": "আলু",
+                    "start": "15.18"
+                },
+                {
+                    "end": "18.76",
+                    "word": "হয়ে ওঠে",
+                    "start": "16.71"
+                },
+                {
+                    "end": "20.83",
+                    "word": "আরও বড়",
+                    "start": "18.76"
+                },
+                {
+                    "end": "22.51",
+                    "word": "এবং",
+                    "start": "20.83"
+                },
+                {
+                    "end": "24.72",
+                    "word": "অধিক বড়",
+                    "start": "22.51"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p10.mp3",
+            "nar_audio_trans": "BN_nar_3c95772c-b944-4903-9b55-0c1809a35175.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "প্রতিদিন,",
+                    "narrator": 0
+                },
+                {
+                    "word": "আলু",
+                    "narrator": 0.57
+                },
+                {
+                    "word": "বড় হতে থাকে,",
+                    "narrator": 1.14
+                },
+                {
+                    "word": "এবং",
+                    "narrator": 2.84
+                },
+                {
+                    "word": "আরও বড় হয়",
+                    "narrator": 3.41
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Every",
+                    "narrator": 0
+                },
+                {
+                    "word": "day,",
+                    "narrator": 0.72
+                },
+                {
+                    "word": "the",
+                    "narrator": 1.45
+                },
+                {
+                    "word": "potato",
+                    "narrator": 2.17
+                },
+                {
+                    "word": "becomes",
+                    "narrator": 2.9
+                },
+                {
+                    "word": "bigger,",
+                    "narrator": 3.62
+                },
+                {
+                    "word": "and",
+                    "narrator": 4.35
+                },
+                {
+                    "word": "bigger,",
+                    "narrator": 5.07
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " and bigger! ",
+            "en_trans": "and_এবং,bigger_আরও বড়",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p11.jpg",
+            "page_no": "12",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "এবং_and,আরও বড়_bigger",
+            "trans_text": "এবং আরও বড়!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_12.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.606",
+                    "word": "and",
+                    "start": "0"
+                },
+                {
+                    "end": "3.382",
+                    "word": "bigger",
+                    "start": "1.606"
+                },
+                {
+                    "end": "4.99",
+                    "word": "and",
+                    "start": "3.38"
+                },
+                {
+                    "end": "6.76",
+                    "word": "bigger",
+                    "start": "4.99"
+                }
+            ],
+            "trans_vocab_audio": "BN_dictionary_12.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.684",
+                    "word": "এবং",
+                    "start": "0"
+                },
+                {
+                    "end": "3.752",
+                    "word": "আরও বড়",
+                    "start": "1.684"
+                },
+                {
+                    "end": "5.43",
+                    "word": "এবং",
+                    "start": "3.75"
+                },
+                {
+                    "end": "7.5",
+                    "word": "আরও বড়",
+                    "start": "5.43"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p11.mp3",
+            "nar_audio_trans": "BN_nar_49e27aff-5865-49a1-8342-eee5f440c095.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "এবং",
+                    "narrator": 0
+                },
+                {
+                    "word": "আরও বড়!",
+                    "narrator": 0.66
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "and",
+                    "narrator": 0
+                },
+                {
+                    "word": "bigger!",
+                    "narrator": 0.98
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Finally, it is time to dig it up. ",
+            "en_trans": "finally_অবশেষে,it is time_এখন সময়,to dig_খনন করা,it_এটা,up_উপরে",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p12.jpg",
+            "page_no": "13",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "অবশেষে_finally,মাটি খুঁড়ে_digging the soil,এটা_it,তোলা হয়_pick up",
+            "trans_text": " অবশেষে, মাটি খুঁড়ে এটা তোলা হয়।",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_13.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.963",
+                    "word": "finally",
+                    "start": "0"
+                },
+                {
+                    "end": "4.145",
+                    "word": "it is time",
+                    "start": "1.963"
+                },
+                {
+                    "end": "5.977",
+                    "word": "to dig",
+                    "start": "4.145"
+                },
+                {
+                    "end": "7.48",
+                    "word": "it",
+                    "start": "5.977"
+                },
+                {
+                    "end": "8.948",
+                    "word": "up",
+                    "start": "7.48"
+                },
+                {
+                    "end": "10.91",
+                    "word": "finally",
+                    "start": "8.95"
+                },
+                {
+                    "end": "13.35",
+                    "word": "digging the soil",
+                    "start": "10.91"
+                },
+                {
+                    "end": "14.86",
+                    "word": "it",
+                    "start": "13.35"
+                },
+                {
+                    "end": "16.7",
+                    "word": "pick up",
+                    "start": "14.86"
+                }
+            ],
+            "trans_vocab_audio": "BN_dictionary_13.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "2.164",
+                    "word": "অবশেষে",
+                    "start": "0"
+                },
+                {
+                    "end": "4.328",
+                    "word": "মাটি খুঁড়ে",
+                    "start": "2.164"
+                },
+                {
+                    "end": "5.916",
+                    "word": "এটা",
+                    "start": "4.328"
+                },
+                {
+                    "end": "7.84",
+                    "word": "তোলা হয়",
+                    "start": "5.916"
+                },
+                {
+                    "end": "10.0",
+                    "word": "অবশেষে",
+                    "start": "7.84"
+                },
+                {
+                    "end": "12.31",
+                    "word": "এখন সময়",
+                    "start": "10.0"
+                },
+                {
+                    "end": "14.57",
+                    "word": "খনন করা",
+                    "start": "12.31"
+                },
+                {
+                    "end": "16.16",
+                    "word": "এটা",
+                    "start": "14.57"
+                },
+                {
+                    "end": "17.91",
+                    "word": "উপরে",
+                    "start": "16.16"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p12.mp3",
+            "nar_audio_trans": "BN_nar_2ae5e533-0d2f-49a9-bb83-4869b503054c.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "অবশেষে,",
+                    "narrator": 0
+                },
+                {
+                    "word": "মাটি খুঁড়ে",
+                    "narrator": 0.7
+                },
+                {
+                    "word": "এটা",
+                    "narrator": 2.1
+                },
+                {
+                    "word": "তোলা হয়।",
+                    "narrator": 2.8
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Finally,",
+                    "narrator": 0
+                },
+                {
+                    "word": "it is time",
+                    "narrator": 0.48
+                },
+                {
+                    "word": "to dig",
+                    "narrator": 1.93
+                },
+                {
+                    "word": "it",
+                    "narrator": 2.9
+                },
+                {
+                    "word": "up.",
+                    "narrator": 3.38
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " So, what do you do with a potato? ",
+            "en_trans": "so_সুতরাং,what_কি,do_করা,you_তুমি,do_করা,with_সঙ্গে,a potato_একটি আলু",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p13.jpg",
+            "page_no": "14",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "তো_so,একটি আলু_a potato,দিয়ে_with,তুমি_you,কী_what,করতে পারো_can do",
+            "trans_text": "তো, একটি আলু দিয়ে তুমি কী করতে পারো?",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_14.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.698",
+                    "word": "so",
+                    "start": "0"
+                },
+                {
+                    "end": "3.464",
+                    "word": "what",
+                    "start": "1.698"
+                },
+                {
+                    "end": "5.09",
+                    "word": "do",
+                    "start": "3.464"
+                },
+                {
+                    "end": "6.745",
+                    "word": "you",
+                    "start": "5.09"
+                },
+                {
+                    "end": "8.371",
+                    "word": "do",
+                    "start": "6.745"
+                },
+                {
+                    "end": "9.938",
+                    "word": "with",
+                    "start": "8.371"
+                },
+                {
+                    "end": "12.15",
+                    "word": "a potato",
+                    "start": "9.938"
+                },
+                {
+                    "end": "13.85",
+                    "word": "so",
+                    "start": "12.15"
+                },
+                {
+                    "end": "16.06",
+                    "word": "a potato",
+                    "start": "13.85"
+                },
+                {
+                    "end": "17.63",
+                    "word": "with",
+                    "start": "16.06"
+                },
+                {
+                    "end": "19.28",
+                    "word": "you",
+                    "start": "17.63"
+                },
+                {
+                    "end": "21.05",
+                    "word": "what",
+                    "start": "19.28"
+                },
+                {
+                    "end": "23.02",
+                    "word": "can do",
+                    "start": "21.05"
+                }
+            ],
+            "trans_vocab_audio": "BN_dictionary_14.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.444",
+                    "word": "তো",
+                    "start": "0"
+                },
+                {
+                    "end": "3.464",
+                    "word": "একটি আলু",
+                    "start": "1.444"
+                },
+                {
+                    "end": "5.052",
+                    "word": "দিয়ে",
+                    "start": "3.464"
+                },
+                {
+                    "end": "6.663",
+                    "word": "তুমি",
+                    "start": "5.052"
+                },
+                {
+                    "end": "8.107",
+                    "word": "কী",
+                    "start": "6.663"
+                },
+                {
+                    "end": "10.247",
+                    "word": "করতে পারো",
+                    "start": "8.107"
+                },
+                {
+                    "end": "12.27",
+                    "word": "সুতরাং",
+                    "start": "10.25"
+                },
+                {
+                    "end": "13.74",
+                    "word": "কি",
+                    "start": "12.27"
+                },
+                {
+                    "end": "15.35",
+                    "word": "করা",
+                    "start": "13.74"
+                },
+                {
+                    "end": "16.96",
+                    "word": "তুমি",
+                    "start": "15.35"
+                },
+                {
+                    "end": "18.57",
+                    "word": "করা",
+                    "start": "16.96"
+                },
+                {
+                    "end": "20.57",
+                    "word": "সঙ্গে",
+                    "start": "18.57"
+                },
+                {
+                    "end": "22.59",
+                    "word": "একটি আলু",
+                    "start": "20.57"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p13.mp3",
+            "nar_audio_trans": "BN_nar_64ff22ac-ca26-49b6-b1b7-3fb1699c3ac2.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "তো,",
+                    "narrator": 0
+                },
+                {
+                    "word": "একটি আলু",
+                    "narrator": 0.53
+                },
+                {
+                    "word": "দিয়ে",
+                    "narrator": 1.58
+                },
+                {
+                    "word": "তুমি",
+                    "narrator": 2.1
+                },
+                {
+                    "word": "কী",
+                    "narrator": 2.62
+                },
+                {
+                    "word": "করতে পারো?",
+                    "narrator": 3.15
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "So,",
+                    "narrator": 0
+                },
+                {
+                    "word": "what",
+                    "narrator": 0.55
+                },
+                {
+                    "word": "do",
+                    "narrator": 1.1
+                },
+                {
+                    "word": "you",
+                    "narrator": 1.65
+                },
+                {
+                    "word": "do",
+                    "narrator": 2.19
+                },
+                {
+                    "word": "with",
+                    "narrator": 2.74
+                },
+                {
+                    "word": "a potato?",
+                    "narrator": 3.29
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Eat it! ",
+            "en_trans": "eat_খাওয়া,it_এটা",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p14.jpg",
+            "page_no": "15",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "এটা_it,খেতে পারো_can eat",
+            "trans_text": "এটা খেতে পারো!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_15.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.596",
+                    "word": "eat",
+                    "start": "0"
+                },
+                {
+                    "end": "3.1",
+                    "word": "it",
+                    "start": "1.596"
+                },
+                {
+                    "end": "4.6",
+                    "word": "it",
+                    "start": "3.1"
+                },
+                {
+                    "end": "6.64",
+                    "word": "can eat",
+                    "start": "4.6"
+                }
+            ],
+            "trans_vocab_audio": "BN_dictionary_15.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.588",
+                    "word": "এটা",
+                    "start": "0"
+                },
+                {
+                    "end": "3.728",
+                    "word": "খেতে পারো",
+                    "start": "1.588"
+                },
+                {
+                    "end": "5.49",
+                    "word": "খাওয়া",
+                    "start": "3.73"
+                },
+                {
+                    "end": "7.07",
+                    "word": "এটা",
+                    "start": "5.49"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p14.mp3",
+            "nar_audio_trans": "BN_nar_6e007640-0cd6-49b6-8df5-79589d2b3899.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "এটা",
+                    "narrator": 0
+                },
+                {
+                    "word": "খেতে পারো!",
+                    "narrator": 0.62
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Eat",
+                    "narrator": 0
+                },
+                {
+                    "word": "it!",
+                    "narrator": 0.39
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " You can make french fries, potato chips, mashed potatoes, and much more! ",
+            "en_trans": "you_তুমি,can_করতে পারেন,make_তৈরি করা,french fries_ফ্রেঞ্চ ফ্রাই,potato chips_আলুর চিপস,mashed potatoes_আলু ভর্তা,and_এবং,much more_অনেক কিছু",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p15.jpg",
+            "page_no": "16",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "তুমি_you,ফ্রেঞ্চ ফ্রাই_french fries,আলুর চিপস_potato chips,আলু ভর্তা_mashed potatoes,এবং_and,আরও অনেক কিছু_much more,তৈরি_make,করতে পারো_can do ",
+            "trans_text": " তুমি ফ্রেঞ্চ ফ্রাই, আলুর চিপস, আলু ভর্তা এবং আরও অনেক কিছু তৈরি করতে পারো!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_16.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.656",
+                    "word": "you",
+                    "start": "0"
+                },
+                {
+                    "end": "3.43",
+                    "word": "can",
+                    "start": "1.656"
+                },
+                {
+                    "end": "5.206",
+                    "word": "make",
+                    "start": "3.43"
+                },
+                {
+                    "end": "7.672",
+                    "word": "french fries",
+                    "start": "5.206"
+                },
+                {
+                    "end": "10.266",
+                    "word": "potato chips",
+                    "start": "7.672"
+                },
+                {
+                    "end": "13.086",
+                    "word": "mashed potatoes",
+                    "start": "10.266"
+                },
+                {
+                    "end": "14.692",
+                    "word": "and",
+                    "start": "13.086"
+                },
+                {
+                    "end": "16.812",
+                    "word": "much more",
+                    "start": "14.692"
+                },
+                {
+                    "end": "18.47",
+                    "word": "you",
+                    "start": "16.81"
+                },
+                {
+                    "end": "20.93",
+                    "word": "french fries",
+                    "start": "18.47"
+                },
+                {
+                    "end": "23.53",
+                    "word": "potato chips",
+                    "start": "20.93"
+                },
+                {
+                    "end": "26.35",
+                    "word": "mashed potatoes",
+                    "start": "23.53"
+                },
+                {
+                    "end": "27.95",
+                    "word": "and",
+                    "start": "26.35"
+                },
+                {
+                    "end": "30.07",
+                    "word": "much more",
+                    "start": "27.95"
+                },
+                {
+                    "end": "31.85",
+                    "word": "make",
+                    "start": "30.07"
+                },
+                {
+                    "end": "33.82",
+                    "word": "can do ",
+                    "start": "31.85"
+                }
+            ],
+            "trans_vocab_audio": "BN_dictionary_16.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.612",
+                    "word": "তুমি",
+                    "start": "0"
+                },
+                {
+                    "end": "4.112",
+                    "word": "ফ্রেঞ্চ ফ্রাই",
+                    "start": "1.612"
+                },
+                {
+                    "end": "6.588",
+                    "word": "আলুর চিপস",
+                    "start": "4.112"
+                },
+                {
+                    "end": "8.871",
+                    "word": "আলু ভর্তা",
+                    "start": "6.588"
+                },
+                {
+                    "end": "10.555",
+                    "word": "এবং",
+                    "start": "8.871"
+                },
+                {
+                    "end": "13.271",
+                    "word": "আরও অনেক কিছু",
+                    "start": "10.555"
+                },
+                {
+                    "end": "14.979",
+                    "word": "তৈরি",
+                    "start": "13.271"
+                },
+                {
+                    "end": "17.119",
+                    "word": "করতে পারো",
+                    "start": "14.979"
+                },
+                {
+                    "end": "18.73",
+                    "word": "তুমি",
+                    "start": "17.12"
+                },
+                {
+                    "end": "20.97",
+                    "word": "করতে পারেন",
+                    "start": "18.73"
+                },
+                {
+                    "end": "23.11",
+                    "word": "তৈরি করা",
+                    "start": "20.97"
+                },
+                {
+                    "end": "25.61",
+                    "word": "ফ্রেঞ্চ ফ্রাই",
+                    "start": "23.11"
+                },
+                {
+                    "end": "28.08",
+                    "word": "আলুর চিপস",
+                    "start": "25.61"
+                },
+                {
+                    "end": "30.37",
+                    "word": "আলু ভর্তা",
+                    "start": "28.08"
+                },
+                {
+                    "end": "32.05",
+                    "word": "এবং",
+                    "start": "30.37"
+                },
+                {
+                    "end": "34.24",
+                    "word": "অনেক কিছু",
+                    "start": "32.05"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p15.mp3",
+            "nar_audio_trans": "BN_nar_fb28c604-685c-4dbd-a9b3-b23577637d0c.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "তুমি",
+                    "narrator": 0
+                },
+                {
+                    "word": "ফ্রেঞ্চ ফ্রাই,",
+                    "narrator": 0.56
+                },
+                {
+                    "word": "আলুর চিপস,",
+                    "narrator": 1.69
+                },
+                {
+                    "word": "আলু ভর্তা",
+                    "narrator": 2.82
+                },
+                {
+                    "word": "এবং",
+                    "narrator": 3.95
+                },
+                {
+                    "word": "আরও অনেক কিছু",
+                    "narrator": 4.51
+                },
+                {
+                    "word": "তৈরি",
+                    "narrator": 6.21
+                },
+                {
+                    "word": "করতে পারো!",
+                    "narrator": 6.77
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "You",
+                    "narrator": 0
+                },
+                {
+                    "word": "can",
+                    "narrator": 0.73
+                },
+                {
+                    "word": "make",
+                    "narrator": 1.47
+                },
+                {
+                    "word": "french fries,",
+                    "narrator": 2.2
+                },
+                {
+                    "word": "potato chips,",
+                    "narrator": 3.67
+                },
+                {
+                    "word": "mashed potatoes,",
+                    "narrator": 5.14
+                },
+                {
+                    "word": "and",
+                    "narrator": 6.6
+                },
+                {
+                    "word": "much more!",
+                    "narrator": 7.34
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Wow! I love potatoes! ",
+            "en_trans": "wow_দারুন,i_আমি,love_ভালবাসা,potatoes_আলু",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p16.jpg",
+            "page_no": "17",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "কি দারুন_wow,আমি_i,আলু_potatoes,পছন্দ করি_to like",
+            "trans_text": "কি দারুন! আমি আলু পছন্দ করি!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_17.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.58",
+                    "word": "wow",
+                    "start": "0"
+                },
+                {
+                    "end": "3.006",
+                    "word": "i",
+                    "start": "1.58"
+                },
+                {
+                    "end": "4.854",
+                    "word": "love",
+                    "start": "3.006"
+                },
+                {
+                    "end": "7.081",
+                    "word": "potatoes",
+                    "start": "4.854"
+                },
+                {
+                    "end": "8.66",
+                    "word": "wow",
+                    "start": "7.08"
+                },
+                {
+                    "end": "10.09",
+                    "word": "i",
+                    "start": "8.66"
+                },
+                {
+                    "end": "12.31",
+                    "word": "potatoes",
+                    "start": "10.09"
+                },
+                {
+                    "end": "14.19",
+                    "word": "to like",
+                    "start": "12.31"
+                }
+            ],
+            "trans_vocab_audio": "BN_dictionary_17.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "2.02",
+                    "word": "কি দারুন",
+                    "start": "0"
+                },
+                {
+                    "end": "3.608",
+                    "word": "আমি",
+                    "start": "2.02"
+                },
+                {
+                    "end": "5.148",
+                    "word": "আলু",
+                    "start": "3.608"
+                },
+                {
+                    "end": "7.479",
+                    "word": "পছন্দ করি",
+                    "start": "5.148"
+                },
+                {
+                    "end": "9.28",
+                    "word": "দারুন",
+                    "start": "7.48"
+                },
+                {
+                    "end": "10.87",
+                    "word": "আমি",
+                    "start": "9.28"
+                },
+                {
+                    "end": "13.2",
+                    "word": "ভালবাসা",
+                    "start": "10.87"
+                },
+                {
+                    "end": "14.74",
+                    "word": "আলু",
+                    "start": "13.2"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p16.mp3",
+            "nar_audio_trans": "BN_nar_41d1fe7b-b221-4beb-bb66-745538bd4b7b.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "কি দারুন!",
+                    "narrator": 0
+                },
+                {
+                    "word": "আমি",
+                    "narrator": 1.3
+                },
+                {
+                    "word": "আলু",
+                    "narrator": 1.94
+                },
+                {
+                    "word": "পছন্দ করি!",
+                    "narrator": 2.59
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Wow!",
+                    "narrator": 0
+                },
+                {
+                    "word": "I",
+                    "narrator": 1.03
+                },
+                {
+                    "word": "love",
+                    "narrator": 2.06
+                },
+                {
+                    "word": "potatoes!",
+                    "narrator": 3.1
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "What is this picture?",
+            "en_trans": "potato_আলু,seed_বীজ,vine_আঙ্গুরগাছ,tree_গাছ",
+            "en_headline_id": 1,
+            "trans_headline_id": 1,
+            "image": "Potato-POTATO-games.jpg",
+            "page_no": "18",
+            "page_type": "game-comprehension",
+            "page_type_id": 4,
+            "sw_name": "Comp-Vocab",
+            "skill": "read",
+            "trans_answer": "potato_আলু",
+            "trans_en": "",
+            "trans_text": "এই ছবিটা কি?",
+            "en_headline_audio": "EN_headline_1.mp3",
+            "trans_headline_audio": "BN_headline_1.mp3",
+            "en_headline_text": "What is this picture?",
+            "trans_headline_text": "এই ছবিটি কীসের?",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_18.mp3",
+            "trans_vocab_audio": "BN_choice_18.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "2.032",
+                    "word": "potato",
+                    "start": "0"
+                },
+                {
+                    "end": "3.864",
+                    "word": "seed",
+                    "start": "2.032"
+                },
+                {
+                    "end": "5.644",
+                    "word": "vine",
+                    "start": "3.864"
+                },
+                {
+                    "end": "7.338",
+                    "word": "tree",
+                    "start": "5.644"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.54",
+                    "word": "আলু",
+                    "start": "0"
+                },
+                {
+                    "end": "3.272",
+                    "word": "বীজ",
+                    "start": "1.54"
+                },
+                {
+                    "end": "5.484",
+                    "word": "আঙ্গুরগাছ",
+                    "start": "3.272"
+                },
+                {
+                    "end": "7.263",
+                    "word": "গাছ",
+                    "start": "5.484"
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "What is this picture?",
+            "en_trans": "leaves_পাতা,potato chips_আলুর চিপস,roots_শিকড়,vines_আঙ্গুরগাছ",
+            "en_headline_id": 1,
+            "trans_headline_id": 1,
+            "image": "Potato-ROOTS-games.jpg",
+            "page_no": "19",
+            "page_type": "game-comprehension",
+            "page_type_id": 4,
+            "sw_name": "Comp-Vocab",
+            "skill": "read",
+            "trans_answer": "roots_শিকড়",
+            "trans_en": "",
+            "trans_text": "এই ছবিটা কি?",
+            "en_headline_audio": "EN_headline_1.mp3",
+            "trans_headline_audio": "BN_headline_1.mp3",
+            "en_headline_text": "What is this picture?",
+            "trans_headline_text": "এই ছবিটি কীসের?",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_19.mp3",
+            "trans_vocab_audio": "BN_choice_19.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.952",
+                    "word": "leaves",
+                    "start": "0"
+                },
+                {
+                    "end": "4.546",
+                    "word": "potato chips",
+                    "start": "1.952"
+                },
+                {
+                    "end": "6.394",
+                    "word": "roots",
+                    "start": "4.546"
+                },
+                {
+                    "end": "8.339",
+                    "word": "vines",
+                    "start": "6.394"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.684",
+                    "word": "পাতা",
+                    "start": "0"
+                },
+                {
+                    "end": "4.16",
+                    "word": "আলুর চিপস",
+                    "start": "1.684"
+                },
+                {
+                    "end": "6.036",
+                    "word": "শিকড়",
+                    "start": "4.16"
+                },
+                {
+                    "end": "8.248",
+                    "word": "আঙ্গুরগাছ",
+                    "start": "6.036"
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "What is this picture?",
+            "en_trans": "potato chips_আলুর চিপস,leaves_পাতা,mashed potatoes_আলু ভর্তা,french fries_ফ্রেঞ্চ ফ্রাই",
+            "en_headline_id": 1,
+            "trans_headline_id": 1,
+            "image": "Potato-FRENCH FRIES-games.jpg",
+            "page_no": "20",
+            "page_type": "game-comprehension",
+            "page_type_id": 4,
+            "sw_name": "Comp-Vocab",
+            "skill": "read",
+            "trans_answer": "french fries_ফ্রেঞ্চ ফ্রাই",
+            "trans_en": "",
+            "trans_text": "এই ছবিটা কি?",
+            "en_headline_audio": "EN_headline_1.mp3",
+            "trans_headline_audio": "BN_headline_1.mp3",
+            "en_headline_text": "What is this picture?",
+            "trans_headline_text": "এই ছবিটি কীসের?",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_20.mp3",
+            "trans_vocab_audio": "BN_choice_20.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "2.594",
+                    "word": "potato chips",
+                    "start": "0"
+                },
+                {
+                    "end": "4.546",
+                    "word": "leaves",
+                    "start": "2.594"
+                },
+                {
+                    "end": "7.366",
+                    "word": "mashed potatoes",
+                    "start": "4.546"
+                },
+                {
+                    "end": "9.832",
+                    "word": "french fries",
+                    "start": "7.366"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "2.476",
+                    "word": "আলুর চিপস",
+                    "start": "0"
+                },
+                {
+                    "end": "4.16",
+                    "word": "পাতা",
+                    "start": "2.476"
+                },
+                {
+                    "end": "6.444",
+                    "word": "আলু ভর্তা",
+                    "start": "4.16"
+                },
+                {
+                    "end": "8.944",
+                    "word": "ফ্রেঞ্চ ফ্রাই",
+                    "start": "6.444"
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": "10",
+            "en_text": "What plant does a potato come from?",
+            "en_trans": "a tree_একটি গাছ,a bush_একটি ঝোপ,french fries_ফ্রেঞ্চ ফ্রাই,a vine_একটি লতা গাছ",
+            "en_headline_id": 2,
+            "trans_headline_id": 2,
+            "image": "final_p02.jpg",
+            "page_no": "21",
+            "page_type": "game-comprehension",
+            "page_type_id": 5,
+            "sw_name": "Comp-Listen",
+            "skill": "read, listen",
+            "trans_answer": "a vine_একটি লতা গাছ",
+            "trans_en": "",
+            "trans_text": "কোন গাছ থেকে আলু হয়?",
+            "en_headline_audio": "EN_headline_2.mp3",
+            "trans_headline_audio": "BN_headline_2.mp3",
+            "en_headline_text": "Click the picture. Listen to the question.",
+            "trans_headline_text": "ছবিটিতে ক্লিক করো। প্রশ্নটা শোনো।",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_21.mp3",
+            "trans_vocab_audio": "BN_choice_21.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.956",
+                    "word": "a tree",
+                    "start": "0"
+                },
+                {
+                    "end": "3.916",
+                    "word": "a bush",
+                    "start": "1.956"
+                },
+                {
+                    "end": "6.382",
+                    "word": "french fries",
+                    "start": "3.916"
+                },
+                {
+                    "end": "8.3",
+                    "word": "a vine",
+                    "start": "6.382"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "2.212",
+                    "word": "একটি গাছ",
+                    "start": "0"
+                },
+                {
+                    "end": "4.328",
+                    "word": "একটি ঝোপ",
+                    "start": "2.212"
+                },
+                {
+                    "end": "6.828",
+                    "word": "ফ্রেঞ্চ ফ্রাই",
+                    "start": "4.328"
+                },
+                {
+                    "end": "9.52",
+                    "word": "একটি লতা গাছ",
+                    "start": "6.828"
+                }
+            ],
+            "nar_audio_en": "WAP-listen-1-en.mp3",
+            "nar_audio_trans": "BN_nar_15f6931a-ad27-4e83-9c4b-aa489ba890bd.mp3",
+            "nar_timecode_trans": null,
+            "nar_timecode_en": null
+        },
+        {
+            "assessment": "None",
+            "crop": "0 0",
+            "en_text": "What can you make with potatoes?",
+            "en_trans": "leaves_পাতা,mashed potatoes_আলু ভর্তা,a bush_একটি ঝোপ,roots_শিকড়",
+            "en_headline_id": 2,
+            "trans_headline_id": 2,
+            "image": "Potato-mashpotato-games.jpg",
+            "page_no": "22",
+            "page_type": "game-comprehension",
+            "page_type_id": 5,
+            "sw_name": "Comp-Listen",
+            "skill": "read, listen",
+            "trans_answer": "mashed potatoes_আলু ভর্তা",
+            "trans_en": "",
+            "trans_text": "তুমি আলু দিয়ে কী করতে পারো?",
+            "en_headline_audio": "EN_headline_2.mp3",
+            "trans_headline_audio": "BN_headline_2.mp3",
+            "en_headline_text": "Click the picture. Listen to the question.",
+            "trans_headline_text": "ছবিটিতে ক্লিক করো। প্রশ্নটা শোনো।",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_22.mp3",
+            "trans_vocab_audio": "BN_choice_22.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.952",
+                    "word": "leaves",
+                    "start": "0"
+                },
+                {
+                    "end": "4.772",
+                    "word": "mashed potatoes",
+                    "start": "1.952"
+                },
+                {
+                    "end": "6.731",
+                    "word": "a bush",
+                    "start": "4.772"
+                },
+                {
+                    "end": "8.579",
+                    "word": "roots",
+                    "start": "6.731"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.684",
+                    "word": "পাতা",
+                    "start": "0"
+                },
+                {
+                    "end": "3.968",
+                    "word": "আলু ভর্তা",
+                    "start": "1.684"
+                },
+                {
+                    "end": "6.084",
+                    "word": "একটি ঝোপ",
+                    "start": "3.968"
+                },
+                {
+                    "end": "7.96",
+                    "word": "শিকড়",
+                    "start": "6.084"
+                }
+            ],
+            "nar_audio_en": "WAP-listen-2-en.mp3",
+            "nar_audio_trans": "BN_nar_452826c2-d11f-49d1-8aba-1fbcd5965df6.mp3",
+            "nar_timecode_trans": null,
+            "nar_timecode_en": null
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "First, that potato is a **.",
+            "en_trans": "leaf_পাতা,seed_বীজ,vine_আঙ্গুরগাছ,bush_ঝোপ",
+            "en_headline_id": 3,
+            "trans_headline_id": 3,
+            "image": "Potato-SEED-games.jpg",
+            "page_no": "23",
+            "page_type": "game-sentence",
+            "page_type_id": 6,
+            "sw_name": "Comp-Read",
+            "skill": "read, listen",
+            "trans_answer": "seed_বীজ",
+            "trans_en": "",
+            "trans_text": "প্রথমত, আলু হলো একটি ** ।",
+            "en_headline_audio": "EN_headline_3.mp3",
+            "trans_headline_audio": "BN_headline_3.mp3",
+            "en_headline_text": "Complete the sentence!",
+            "trans_headline_text": "বাক্যটি সম্পূর্ণ করো!",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_23.mp3",
+            "trans_vocab_audio": "BN_choice_23.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.74",
+                    "word": "leaf",
+                    "start": "0"
+                },
+                {
+                    "end": "3.572",
+                    "word": "seed",
+                    "start": "1.74"
+                },
+                {
+                    "end": "5.352",
+                    "word": "vine",
+                    "start": "3.572"
+                },
+                {
+                    "end": "7.147",
+                    "word": "bush",
+                    "start": "5.352"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.684",
+                    "word": "পাতা",
+                    "start": "0"
+                },
+                {
+                    "end": "3.416",
+                    "word": "বীজ",
+                    "start": "1.684"
+                },
+                {
+                    "end": "5.628",
+                    "word": "আঙ্গুরগাছ",
+                    "start": "3.416"
+                },
+                {
+                    "end": "7.287",
+                    "word": "ঝোপ",
+                    "start": "5.628"
+                }
+            ],
+            "nar_audio_en": "WAP-sentence-1-en.mp3",
+            "nar_audio_trans": "BN_nar_2630bf28-e7b2-4acf-8ef4-81db4ca6e4d9.mp3",
+            "nar_timecode_trans": null,
+            "nar_timecode_en": null
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "Does it grow under the **? Yes!",
+            "en_trans": "bush_ঝোপ,leaves_পাতা,tree_গাছ,ground_মাটির",
+            "en_headline_id": 3,
+            "trans_headline_id": 3,
+            "image": "Potato-GROUND-games.jpg",
+            "page_no": "24",
+            "page_type": "game-sentence",
+            "page_type_id": 6,
+            "sw_name": "Comp-Read",
+            "skill": "read, listen",
+            "trans_answer": "ground_মাটির",
+            "trans_en": "",
+            "trans_text": "এটা কি ** নিচে জন্মে? হ্যাঁ!",
+            "en_headline_audio": "EN_headline_3.mp3",
+            "trans_headline_audio": "BN_headline_3.mp3",
+            "en_headline_text": "Complete the sentence!",
+            "trans_headline_text": "বাক্যটি সম্পূর্ণ করো!",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_24.mp3",
+            "trans_vocab_audio": "BN_choice_24.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.796",
+                    "word": "bush",
+                    "start": "0"
+                },
+                {
+                    "end": "3.748",
+                    "word": "leaves",
+                    "start": "1.796"
+                },
+                {
+                    "end": "5.442",
+                    "word": "tree",
+                    "start": "3.748"
+                },
+                {
+                    "end": "7.263",
+                    "word": "ground",
+                    "start": "5.442"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.66",
+                    "word": "ঝোপ",
+                    "start": "0"
+                },
+                {
+                    "end": "3.344",
+                    "word": "পাতা",
+                    "start": "1.66"
+                },
+                {
+                    "end": "5.124",
+                    "word": "গাছ",
+                    "start": "3.344"
+                },
+                {
+                    "end": "6.928",
+                    "word": "মাটির",
+                    "start": "5.124"
+                }
+            ],
+            "nar_audio_en": "WAP-sentence-2-en.mp3",
+            "nar_audio_trans": "BN_nar_fd5849b4-dde4-4570-bc35-6ae815a422e7.mp3",
+            "nar_timecode_trans": null,
+            "nar_timecode_en": null
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "Does it grow on a **? Yes!",
+            "en_trans": "vine_লতা গাছ,bush_ঝোপ,tree_গাছ,seed_বীজ",
+            "en_headline_id": 3,
+            "trans_headline_id": 3,
+            "image": "Potato-VINE-games.jpg",
+            "page_no": "25",
+            "page_type": "game-sentence",
+            "page_type_id": 6,
+            "sw_name": "Comp-Read",
+            "skill": "read, listen",
+            "trans_answer": "vine_লতা গাছ",
+            "trans_en": "",
+            "trans_text": "এটা কি ** উপর জন্মে? হ্যাঁ!",
+            "en_headline_audio": "EN_headline_3.mp3",
+            "trans_headline_audio": "BN_headline_3.mp3",
+            "en_headline_text": "Complete the sentence!",
+            "trans_headline_text": "বাক্যটি সম্পূর্ণ করো!",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_25.mp3",
+            "trans_vocab_audio": "BN_choice_25.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.78",
+                    "word": "vine",
+                    "start": "0"
+                },
+                {
+                    "end": "3.576",
+                    "word": "bush",
+                    "start": "1.78"
+                },
+                {
+                    "end": "5.27",
+                    "word": "tree",
+                    "start": "3.576"
+                },
+                {
+                    "end": "7.101",
+                    "word": "seed",
+                    "start": "5.27"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "2.308",
+                    "word": "লতা গাছ",
+                    "start": "0"
+                },
+                {
+                    "end": "3.968",
+                    "word": "ঝোপ",
+                    "start": "2.308"
+                },
+                {
+                    "end": "5.748",
+                    "word": "গাছ",
+                    "start": "3.968"
+                },
+                {
+                    "end": "7.479",
+                    "word": "বীজ",
+                    "start": "5.748"
+                }
+            ],
+            "nar_audio_en": "WAP-sentence-3-en.mp3",
+            "nar_audio_trans": "BN_nar_ce5fdd0b-2a04-490d-bdaa-01ce7c9d6b8e.mp3",
+            "nar_timecode_trans": null,
+            "nar_timecode_en": null
+        },
+        {
+            "assessment": "RECALL",
+            "crop": "0 15,0 15,0 15,0 15",
+            "en_text": "Retell the story!",
+            "en_trans": "",
+            "en_headline_id": 4,
+            "trans_headline_id": 4,
+            "image": "final_p08.jpg,final_p09.jpg,final_p11.jpg,final_p14.jpg",
+            "page_no": "26",
+            "page_type": "game-comprehension",
+            "page_type_id": 7,
+            "sw_name": "Speak-Retell",
+            "skill": "read,speak",
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "গল্পটা পুণরাও!",
+            "en_headline_audio": "EN_headline_4.mp3",
+            "trans_headline_audio": "BN_headline_4.mp3",
+            "en_headline_text": "Retell the story!",
+            "trans_headline_text": "গল্পটি আবার বলো।",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null
+        },
+        {
+            "assessment": "READ_ALOUD",
+            "crop": null,
+            "en_text": "||\t\tWhere does that potato come from?||\t\tDoes it grow on a tree? No!  Does it grow on a bush?  No!||\t\tDoes it grow on a vine? Yes!||\t\tFirst, that potato is a seed.  Then, it grows roots.||\t\tThen it grows leaves. Every day the potato grows bigger.||\t\tFinally, it is time to dig it up.||\t\tSo, what do you do with a potato? Eat it!||  ",
+            "en_trans": "",
+            "en_headline_id": 6,
+            "trans_headline_id": 6,
+            "image": null,
+            "page_no": "27",
+            "page_type": "game-comprehension",
+            "page_type_id": 8,
+            "sw_name": "Speak-Read aloud",
+            "skill": "read,speak",
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "|| ঐ আলুটা কোথা থেকে এলো? || এটা কি গাছে জন্মে? না! এটা কি ঝোপে জন্মে? না! || এটা কি লতা গাছে জন্মে? হ্যাঁ! || প্রথমত, আলু হলো একটি বীজ। তারপর, এটা থেকে শিকড় বের হয়। || তারপর, এটা থেকে পাতা বের হয়। প্রতিদিন, আলু বড় হতে থাকে। || অবশেষে, মাটি খুঁড়ে এটা তোলা হয়।|| তো, একটি আলু দিয়ে তুমি কী করতে পারো? এটা খেতে পারো! ||",
+            "en_headline_audio": "EN_headline_6.mp3",
+            "trans_headline_audio": "BN_headline_6.mp3",
+            "en_headline_text": "Read out loud!",
+            "trans_headline_text": "জোরে জোরে পড়ো!",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null
+        },
+        {
+            "assessment": "DEPTH_OF_KNOWLEDGE",
+            "crop": "10",
+            "en_text": "Where do potatoes grow?",
+            "en_trans": "",
+            "en_headline_id": 7,
+            "trans_headline_id": 7,
+            "image": "final_p06.jpg",
+            "page_no": "28",
+            "page_type": "game-comprehension",
+            "page_type_id": 9,
+            "sw_name": "Speak-Depth of Knowledge",
+            "skill": "read,speak",
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "আলু কোথায় জন্মে?",
+            "en_headline_audio": "EN_headline_7.mp3",
+            "trans_headline_audio": "BN_headline_7.mp3",
+            "en_headline_text": "Record your answer.",
+            "trans_headline_text": "তোমার উত্তর রেকর্ড করো।",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "nar_audio_en": "WAP-speak-3-en.mp3",
+            "nar_audio_trans": "BN_qn_62788dba-0feb-45b5-862f-beb44a52844c.mp3"
+        },
+        {
+            "assessment": "RECOUNT",
+            "crop": "10",
+            "en_text": "Write a sentence about this picture.",
+            "en_trans": "",
+            "en_headline_id": 8,
+            "trans_headline_id": 8,
+            "image": "final_p06.jpg",
+            "page_no": "29",
+            "page_type": "game-comprehension",
+            "page_type_id": 10,
+            "sw_name": "Write-Recount",
+            "skill": "write",
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "এই ছবি সম্পর্কে একটি বাক্য লিখুন।",
+            "en_headline_audio": "EN_headline_8.mp3",
+            "trans_headline_audio": "BN_headline_8.mp3",
+            "en_headline_text": "Write a sentence about this picture.",
+            "trans_headline_text": "এই ছবিটি সম্পর্কে একটি বাক্য লেখো।",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null
+        },
+        {
+            "assessment": "INFERENCE",
+            "crop": "10",
+            "en_text": "When is it time to dig up a potato?",
+            "en_trans": "",
+            "en_headline_id": 9,
+            "trans_headline_id": 9,
+            "image": "final_p12.jpg",
+            "page_no": "30",
+            "page_type": "game-comprehension",
+            "page_type_id": 11,
+            "sw_name": "Write-Inference",
+            "skill": "read,write,listen",
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "কখন মাটি খুঁড়ে আলু তুলতে হয়?",
+            "en_headline_audio": "EN_headline_9.mp3",
+            "trans_headline_audio": "BN_headline_9.mp3",
+            "en_headline_text": "Write  your answer.",
+            "trans_headline_text": "তোমার উত্তর লেখো।",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "nar_audio_en": "WAP-write-2-en.mp3",
+            "nar_audio_trans": "BN_qn_ba766c76-e5ba-4dbd-99bd-845c0badb2ff.mp3"
+        },
+        {
+            "assessment": "OPINION",
+            "crop": "10",
+            "en_text": "What did you like about the story?",
+            "en_trans": "",
+            "en_headline_id": 10,
+            "trans_headline_id": 10,
+            "image": "Potato-Title.jpg",
+            "page_no": "31",
+            "page_type": "game-comprehension",
+            "page_type_id": 12,
+            "sw_name": "Write-Opinion",
+            "skill": "write",
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "এই গল্পটিতে তোমার কোন জিনিসটি ভালো লেগেছে?",
+            "en_headline_audio": "EN_headline_10.mp3",
+            "trans_headline_audio": "BN_headline_10.mp3",
+            "en_headline_text": "Write  your answer.",
+            "trans_headline_text": "তোমার উত্তর লেখো।",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "nar_audio_en": "WhatDidYouLike-EN.mp3",
+            "nar_audio_trans": "BN_qn_478b7c16-712c-4b21-9f0d-787b3eba6c2f.mp3"
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "Match the words",
+            "en_trans": "the potato_আলু,the vine_লতা গাছ,the root_শিকড়,the leaf_পাতা,the ground_মাটি,the seed_বীজ",
+            "en_headline_id": 11,
+            "trans_headline_id": 11,
+            "image": null,
+            "page_no": "32",
+            "page_type": "game-words",
+            "page_type_id": 13,
+            "sw_name": "Match the Words",
+            "skill": null,
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "শব্দ মেলে",
+            "en_headline_audio": "EN_headline_11.mp3",
+            "trans_headline_audio": "BN_headline_11.mp3",
+            "en_headline_text": "Match the words!",
+            "trans_headline_text": "শব্দ মিল করো!",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "Cynthia Harrison Barbera||Mafe Pulido Duarte||Stephanie Lin",
+            "en_trans": "",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "Potato-Title.jpg",
+            "page_no": "33",
+            "page_type": "credits",
+            "page_type_id": 14,
+            "sw_name": "Credits",
+            "skill": null,
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": [
+                "Written by:Cynthia Harrison Barbera",
+                "Translated by:Mafe Pulido Duarte",
+                "Illustrated by:Stephanie Lin"
+            ],
+            "credit_data_trans": [
+                "লিখেছেন:Cynthia Harrison Barbera",
+                "অনুবাদিত:Mafe Pulido Duarte",
+                "দ্বারা চিত্রিত:Stephanie Lin"
+            ],
+            "book_name": "WowAPotato"
+        }
+    ]
+}

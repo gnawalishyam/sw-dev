@@ -1,0 +1,3463 @@
+{
+    "data": [
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "Wow! A Potato!",
+            "en_trans": "",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "thumbnail.jpg",
+            "page_no": "0",
+            "page_type": "meta",
+            "page_type_id": 1,
+            "sw_name": "Thumbnail",
+            "skill": null,
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "와! 감자다!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Wow! A Potato! ",
+            "en_trans": "wow_와,a potato_감자",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "Potato-Title.jpg",
+            "page_no": "1",
+            "page_type": "title",
+            "page_type_id": 3,
+            "sw_name": "Title",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "와_wow,감자다_a potato",
+            "trans_text": "와! 감자다!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_1.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.58",
+                    "word": "wow",
+                    "start": "0"
+                },
+                {
+                    "end": "3.792",
+                    "word": "a potato",
+                    "start": "1.58"
+                },
+                {
+                    "end": "5.37",
+                    "word": "wow",
+                    "start": "3.79"
+                },
+                {
+                    "end": "7.58",
+                    "word": "a potato",
+                    "start": "5.37"
+                }
+            ],
+            "trans_vocab_audio": "KO_dictionary_1.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.144",
+                    "word": "와",
+                    "start": "0"
+                },
+                {
+                    "end": "2.941",
+                    "word": "감자다",
+                    "start": "1.144"
+                },
+                {
+                    "end": "4.08",
+                    "word": "와",
+                    "start": "2.94"
+                },
+                {
+                    "end": "5.67",
+                    "word": "감자",
+                    "start": "4.08"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-Title.mp3",
+            "nar_audio_trans": "KO_nar_63c68f32-a367-47d4-b16f-6b22c813b2c8.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "와!",
+                    "narrator": 0
+                },
+                {
+                    "word": "감자다!",
+                    "narrator": 0.93
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Wow!",
+                    "narrator": 0
+                },
+                {
+                    "word": "A Potato!",
+                    "narrator": 1.03
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Wow! A potato! ",
+            "en_trans": "wow_와,a potato_감자",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p01.jpg",
+            "page_no": "2",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "와_wow,감자야_a potato",
+            "trans_text": "와! 감자야!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_2.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.58",
+                    "word": "wow",
+                    "start": "0"
+                },
+                {
+                    "end": "3.792",
+                    "word": "a potato",
+                    "start": "1.58"
+                },
+                {
+                    "end": "5.37",
+                    "word": "wow",
+                    "start": "3.79"
+                },
+                {
+                    "end": "7.58",
+                    "word": "a potato",
+                    "start": "5.37"
+                }
+            ],
+            "trans_vocab_audio": "KO_dictionary_2.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.468",
+                    "word": "와",
+                    "start": "0"
+                },
+                {
+                    "end": "3.368",
+                    "word": "감자야",
+                    "start": "1.468"
+                },
+                {
+                    "end": "4.84",
+                    "word": "와",
+                    "start": "3.37"
+                },
+                {
+                    "end": "6.64",
+                    "word": "감자",
+                    "start": "4.84"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p1.mp3",
+            "nar_audio_trans": "KO_nar_11a65f75-641e-4119-82ca-6821235a9958.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "와!",
+                    "narrator": 0
+                },
+                {
+                    "word": "감자야!",
+                    "narrator": 1.02
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Wow!",
+                    "narrator": 0
+                },
+                {
+                    "word": "A potato!",
+                    "narrator": 0.9
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Where does that potato come from? ",
+            "en_trans": "where_어디서,does_하다,that_그,potato_감자,come_왔다,from_에서",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p02.jpg",
+            "page_no": "3",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "감자는_does that potato,어디서_where ,나는 걸까요_come from",
+            "trans_text": "감자는 어디서 나는 걸까요?",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_3.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.694",
+                    "word": "where",
+                    "start": "0"
+                },
+                {
+                    "end": "3.441",
+                    "word": "does",
+                    "start": "1.694"
+                },
+                {
+                    "end": "5.161",
+                    "word": "that",
+                    "start": "3.441"
+                },
+                {
+                    "end": "7.192",
+                    "word": "potato",
+                    "start": "5.161"
+                },
+                {
+                    "end": "8.844",
+                    "word": "come",
+                    "start": "7.192"
+                },
+                {
+                    "end": "10.532",
+                    "word": "from",
+                    "start": "8.844"
+                },
+                {
+                    "end": "13.13",
+                    "word": "does that potato",
+                    "start": "10.53"
+                },
+                {
+                    "end": "14.82",
+                    "word": "where ",
+                    "start": "13.13"
+                },
+                {
+                    "end": "16.76",
+                    "word": "come from",
+                    "start": "14.82"
+                }
+            ],
+            "trans_vocab_audio": "KO_dictionary_3.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.902",
+                    "word": "감자는",
+                    "start": "0"
+                },
+                {
+                    "end": "3.49",
+                    "word": "어디서",
+                    "start": "1.902"
+                },
+                {
+                    "end": "5.94",
+                    "word": "나는 걸까요",
+                    "start": "3.49"
+                },
+                {
+                    "end": "7.53",
+                    "word": "어디서",
+                    "start": "5.94"
+                },
+                {
+                    "end": "8.93",
+                    "word": "하다",
+                    "start": "7.53"
+                },
+                {
+                    "end": "10.21",
+                    "word": "그",
+                    "start": "8.93"
+                },
+                {
+                    "end": "11.8",
+                    "word": "감자",
+                    "start": "10.21"
+                },
+                {
+                    "end": "13.23",
+                    "word": "왔다",
+                    "start": "11.8"
+                },
+                {
+                    "end": "14.66",
+                    "word": "에서",
+                    "start": "13.23"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p2.mp3",
+            "nar_audio_trans": "KO_nar_b5c34124-93e2-4d41-82ad-464875713e39.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "감자는",
+                    "narrator": 0
+                },
+                {
+                    "word": "어디서",
+                    "narrator": 0.69
+                },
+                {
+                    "word": "나는 걸까요?",
+                    "narrator": 1.38
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Where",
+                    "narrator": 0
+                },
+                {
+                    "word": "does",
+                    "narrator": 0.5
+                },
+                {
+                    "word": "that",
+                    "narrator": 1.0
+                },
+                {
+                    "word": "potato",
+                    "narrator": 1.5
+                },
+                {
+                    "word": "come",
+                    "narrator": 2.0
+                },
+                {
+                    "word": "from?",
+                    "narrator": 2.5
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Does it grow on a tree? No! ",
+            "en_trans": "does_하다,it_그것,grow_자라다,on_에,a tree_나무,no_아니",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p03.jpg",
+            "page_no": "4",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "감자는_does it ,나무에서_on a tree,자라나요_grow,아니요_no",
+            "trans_text": "감자는 나무에서 자라나요? 아니요!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_4.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.747",
+                    "word": "does",
+                    "start": "0"
+                },
+                {
+                    "end": "3.251",
+                    "word": "it",
+                    "start": "1.747"
+                },
+                {
+                    "end": "5.037",
+                    "word": "grow",
+                    "start": "3.251"
+                },
+                {
+                    "end": "6.62",
+                    "word": "on",
+                    "start": "5.037"
+                },
+                {
+                    "end": "8.576",
+                    "word": "a tree",
+                    "start": "6.62"
+                },
+                {
+                    "end": "10.228",
+                    "word": "no",
+                    "start": "8.576"
+                },
+                {
+                    "end": "12.04",
+                    "word": "does it ",
+                    "start": "10.23"
+                },
+                {
+                    "end": "14.16",
+                    "word": "on a tree",
+                    "start": "12.04"
+                },
+                {
+                    "end": "15.95",
+                    "word": "grow",
+                    "start": "14.16"
+                },
+                {
+                    "end": "17.6",
+                    "word": "no",
+                    "start": "15.95"
+                }
+            ],
+            "trans_vocab_audio": "KO_dictionary_4.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.902",
+                    "word": "감자는",
+                    "start": "0"
+                },
+                {
+                    "end": "3.777",
+                    "word": "나무에서",
+                    "start": "1.902"
+                },
+                {
+                    "end": "5.809",
+                    "word": "자라나요",
+                    "start": "3.777"
+                },
+                {
+                    "end": "7.371",
+                    "word": "아니요",
+                    "start": "5.809"
+                },
+                {
+                    "end": "8.78",
+                    "word": "하다",
+                    "start": "7.37"
+                },
+                {
+                    "end": "10.1",
+                    "word": "그것",
+                    "start": "8.78"
+                },
+                {
+                    "end": "11.77",
+                    "word": "자라다",
+                    "start": "10.1"
+                },
+                {
+                    "end": "13.04",
+                    "word": "에",
+                    "start": "11.77"
+                },
+                {
+                    "end": "14.42",
+                    "word": "나무",
+                    "start": "13.04"
+                },
+                {
+                    "end": "16.01",
+                    "word": "아니",
+                    "start": "14.42"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p3.mp3",
+            "nar_audio_trans": "KO_nar_208e99ec-40ee-473d-b1f5-5612b94f58a0.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "감자는",
+                    "narrator": 0
+                },
+                {
+                    "word": "나무에서",
+                    "narrator": 0.93
+                },
+                {
+                    "word": "자라나요?",
+                    "narrator": 1.85
+                },
+                {
+                    "word": "아니요!",
+                    "narrator": 2.78
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Does",
+                    "narrator": 0
+                },
+                {
+                    "word": "it",
+                    "narrator": 0.56
+                },
+                {
+                    "word": "grow",
+                    "narrator": 1.12
+                },
+                {
+                    "word": "on",
+                    "narrator": 1.68
+                },
+                {
+                    "word": "a tree?",
+                    "narrator": 2.24
+                },
+                {
+                    "word": "No!",
+                    "narrator": 3.36
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Does it grow on a bush? No! ",
+            "en_trans": "does_하다,it_그것,grow_자라다,on_에,a bush_덤불,no_아니요",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p04.jpg",
+            "page_no": "5",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "감자는_does it,덤불에서_on a bush,자라나요_grow,아니요_no",
+            "trans_text": "감자는 덤불에서 자라나요? 아니요!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_5.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.747",
+                    "word": "does",
+                    "start": "0"
+                },
+                {
+                    "end": "3.251",
+                    "word": "it",
+                    "start": "1.747"
+                },
+                {
+                    "end": "5.037",
+                    "word": "grow",
+                    "start": "3.251"
+                },
+                {
+                    "end": "6.62",
+                    "word": "on",
+                    "start": "5.037"
+                },
+                {
+                    "end": "8.58",
+                    "word": "a bush",
+                    "start": "6.62"
+                },
+                {
+                    "end": "10.232",
+                    "word": "no",
+                    "start": "8.58"
+                },
+                {
+                    "end": "12.04",
+                    "word": "does it",
+                    "start": "10.23"
+                },
+                {
+                    "end": "14.21",
+                    "word": "on a bush",
+                    "start": "12.04"
+                },
+                {
+                    "end": "15.99",
+                    "word": "grow",
+                    "start": "14.21"
+                },
+                {
+                    "end": "17.64",
+                    "word": "no",
+                    "start": "15.99"
+                }
+            ],
+            "trans_vocab_audio": "KO_dictionary_5.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.902",
+                    "word": "감자는",
+                    "start": "0"
+                },
+                {
+                    "end": "3.934",
+                    "word": "덤불에서",
+                    "start": "1.902"
+                },
+                {
+                    "end": "5.966",
+                    "word": "자라나요",
+                    "start": "3.934"
+                },
+                {
+                    "end": "7.528",
+                    "word": "아니요",
+                    "start": "5.966"
+                },
+                {
+                    "end": "8.94",
+                    "word": "하다",
+                    "start": "7.53"
+                },
+                {
+                    "end": "10.26",
+                    "word": "그것",
+                    "start": "8.94"
+                },
+                {
+                    "end": "11.93",
+                    "word": "자라다",
+                    "start": "10.26"
+                },
+                {
+                    "end": "13.2",
+                    "word": "에",
+                    "start": "11.93"
+                },
+                {
+                    "end": "14.77",
+                    "word": "덤불",
+                    "start": "13.2"
+                },
+                {
+                    "end": "16.33",
+                    "word": "아니요",
+                    "start": "14.77"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p4.mp3",
+            "nar_audio_trans": "KO_nar_592f24aa-c6c1-420a-8e30-cd9604cb15ea.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "감자는",
+                    "narrator": 0
+                },
+                {
+                    "word": "덤불에서",
+                    "narrator": 0.92
+                },
+                {
+                    "word": "자라나요?",
+                    "narrator": 1.84
+                },
+                {
+                    "word": "아니요!",
+                    "narrator": 2.76
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Does",
+                    "narrator": 0
+                },
+                {
+                    "word": "it",
+                    "narrator": 0.59
+                },
+                {
+                    "word": "grow",
+                    "narrator": 1.18
+                },
+                {
+                    "word": "on",
+                    "narrator": 1.77
+                },
+                {
+                    "word": "a bush?",
+                    "narrator": 2.36
+                },
+                {
+                    "word": "No!",
+                    "narrator": 3.54
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Does it grow on a vine? Yes! ",
+            "en_trans": "does_하다,it_그것,grow_자라다,on_에,a vine_덩굴,yes_예",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p05.jpg",
+            "page_no": "6",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "감자는_does it,덩굴에서_on a vine,자라나요_grow,맞아요_yes",
+            "trans_text": "감자는 덩굴에서 자라나요? 맞아요!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_6.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.747",
+                    "word": "does",
+                    "start": "0"
+                },
+                {
+                    "end": "3.251",
+                    "word": "it",
+                    "start": "1.747"
+                },
+                {
+                    "end": "5.037",
+                    "word": "grow",
+                    "start": "3.251"
+                },
+                {
+                    "end": "6.62",
+                    "word": "on",
+                    "start": "5.037"
+                },
+                {
+                    "end": "8.538",
+                    "word": "a vine",
+                    "start": "6.62"
+                },
+                {
+                    "end": "10.336",
+                    "word": "yes",
+                    "start": "8.538"
+                },
+                {
+                    "end": "12.15",
+                    "word": "does it",
+                    "start": "10.34"
+                },
+                {
+                    "end": "14.26",
+                    "word": "on a vine",
+                    "start": "12.15"
+                },
+                {
+                    "end": "16.04",
+                    "word": "grow",
+                    "start": "14.26"
+                },
+                {
+                    "end": "17.84",
+                    "word": "yes",
+                    "start": "16.04"
+                }
+            ],
+            "trans_vocab_audio": "KO_dictionary_6.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.902",
+                    "word": "감자는",
+                    "start": "0"
+                },
+                {
+                    "end": "3.751",
+                    "word": "덩굴에서",
+                    "start": "1.902"
+                },
+                {
+                    "end": "5.783",
+                    "word": "자라나요",
+                    "start": "3.751"
+                },
+                {
+                    "end": "7.711",
+                    "word": "맞아요",
+                    "start": "5.783"
+                },
+                {
+                    "end": "9.12",
+                    "word": "하다",
+                    "start": "7.71"
+                },
+                {
+                    "end": "10.44",
+                    "word": "그것",
+                    "start": "9.12"
+                },
+                {
+                    "end": "12.11",
+                    "word": "자라다",
+                    "start": "10.44"
+                },
+                {
+                    "end": "13.38",
+                    "word": "에",
+                    "start": "12.11"
+                },
+                {
+                    "end": "14.92",
+                    "word": "덩굴",
+                    "start": "13.38"
+                },
+                {
+                    "end": "16.27",
+                    "word": "예",
+                    "start": "14.92"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p5.mp3",
+            "nar_audio_trans": "KO_nar_2af6663b-8380-4578-9670-0aa59d5786a1.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "감자는",
+                    "narrator": 0
+                },
+                {
+                    "word": "덩굴에서",
+                    "narrator": 1.06
+                },
+                {
+                    "word": "자라나요?",
+                    "narrator": 2.12
+                },
+                {
+                    "word": "맞아요!",
+                    "narrator": 3.17
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Does",
+                    "narrator": 0
+                },
+                {
+                    "word": "it",
+                    "narrator": 0.59
+                },
+                {
+                    "word": "grow",
+                    "narrator": 1.17
+                },
+                {
+                    "word": "on",
+                    "narrator": 1.76
+                },
+                {
+                    "word": "a vine?",
+                    "narrator": 2.34
+                },
+                {
+                    "word": "Yes!",
+                    "narrator": 3.52
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Does it grow under the ground? Yes! ",
+            "en_trans": "does_하다,it_그것,grow_자라다,under_아래,the ground_땅,yes_예",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p06.jpg",
+            "page_no": "7",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "감자는_does it,땅_the ground,속에서_under,자라나요_grow,맞아요_yes",
+            "trans_text": "감자는 땅 속에서 자라나요? 맞아요!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_7.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.747",
+                    "word": "does",
+                    "start": "0"
+                },
+                {
+                    "end": "3.251",
+                    "word": "it",
+                    "start": "1.747"
+                },
+                {
+                    "end": "5.037",
+                    "word": "grow",
+                    "start": "3.251"
+                },
+                {
+                    "end": "6.73",
+                    "word": "under",
+                    "start": "5.037"
+                },
+                {
+                    "end": "8.732",
+                    "word": "the ground",
+                    "start": "6.73"
+                },
+                {
+                    "end": "10.53",
+                    "word": "yes",
+                    "start": "8.732"
+                },
+                {
+                    "end": "12.34",
+                    "word": "does it",
+                    "start": "10.53"
+                },
+                {
+                    "end": "14.34",
+                    "word": "the ground",
+                    "start": "12.34"
+                },
+                {
+                    "end": "16.04",
+                    "word": "under",
+                    "start": "14.34"
+                },
+                {
+                    "end": "17.82",
+                    "word": "grow",
+                    "start": "16.04"
+                },
+                {
+                    "end": "19.62",
+                    "word": "yes",
+                    "start": "17.82"
+                }
+            ],
+            "trans_vocab_audio": "KO_dictionary_7.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.902",
+                    "word": "감자는",
+                    "start": "0"
+                },
+                {
+                    "end": "3.176",
+                    "word": "땅",
+                    "start": "1.902"
+                },
+                {
+                    "end": "4.843",
+                    "word": "속에서",
+                    "start": "3.176"
+                },
+                {
+                    "end": "6.875",
+                    "word": "자라나요",
+                    "start": "4.843"
+                },
+                {
+                    "end": "8.802",
+                    "word": "맞아요",
+                    "start": "6.875"
+                },
+                {
+                    "end": "10.21",
+                    "word": "하다",
+                    "start": "8.8"
+                },
+                {
+                    "end": "11.53",
+                    "word": "그것",
+                    "start": "10.21"
+                },
+                {
+                    "end": "13.2",
+                    "word": "자라다",
+                    "start": "11.53"
+                },
+                {
+                    "end": "14.6",
+                    "word": "아래",
+                    "start": "13.2"
+                },
+                {
+                    "end": "15.88",
+                    "word": "땅",
+                    "start": "14.6"
+                },
+                {
+                    "end": "17.23",
+                    "word": "예",
+                    "start": "15.88"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p6.mp3",
+            "nar_audio_trans": "KO_nar_9d22d7d3-9787-4924-8a09-a61c5f61823a.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "감자는",
+                    "narrator": 0
+                },
+                {
+                    "word": "땅",
+                    "narrator": 0.87
+                },
+                {
+                    "word": "속에서",
+                    "narrator": 1.74
+                },
+                {
+                    "word": "자라나요?",
+                    "narrator": 2.62
+                },
+                {
+                    "word": "맞아요!",
+                    "narrator": 3.49
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Does",
+                    "narrator": 0
+                },
+                {
+                    "word": "it",
+                    "narrator": 0.63
+                },
+                {
+                    "word": "grow",
+                    "narrator": 1.25
+                },
+                {
+                    "word": "under",
+                    "narrator": 1.88
+                },
+                {
+                    "word": "the ground?",
+                    "narrator": 2.51
+                },
+                {
+                    "word": "Yes!",
+                    "narrator": 3.76
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " First, that potato is a seed. ",
+            "en_trans": "first_처음,that_그,potato_감자,is_입니다,a seed_씨앗",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p07.jpg",
+            "page_no": "8",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "처음에_first,감자는_that potato,씨앗이에요_is a seed",
+            "trans_text": "처음에, 감자는 씨앗이에요.",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_8.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.992",
+                    "word": "first",
+                    "start": "0"
+                },
+                {
+                    "end": "3.712",
+                    "word": "that",
+                    "start": "1.992"
+                },
+                {
+                    "end": "5.744",
+                    "word": "potato",
+                    "start": "3.712"
+                },
+                {
+                    "end": "7.349",
+                    "word": "is",
+                    "start": "5.744"
+                },
+                {
+                    "end": "9.345",
+                    "word": "a seed",
+                    "start": "7.349"
+                },
+                {
+                    "end": "11.34",
+                    "word": "first",
+                    "start": "9.35"
+                },
+                {
+                    "end": "13.71",
+                    "word": "that potato",
+                    "start": "11.34"
+                },
+                {
+                    "end": "15.84",
+                    "word": "is a seed",
+                    "start": "13.71"
+                }
+            ],
+            "trans_vocab_audio": "KO_dictionary_8.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.666",
+                    "word": "처음에",
+                    "start": "0"
+                },
+                {
+                    "end": "3.568",
+                    "word": "감자는",
+                    "start": "1.666"
+                },
+                {
+                    "end": "5.757",
+                    "word": "씨앗이에요",
+                    "start": "3.568"
+                },
+                {
+                    "end": "7.27",
+                    "word": "처음",
+                    "start": "5.76"
+                },
+                {
+                    "end": "8.54",
+                    "word": "그",
+                    "start": "7.27"
+                },
+                {
+                    "end": "10.13",
+                    "word": "감자",
+                    "start": "8.54"
+                },
+                {
+                    "end": "11.88",
+                    "word": "입니다",
+                    "start": "10.13"
+                },
+                {
+                    "end": "13.18",
+                    "word": "씨앗",
+                    "start": "11.88"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p7.mp3",
+            "nar_audio_trans": "KO_nar_fdd420b8-249c-4c06-a6cb-8d1839cde4c0.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "처음에,",
+                    "narrator": 0
+                },
+                {
+                    "word": "감자는",
+                    "narrator": 1.09
+                },
+                {
+                    "word": "씨앗이에요.",
+                    "narrator": 2.18
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "First,",
+                    "narrator": 0
+                },
+                {
+                    "word": "that",
+                    "narrator": 0.59
+                },
+                {
+                    "word": "potato",
+                    "narrator": 1.18
+                },
+                {
+                    "word": "is",
+                    "narrator": 1.78
+                },
+                {
+                    "word": "a seed.",
+                    "narrator": 2.37
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Then, it grows roots. ",
+            "en_trans": "then_그런 다음,it_그것,grows_자라다,roots_뿌리",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p08.jpg",
+            "page_no": "9",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "그런 다음_then,감자에서_it,뿌리가_roots,자라나요_grows",
+            "trans_text": "그런 다음, 감자에서 뿌리가 자라나요.",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_9.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.764",
+                    "word": "then",
+                    "start": "0"
+                },
+                {
+                    "end": "3.268",
+                    "word": "it",
+                    "start": "1.764"
+                },
+                {
+                    "end": "5.204",
+                    "word": "grows",
+                    "start": "3.268"
+                },
+                {
+                    "end": "7.051",
+                    "word": "roots",
+                    "start": "5.204"
+                },
+                {
+                    "end": "8.81",
+                    "word": "then",
+                    "start": "7.05"
+                },
+                {
+                    "end": "10.32",
+                    "word": "it",
+                    "start": "8.81"
+                },
+                {
+                    "end": "12.16",
+                    "word": "roots",
+                    "start": "10.32"
+                },
+                {
+                    "end": "14.1",
+                    "word": "grows",
+                    "start": "12.16"
+                }
+            ],
+            "trans_vocab_audio": "KO_dictionary_9.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.875",
+                    "word": "그런 다음",
+                    "start": "0"
+                },
+                {
+                    "end": "3.908",
+                    "word": "감자에서",
+                    "start": "1.875"
+                },
+                {
+                    "end": "5.496",
+                    "word": "뿌리가",
+                    "start": "3.908"
+                },
+                {
+                    "end": "7.528",
+                    "word": "자라나요",
+                    "start": "5.496"
+                },
+                {
+                    "end": "9.41",
+                    "word": "그런 다음",
+                    "start": "7.53"
+                },
+                {
+                    "end": "10.73",
+                    "word": "그것",
+                    "start": "9.41"
+                },
+                {
+                    "end": "12.4",
+                    "word": "자라다",
+                    "start": "10.73"
+                },
+                {
+                    "end": "13.8",
+                    "word": "뿌리",
+                    "start": "12.4"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p8.mp3",
+            "nar_audio_trans": "KO_nar_0a4af06f-b5f6-455f-9cca-b66fdef5933e.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "그런 다음,",
+                    "narrator": 0
+                },
+                {
+                    "word": "감자에서",
+                    "narrator": 1.53
+                },
+                {
+                    "word": "뿌리가",
+                    "narrator": 2.29
+                },
+                {
+                    "word": "자라나요.",
+                    "narrator": 3.05
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Then,",
+                    "narrator": 0
+                },
+                {
+                    "word": "it",
+                    "narrator": 0.61
+                },
+                {
+                    "word": "grows",
+                    "narrator": 1.21
+                },
+                {
+                    "word": "roots.",
+                    "narrator": 1.82
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Then, it grows leaves. ",
+            "en_trans": "then_그런 다음,it_그것,grows_자라다,leaves_잎",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p09.jpg",
+            "page_no": "10",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "그런 다음_then,감자에서_it,잎이_leaves,자라나요_grows",
+            "trans_text": "그런 다음, 감자에서 잎이 자라나요.",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_10.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.764",
+                    "word": "then",
+                    "start": "0"
+                },
+                {
+                    "end": "3.268",
+                    "word": "it",
+                    "start": "1.764"
+                },
+                {
+                    "end": "5.204",
+                    "word": "grows",
+                    "start": "3.268"
+                },
+                {
+                    "end": "7.155",
+                    "word": "leaves",
+                    "start": "5.204"
+                },
+                {
+                    "end": "8.92",
+                    "word": "then",
+                    "start": "7.16"
+                },
+                {
+                    "end": "10.43",
+                    "word": "it",
+                    "start": "8.92"
+                },
+                {
+                    "end": "12.38",
+                    "word": "leaves",
+                    "start": "10.43"
+                },
+                {
+                    "end": "14.32",
+                    "word": "grows",
+                    "start": "12.38"
+                }
+            ],
+            "trans_vocab_audio": "KO_dictionary_10.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.875",
+                    "word": "그런 다음",
+                    "start": "0"
+                },
+                {
+                    "end": "3.908",
+                    "word": "감자에서",
+                    "start": "1.875"
+                },
+                {
+                    "end": "5.313",
+                    "word": "잎이",
+                    "start": "3.908"
+                },
+                {
+                    "end": "7.345",
+                    "word": "자라나요",
+                    "start": "5.313"
+                },
+                {
+                    "end": "9.21",
+                    "word": "그런 다음",
+                    "start": "7.34"
+                },
+                {
+                    "end": "10.54",
+                    "word": "그것",
+                    "start": "9.21"
+                },
+                {
+                    "end": "12.21",
+                    "word": "자라다",
+                    "start": "10.54"
+                },
+                {
+                    "end": "13.27",
+                    "word": "잎",
+                    "start": "12.21"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p9.mp3",
+            "nar_audio_trans": "KO_nar_e8e183c6-63ce-4ec8-99cf-e1f5cb88a407.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "그런 다음,",
+                    "narrator": 0
+                },
+                {
+                    "word": "감자에서",
+                    "narrator": 1.44
+                },
+                {
+                    "word": "잎이",
+                    "narrator": 2.16
+                },
+                {
+                    "word": "자라나요.",
+                    "narrator": 2.88
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Then,",
+                    "narrator": 0
+                },
+                {
+                    "word": "it",
+                    "narrator": 0.66
+                },
+                {
+                    "word": "grows",
+                    "narrator": 1.32
+                },
+                {
+                    "word": "leaves.",
+                    "narrator": 1.98
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Every day, the potato becomes bigger, and bigger, ",
+            "en_trans": "every day_매일,the potato_감자,becomes_이 됩니다,bigger_더 큰,and_그리고,bigger_더 큰",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p10.jpg",
+            "page_no": "11",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "매일_everyday,감자는_the potato,점점_and bigger,커져요_becomes bigger",
+            "trans_text": "매일, 감자는 점점 커져요.",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_11.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.956",
+                    "word": "every day",
+                    "start": "0"
+                },
+                {
+                    "end": "4.178",
+                    "word": "the potato",
+                    "start": "1.956"
+                },
+                {
+                    "end": "6.216",
+                    "word": "becomes",
+                    "start": "4.178"
+                },
+                {
+                    "end": "7.991",
+                    "word": "bigger",
+                    "start": "6.216"
+                },
+                {
+                    "end": "9.597",
+                    "word": "and",
+                    "start": "7.991"
+                },
+                {
+                    "end": "11.373",
+                    "word": "bigger",
+                    "start": "9.597"
+                },
+                {
+                    "end": "13.3",
+                    "word": "everyday",
+                    "start": "11.37"
+                },
+                {
+                    "end": "15.52",
+                    "word": "the potato",
+                    "start": "13.3"
+                },
+                {
+                    "end": "17.51",
+                    "word": "and bigger",
+                    "start": "15.52"
+                },
+                {
+                    "end": "19.87",
+                    "word": "becomes bigger",
+                    "start": "17.51"
+                }
+            ],
+            "trans_vocab_audio": "KO_dictionary_11.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.405",
+                    "word": "매일",
+                    "start": "0"
+                },
+                {
+                    "end": "3.307",
+                    "word": "감자는",
+                    "start": "1.405"
+                },
+                {
+                    "end": "4.973",
+                    "word": "점점",
+                    "start": "3.307"
+                },
+                {
+                    "end": "6.979",
+                    "word": "커져요",
+                    "start": "4.973"
+                },
+                {
+                    "end": "8.38",
+                    "word": "매일",
+                    "start": "6.98"
+                },
+                {
+                    "end": "9.97",
+                    "word": "감자",
+                    "start": "8.38"
+                },
+                {
+                    "end": "11.8",
+                    "word": "이 됩니다",
+                    "start": "9.97"
+                },
+                {
+                    "end": "13.44",
+                    "word": "더 큰",
+                    "start": "11.8"
+                },
+                {
+                    "end": "15.0",
+                    "word": "그리고",
+                    "start": "13.44"
+                },
+                {
+                    "end": "16.64",
+                    "word": "더 큰",
+                    "start": "15.0"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p10.mp3",
+            "nar_audio_trans": "KO_nar_6b5ba461-72f6-48d5-b842-b15797538d8b.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "매일,",
+                    "narrator": 0
+                },
+                {
+                    "word": "감자는",
+                    "narrator": 0.88
+                },
+                {
+                    "word": "점점",
+                    "narrator": 1.76
+                },
+                {
+                    "word": "커져요.",
+                    "narrator": 2.64
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Every day,",
+                    "narrator": 0
+                },
+                {
+                    "word": "the potato",
+                    "narrator": 1.45
+                },
+                {
+                    "word": "becomes",
+                    "narrator": 2.9
+                },
+                {
+                    "word": "bigger,",
+                    "narrator": 3.62
+                },
+                {
+                    "word": "and",
+                    "narrator": 4.35
+                },
+                {
+                    "word": "bigger,",
+                    "narrator": 5.07
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " and bigger! ",
+            "en_trans": "and_그리고,bigger_더 큰",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p11.jpg",
+            "page_no": "12",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "그리고_and,더 커져요_bigger",
+            "trans_text": "그리고 더 커져요!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_12.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.606",
+                    "word": "and",
+                    "start": "0"
+                },
+                {
+                    "end": "3.382",
+                    "word": "bigger",
+                    "start": "1.606"
+                },
+                {
+                    "end": "4.99",
+                    "word": "and",
+                    "start": "3.38"
+                },
+                {
+                    "end": "6.76",
+                    "word": "bigger",
+                    "start": "4.99"
+                }
+            ],
+            "trans_vocab_audio": "KO_dictionary_12.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.562",
+                    "word": "그리고",
+                    "start": "0"
+                },
+                {
+                    "end": "3.803",
+                    "word": "더 커져요",
+                    "start": "1.562"
+                },
+                {
+                    "end": "5.36",
+                    "word": "그리고",
+                    "start": "3.8"
+                },
+                {
+                    "end": "7.0",
+                    "word": "더 큰",
+                    "start": "5.36"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p11.mp3",
+            "nar_audio_trans": "KO_nar_ab1079bc-062d-468c-a612-6b82ea33f13b.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "그리고",
+                    "narrator": 0
+                },
+                {
+                    "word": "더 커져요!",
+                    "narrator": 0.77
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "and",
+                    "narrator": 0
+                },
+                {
+                    "word": "bigger!",
+                    "narrator": 0.98
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Finally, it is time to dig it up. ",
+            "en_trans": "finally_드디어,it is time_때,to_에,dig_파다,it_그것을,up_위로",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p12.jpg",
+            "page_no": "13",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "드디어_finally,감자를 캐낼_dig it up,때에요_it is time",
+            "trans_text": "드디어, 감자를 캐낼 때에요.",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_13.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.963",
+                    "word": "finally",
+                    "start": "0"
+                },
+                {
+                    "end": "4.145",
+                    "word": "it is time",
+                    "start": "1.963"
+                },
+                {
+                    "end": "5.702",
+                    "word": "to",
+                    "start": "4.145"
+                },
+                {
+                    "end": "7.38",
+                    "word": "dig",
+                    "start": "5.702"
+                },
+                {
+                    "end": "8.884",
+                    "word": "it",
+                    "start": "7.38"
+                },
+                {
+                    "end": "10.352",
+                    "word": "up",
+                    "start": "8.884"
+                },
+                {
+                    "end": "12.31",
+                    "word": "finally",
+                    "start": "10.35"
+                },
+                {
+                    "end": "14.28",
+                    "word": "dig it up",
+                    "start": "12.31"
+                },
+                {
+                    "end": "16.46",
+                    "word": "it is time",
+                    "start": "14.28"
+                }
+            ],
+            "trans_vocab_audio": "KO_dictionary_13.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.51",
+                    "word": "드디어",
+                    "start": "0"
+                },
+                {
+                    "end": "3.725",
+                    "word": "감자를 캐낼",
+                    "start": "1.51"
+                },
+                {
+                    "end": "5.496",
+                    "word": "때에요",
+                    "start": "3.725"
+                },
+                {
+                    "end": "7.01",
+                    "word": "드디어",
+                    "start": "5.5"
+                },
+                {
+                    "end": "8.52",
+                    "word": "때",
+                    "start": "7.01"
+                },
+                {
+                    "end": "9.79",
+                    "word": "에",
+                    "start": "8.52"
+                },
+                {
+                    "end": "11.22",
+                    "word": "파다",
+                    "start": "9.79"
+                },
+                {
+                    "end": "12.84",
+                    "word": "그것을",
+                    "start": "11.22"
+                },
+                {
+                    "end": "14.22",
+                    "word": "위로",
+                    "start": "12.84"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p12.mp3",
+            "nar_audio_trans": "KO_nar_e558b08e-00d7-4d6a-8adf-1a0200a24c27.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "드디어,",
+                    "narrator": 0
+                },
+                {
+                    "word": "감자를 캐낼",
+                    "narrator": 0.79
+                },
+                {
+                    "word": "때에요.",
+                    "narrator": 2.37
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Finally,",
+                    "narrator": 0
+                },
+                {
+                    "word": "it is time",
+                    "narrator": 0.48
+                },
+                {
+                    "word": "to",
+                    "narrator": 1.93
+                },
+                {
+                    "word": "dig",
+                    "narrator": 2.42
+                },
+                {
+                    "word": "it",
+                    "narrator": 2.9
+                },
+                {
+                    "word": "up.",
+                    "narrator": 3.38
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " So, what do you do with a potato? ",
+            "en_trans": "so_그럼,what_무엇을,do_하다,you_당신,do_하다,with_와,a potato_감자",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p13.jpg",
+            "page_no": "14",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "그럼_so,감자로_with a potato,무엇을_what,하나요_do you do",
+            "trans_text": "그럼, 감자로 무엇을 하나요?",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_14.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.698",
+                    "word": "so",
+                    "start": "0"
+                },
+                {
+                    "end": "3.464",
+                    "word": "what",
+                    "start": "1.698"
+                },
+                {
+                    "end": "5.09",
+                    "word": "do",
+                    "start": "3.464"
+                },
+                {
+                    "end": "6.745",
+                    "word": "you",
+                    "start": "5.09"
+                },
+                {
+                    "end": "8.371",
+                    "word": "do",
+                    "start": "6.745"
+                },
+                {
+                    "end": "9.938",
+                    "word": "with",
+                    "start": "8.371"
+                },
+                {
+                    "end": "12.15",
+                    "word": "a potato",
+                    "start": "9.938"
+                },
+                {
+                    "end": "13.85",
+                    "word": "so",
+                    "start": "12.15"
+                },
+                {
+                    "end": "16.28",
+                    "word": "with a potato",
+                    "start": "13.85"
+                },
+                {
+                    "end": "18.04",
+                    "word": "what",
+                    "start": "16.28"
+                },
+                {
+                    "end": "20.0",
+                    "word": "do you do",
+                    "start": "18.04"
+                }
+            ],
+            "trans_vocab_audio": "KO_dictionary_14.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.536",
+                    "word": "그럼",
+                    "start": "0"
+                },
+                {
+                    "end": "3.281",
+                    "word": "감자로",
+                    "start": "1.536"
+                },
+                {
+                    "end": "4.895",
+                    "word": "무엇을",
+                    "start": "3.281"
+                },
+                {
+                    "end": "6.718",
+                    "word": "하나요",
+                    "start": "4.895"
+                },
+                {
+                    "end": "8.26",
+                    "word": "그럼",
+                    "start": "6.72"
+                },
+                {
+                    "end": "9.87",
+                    "word": "무엇을",
+                    "start": "8.26"
+                },
+                {
+                    "end": "11.27",
+                    "word": "하다",
+                    "start": "9.87"
+                },
+                {
+                    "end": "12.86",
+                    "word": "당신",
+                    "start": "11.27"
+                },
+                {
+                    "end": "14.27",
+                    "word": "하다",
+                    "start": "12.86"
+                },
+                {
+                    "end": "15.41",
+                    "word": "와",
+                    "start": "14.27"
+                },
+                {
+                    "end": "17.0",
+                    "word": "감자",
+                    "start": "15.41"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p13.mp3",
+            "nar_audio_trans": "KO_nar_73e7e532-dd28-45e2-8d80-c5a6a2fc9a9b.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "그럼,",
+                    "narrator": 0
+                },
+                {
+                    "word": "감자로",
+                    "narrator": 0.71
+                },
+                {
+                    "word": "무엇을",
+                    "narrator": 1.42
+                },
+                {
+                    "word": "하나요?",
+                    "narrator": 2.14
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "So,",
+                    "narrator": 0
+                },
+                {
+                    "word": "what",
+                    "narrator": 0.55
+                },
+                {
+                    "word": "do",
+                    "narrator": 1.1
+                },
+                {
+                    "word": "you",
+                    "narrator": 1.65
+                },
+                {
+                    "word": "do",
+                    "narrator": 2.19
+                },
+                {
+                    "word": "with",
+                    "narrator": 2.74
+                },
+                {
+                    "word": "a potato?",
+                    "narrator": 3.29
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Eat it! ",
+            "en_trans": "eat_먹다,it_그것을",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p14.jpg",
+            "page_no": "15",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "감자를_it,먹어요_eat",
+            "trans_text": "감자를 먹어요!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_15.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.596",
+                    "word": "eat",
+                    "start": "0"
+                },
+                {
+                    "end": "3.1",
+                    "word": "it",
+                    "start": "1.596"
+                },
+                {
+                    "end": "4.6",
+                    "word": "it",
+                    "start": "3.1"
+                },
+                {
+                    "end": "6.2",
+                    "word": "eat",
+                    "start": "4.6"
+                }
+            ],
+            "trans_vocab_audio": "KO_dictionary_15.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.823",
+                    "word": "감자를",
+                    "start": "0"
+                },
+                {
+                    "end": "3.699",
+                    "word": "먹어요",
+                    "start": "1.823"
+                },
+                {
+                    "end": "5.34",
+                    "word": "먹다",
+                    "start": "3.7"
+                },
+                {
+                    "end": "6.96",
+                    "word": "그것을",
+                    "start": "5.34"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p14.mp3",
+            "nar_audio_trans": "KO_nar_5e316764-44fb-4634-993b-5896a6fb42af.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "감자를",
+                    "narrator": 0
+                },
+                {
+                    "word": "먹어요!",
+                    "narrator": 0.88
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Eat",
+                    "narrator": 0
+                },
+                {
+                    "word": "it!",
+                    "narrator": 0.39
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " You can make french fries, potato chips, mashed potatoes, and much more! ",
+            "en_trans": "you_당신,can_할 수 있다,make_만들다,french fries_감자 튀김,potato chips_감자 칩,mashed potatoes_으깬 감자,and_그리고,much_많은,more_더",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p15.jpg",
+            "page_no": "16",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "감자 튀김_french fries,감자 칩_potato chips,으깬 감자_mashed potatoes,그리고_and,더 많은 것을_much more,만들 수 있어요_you can make",
+            "trans_text": "감자 튀김, 감자 칩, 으깬 감자, 그리고 더 많은 것을  만들 수 있어요!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_16.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.656",
+                    "word": "you",
+                    "start": "0"
+                },
+                {
+                    "end": "3.43",
+                    "word": "can",
+                    "start": "1.656"
+                },
+                {
+                    "end": "5.206",
+                    "word": "make",
+                    "start": "3.43"
+                },
+                {
+                    "end": "7.672",
+                    "word": "french fries",
+                    "start": "5.206"
+                },
+                {
+                    "end": "10.266",
+                    "word": "potato chips",
+                    "start": "7.672"
+                },
+                {
+                    "end": "13.086",
+                    "word": "mashed potatoes",
+                    "start": "10.266"
+                },
+                {
+                    "end": "14.692",
+                    "word": "and",
+                    "start": "13.086"
+                },
+                {
+                    "end": "16.488",
+                    "word": "much",
+                    "start": "14.692"
+                },
+                {
+                    "end": "18.254",
+                    "word": "more",
+                    "start": "16.488"
+                },
+                {
+                    "end": "20.72",
+                    "word": "french fries",
+                    "start": "18.25"
+                },
+                {
+                    "end": "23.31",
+                    "word": "potato chips",
+                    "start": "20.72"
+                },
+                {
+                    "end": "26.13",
+                    "word": "mashed potatoes",
+                    "start": "23.31"
+                },
+                {
+                    "end": "27.74",
+                    "word": "and",
+                    "start": "26.13"
+                },
+                {
+                    "end": "29.86",
+                    "word": "much more",
+                    "start": "27.74"
+                },
+                {
+                    "end": "32.08",
+                    "word": "you can make",
+                    "start": "29.86"
+                }
+            ],
+            "trans_vocab_audio": "KO_dictionary_16.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "2.032",
+                    "word": "감자 튀김",
+                    "start": "0"
+                },
+                {
+                    "end": "3.725",
+                    "word": "감자 칩",
+                    "start": "2.032"
+                },
+                {
+                    "end": "5.887",
+                    "word": "으깬 감자",
+                    "start": "3.725"
+                },
+                {
+                    "end": "7.449",
+                    "word": "그리고",
+                    "start": "5.887"
+                },
+                {
+                    "end": "9.612",
+                    "word": "더 많은 것을",
+                    "start": "7.449"
+                },
+                {
+                    "end": "12.141",
+                    "word": "만들 수 있어요",
+                    "start": "9.612"
+                },
+                {
+                    "end": "13.73",
+                    "word": "당신",
+                    "start": "12.14"
+                },
+                {
+                    "end": "15.68",
+                    "word": "할 수 있다",
+                    "start": "13.73"
+                },
+                {
+                    "end": "17.51",
+                    "word": "만들다",
+                    "start": "15.68"
+                },
+                {
+                    "end": "19.54",
+                    "word": "감자 튀김",
+                    "start": "17.51"
+                },
+                {
+                    "end": "21.23",
+                    "word": "감자 칩",
+                    "start": "19.54"
+                },
+                {
+                    "end": "23.39",
+                    "word": "으깬 감자",
+                    "start": "21.23"
+                },
+                {
+                    "end": "24.95",
+                    "word": "그리고",
+                    "start": "23.39"
+                },
+                {
+                    "end": "26.52",
+                    "word": "많은",
+                    "start": "24.95"
+                },
+                {
+                    "end": "27.82",
+                    "word": "더",
+                    "start": "26.52"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p15.mp3",
+            "nar_audio_trans": "KO_nar_68eb2389-40b9-443c-8308-4bcfb9f85e81.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "감자 튀김,",
+                    "narrator": 0
+                },
+                {
+                    "word": "감자 칩,",
+                    "narrator": 1.16
+                },
+                {
+                    "word": "으깬 감자,",
+                    "narrator": 2.32
+                },
+                {
+                    "word": "그리고",
+                    "narrator": 3.48
+                },
+                {
+                    "word": "더 많은 것을",
+                    "narrator": 4.07
+                },
+                {
+                    "word": "만들 수 있어요!",
+                    "narrator": 5.81
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "You",
+                    "narrator": 0
+                },
+                {
+                    "word": "can",
+                    "narrator": 0.73
+                },
+                {
+                    "word": "make",
+                    "narrator": 1.47
+                },
+                {
+                    "word": "french fries,",
+                    "narrator": 2.2
+                },
+                {
+                    "word": "potato chips,",
+                    "narrator": 3.67
+                },
+                {
+                    "word": "mashed potatoes,",
+                    "narrator": 5.14
+                },
+                {
+                    "word": "and",
+                    "narrator": 6.6
+                },
+                {
+                    "word": "much",
+                    "narrator": 7.34
+                },
+                {
+                    "word": "more!",
+                    "narrator": 8.07
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": " Wow! I love potatoes! ",
+            "en_trans": "wow_와,i_나는,love_사랑,potatoes_감자",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "final_p16.jpg",
+            "page_no": "17",
+            "page_type": "normal",
+            "page_type_id": 2,
+            "sw_name": "Story",
+            "skill": "read",
+            "trans_answer": "",
+            "trans_en": "와_wow ,나는_I,감자를_potatoes,좋아해요_love",
+            "trans_text": "와! 나는 감자를 좋아해요!",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_dictionary_17.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.58",
+                    "word": "wow",
+                    "start": "0"
+                },
+                {
+                    "end": "3.006",
+                    "word": "i",
+                    "start": "1.58"
+                },
+                {
+                    "end": "4.854",
+                    "word": "love",
+                    "start": "3.006"
+                },
+                {
+                    "end": "7.081",
+                    "word": "potatoes",
+                    "start": "4.854"
+                },
+                {
+                    "end": "8.66",
+                    "word": "wow ",
+                    "start": "7.08"
+                },
+                {
+                    "end": "10.09",
+                    "word": "I",
+                    "start": "8.66"
+                },
+                {
+                    "end": "12.31",
+                    "word": "potatoes",
+                    "start": "10.09"
+                },
+                {
+                    "end": "14.16",
+                    "word": "love",
+                    "start": "12.31"
+                }
+            ],
+            "trans_vocab_audio": "KO_dictionary_17.mp3",
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.144",
+                    "word": "와",
+                    "start": "0"
+                },
+                {
+                    "end": "2.601",
+                    "word": "나는",
+                    "start": "1.144"
+                },
+                {
+                    "end": "4.425",
+                    "word": "감자를",
+                    "start": "2.601"
+                },
+                {
+                    "end": "6.483",
+                    "word": "좋아해요",
+                    "start": "4.425"
+                },
+                {
+                    "end": "7.62",
+                    "word": "와",
+                    "start": "6.48"
+                },
+                {
+                    "end": "9.08",
+                    "word": "나는",
+                    "start": "7.62"
+                },
+                {
+                    "end": "10.59",
+                    "word": "사랑",
+                    "start": "9.08"
+                },
+                {
+                    "end": "12.18",
+                    "word": "감자",
+                    "start": "10.59"
+                }
+            ],
+            "nar_audio_en": "Wow A Potato-p16.mp3",
+            "nar_audio_trans": "KO_nar_17886f8f-285e-47e5-8315-32f7760f2cbd.mp3",
+            "nar_timecode_trans": [
+                {
+                    "word": "와!",
+                    "narrator": 0
+                },
+                {
+                    "word": "나는",
+                    "narrator": 0.83
+                },
+                {
+                    "word": "감자를",
+                    "narrator": 1.66
+                },
+                {
+                    "word": "좋아해요!",
+                    "narrator": 2.49
+                }
+            ],
+            "nar_timecode_en": [
+                {
+                    "word": "Wow!",
+                    "narrator": 0
+                },
+                {
+                    "word": "I",
+                    "narrator": 1.03
+                },
+                {
+                    "word": "love",
+                    "narrator": 2.06
+                },
+                {
+                    "word": "potatoes!",
+                    "narrator": 3.1
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "What is this picture?",
+            "en_trans": "potato_감자,seed_씨앗,vine_덩굴,tree_나무",
+            "en_headline_id": 1,
+            "trans_headline_id": 1,
+            "image": "Potato-POTATO-games.jpg",
+            "page_no": "18",
+            "page_type": "game-comprehension",
+            "page_type_id": 4,
+            "sw_name": "Comp-Vocab",
+            "skill": "read",
+            "trans_answer": "potato_감자",
+            "trans_en": "",
+            "trans_text": "이 사진은 무엇입니까?",
+            "en_headline_audio": "EN_headline_1.mp3",
+            "trans_headline_audio": "KO_headline_1.mp3",
+            "en_headline_text": "What is this picture?",
+            "trans_headline_text": "이 그림은 무엇입니까?",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_18.mp3",
+            "trans_vocab_audio": "KO_choice_18.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "2.032",
+                    "word": "potato",
+                    "start": "0"
+                },
+                {
+                    "end": "3.864",
+                    "word": "seed",
+                    "start": "2.032"
+                },
+                {
+                    "end": "5.644",
+                    "word": "vine",
+                    "start": "3.864"
+                },
+                {
+                    "end": "7.338",
+                    "word": "tree",
+                    "start": "5.644"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.588",
+                    "word": "감자",
+                    "start": "0"
+                },
+                {
+                    "end": "2.889",
+                    "word": "씨앗",
+                    "start": "1.588"
+                },
+                {
+                    "end": "4.425",
+                    "word": "덩굴",
+                    "start": "2.889"
+                },
+                {
+                    "end": "5.804",
+                    "word": "나무",
+                    "start": "4.425"
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "What is this picture?",
+            "en_trans": "leaves_잎,potato chips_감자 칩,roots_뿌리,vines_덩굴",
+            "en_headline_id": 1,
+            "trans_headline_id": 1,
+            "image": "Potato-ROOTS-games.jpg",
+            "page_no": "19",
+            "page_type": "game-comprehension",
+            "page_type_id": 4,
+            "sw_name": "Comp-Vocab",
+            "skill": "read",
+            "trans_answer": "roots_뿌리",
+            "trans_en": "",
+            "trans_text": "이 사진은 무엇입니까?",
+            "en_headline_audio": "EN_headline_1.mp3",
+            "trans_headline_audio": "KO_headline_1.mp3",
+            "en_headline_text": "What is this picture?",
+            "trans_headline_text": "이 그림은 무엇입니까?",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_19.mp3",
+            "trans_vocab_audio": "KO_choice_19.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.952",
+                    "word": "leaves",
+                    "start": "0"
+                },
+                {
+                    "end": "4.546",
+                    "word": "potato chips",
+                    "start": "1.952"
+                },
+                {
+                    "end": "6.394",
+                    "word": "roots",
+                    "start": "4.546"
+                },
+                {
+                    "end": "8.339",
+                    "word": "vines",
+                    "start": "6.394"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.066",
+                    "word": "잎",
+                    "start": "0"
+                },
+                {
+                    "end": "2.758",
+                    "word": "감자 칩",
+                    "start": "1.066"
+                },
+                {
+                    "end": "4.163",
+                    "word": "뿌리",
+                    "start": "2.758"
+                },
+                {
+                    "end": "5.699",
+                    "word": "덩굴",
+                    "start": "4.163"
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "What is this picture?",
+            "en_trans": "potato chips_감자 칩,leaves_잎,mashed potatoes_으깬 감자,french fries_감자 튀김",
+            "en_headline_id": 1,
+            "trans_headline_id": 1,
+            "image": "Potato-FRENCH FRIES-games.jpg",
+            "page_no": "20",
+            "page_type": "game-comprehension",
+            "page_type_id": 4,
+            "sw_name": "Comp-Vocab",
+            "skill": "read",
+            "trans_answer": "french fries_감자 튀김",
+            "trans_en": "",
+            "trans_text": "이 사진은 무엇입니까?",
+            "en_headline_audio": "EN_headline_1.mp3",
+            "trans_headline_audio": "KO_headline_1.mp3",
+            "en_headline_text": "What is this picture?",
+            "trans_headline_text": "이 그림은 무엇입니까?",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_20.mp3",
+            "trans_vocab_audio": "KO_choice_20.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "2.594",
+                    "word": "potato chips",
+                    "start": "0"
+                },
+                {
+                    "end": "4.546",
+                    "word": "leaves",
+                    "start": "2.594"
+                },
+                {
+                    "end": "7.366",
+                    "word": "mashed potatoes",
+                    "start": "4.546"
+                },
+                {
+                    "end": "9.832",
+                    "word": "french fries",
+                    "start": "7.366"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.693",
+                    "word": "감자 칩",
+                    "start": "0"
+                },
+                {
+                    "end": "2.758",
+                    "word": "잎",
+                    "start": "1.693"
+                },
+                {
+                    "end": "4.921",
+                    "word": "으깬 감자",
+                    "start": "2.758"
+                },
+                {
+                    "end": "6.953",
+                    "word": "감자 튀김",
+                    "start": "4.921"
+                }
+            ]
+        },
+        {
+            "assessment": "None",
+            "crop": "10",
+            "en_text": "What plant does a potato come from?",
+            "en_trans": "a tree_나무,a bush_덤불,french fries_감자 튀김,a vine_덩굴",
+            "en_headline_id": 2,
+            "trans_headline_id": 2,
+            "image": "final_p02.jpg",
+            "page_no": "21",
+            "page_type": "game-comprehension",
+            "page_type_id": 5,
+            "sw_name": "Comp-Listen",
+            "skill": "read, listen",
+            "trans_answer": "a vine_덩굴",
+            "trans_en": "",
+            "trans_text": "감자는 어떤 식물에서 나오나요?",
+            "en_headline_audio": "EN_headline_2.mp3",
+            "trans_headline_audio": "KO_headline_2.mp3",
+            "en_headline_text": "Click the picture. Listen to the question.",
+            "trans_headline_text": "그림을 누른 후, 질문을 잘 들어 보세요.",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_21.mp3",
+            "trans_vocab_audio": "KO_choice_21.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.956",
+                    "word": "a tree",
+                    "start": "0"
+                },
+                {
+                    "end": "3.916",
+                    "word": "a bush",
+                    "start": "1.956"
+                },
+                {
+                    "end": "6.382",
+                    "word": "french fries",
+                    "start": "3.916"
+                },
+                {
+                    "end": "8.3",
+                    "word": "a vine",
+                    "start": "6.382"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.379",
+                    "word": "나무",
+                    "start": "0"
+                },
+                {
+                    "end": "2.941",
+                    "word": "덤불",
+                    "start": "1.379"
+                },
+                {
+                    "end": "4.973",
+                    "word": "감자 튀김",
+                    "start": "2.941"
+                },
+                {
+                    "end": "6.509",
+                    "word": "덩굴",
+                    "start": "4.973"
+                }
+            ],
+            "nar_audio_en": "WAP-listen-1-en.mp3",
+            "nar_audio_trans": "KO_nar_542eb451-664c-4b7a-8577-8fa3e897b12b.mp3",
+            "nar_timecode_trans": null,
+            "nar_timecode_en": null
+        },
+        {
+            "assessment": "None",
+            "crop": "0 0",
+            "en_text": "What can you make with potatoes?",
+            "en_trans": "leaves_잎,mashed potatoes_으깬 감자,a bush_덤불,roots_뿌리",
+            "en_headline_id": 2,
+            "trans_headline_id": 2,
+            "image": "Potato-mashpotato-games.jpg",
+            "page_no": "22",
+            "page_type": "game-comprehension",
+            "page_type_id": 5,
+            "sw_name": "Comp-Listen",
+            "skill": "read, listen",
+            "trans_answer": "mashed potatoes_으깬 감자",
+            "trans_en": "",
+            "trans_text": "감자로 무엇을 만들 수 있나요?",
+            "en_headline_audio": "EN_headline_2.mp3",
+            "trans_headline_audio": "KO_headline_2.mp3",
+            "en_headline_text": "Click the picture. Listen to the question.",
+            "trans_headline_text": "그림을 누른 후, 질문을 잘 들어 보세요.",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_22.mp3",
+            "trans_vocab_audio": "KO_choice_22.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.952",
+                    "word": "leaves",
+                    "start": "0"
+                },
+                {
+                    "end": "4.772",
+                    "word": "mashed potatoes",
+                    "start": "1.952"
+                },
+                {
+                    "end": "6.731",
+                    "word": "a bush",
+                    "start": "4.772"
+                },
+                {
+                    "end": "8.579",
+                    "word": "roots",
+                    "start": "6.731"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.066",
+                    "word": "잎",
+                    "start": "0"
+                },
+                {
+                    "end": "3.228",
+                    "word": "으깬 감자",
+                    "start": "1.066"
+                },
+                {
+                    "end": "4.79",
+                    "word": "덤불",
+                    "start": "3.228"
+                },
+                {
+                    "end": "6.196",
+                    "word": "뿌리",
+                    "start": "4.79"
+                }
+            ],
+            "nar_audio_en": "WAP-listen-2-en.mp3",
+            "nar_audio_trans": "KO_nar_9653c3de-b778-436a-a533-b2677eddca22.mp3",
+            "nar_timecode_trans": null,
+            "nar_timecode_en": null
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "First, that potato is a **.",
+            "en_trans": "leaf_잎,seed_씨앗,vine_덩굴,bush_덤불",
+            "en_headline_id": 3,
+            "trans_headline_id": 3,
+            "image": "Potato-SEED-games.jpg",
+            "page_no": "23",
+            "page_type": "game-sentence",
+            "page_type_id": 6,
+            "sw_name": "Comp-Read",
+            "skill": "read, listen",
+            "trans_answer": "seed_씨앗",
+            "trans_en": "",
+            "trans_text": "처음에, 감자는 **이에요.",
+            "en_headline_audio": "EN_headline_3.mp3",
+            "trans_headline_audio": "KO_headline_3.mp3",
+            "en_headline_text": "Complete the sentence!",
+            "trans_headline_text": "문장을 완성해 보세요!",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_23.mp3",
+            "trans_vocab_audio": "KO_choice_23.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.74",
+                    "word": "leaf",
+                    "start": "0"
+                },
+                {
+                    "end": "3.572",
+                    "word": "seed",
+                    "start": "1.74"
+                },
+                {
+                    "end": "5.352",
+                    "word": "vine",
+                    "start": "3.572"
+                },
+                {
+                    "end": "7.147",
+                    "word": "bush",
+                    "start": "5.352"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.066",
+                    "word": "잎",
+                    "start": "0"
+                },
+                {
+                    "end": "2.366",
+                    "word": "씨앗",
+                    "start": "1.066"
+                },
+                {
+                    "end": "3.902",
+                    "word": "덩굴",
+                    "start": "2.366"
+                },
+                {
+                    "end": "5.464",
+                    "word": "덤불",
+                    "start": "3.902"
+                }
+            ],
+            "nar_audio_en": "WAP-sentence-1-en.mp3",
+            "nar_audio_trans": "KO_nar_1f7150ba-39f4-4483-b5ee-a347e9a2a387.mp3",
+            "nar_timecode_trans": null,
+            "nar_timecode_en": null
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "Does it grow under the **? Yes!",
+            "en_trans": "bush_덤불,leaves_잎,tree_나무,ground_땅",
+            "en_headline_id": 3,
+            "trans_headline_id": 3,
+            "image": "Potato-GROUND-games.jpg",
+            "page_no": "24",
+            "page_type": "game-sentence",
+            "page_type_id": 6,
+            "sw_name": "Comp-Read",
+            "skill": "read, listen",
+            "trans_answer": "ground_땅",
+            "trans_en": "",
+            "trans_text": "감자는 ** 속에서 자라나요? 맞아요!",
+            "en_headline_audio": "EN_headline_3.mp3",
+            "trans_headline_audio": "KO_headline_3.mp3",
+            "en_headline_text": "Complete the sentence!",
+            "trans_headline_text": "문장을 완성해 보세요!",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_24.mp3",
+            "trans_vocab_audio": "KO_choice_24.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.796",
+                    "word": "bush",
+                    "start": "0"
+                },
+                {
+                    "end": "3.748",
+                    "word": "leaves",
+                    "start": "1.796"
+                },
+                {
+                    "end": "5.442",
+                    "word": "tree",
+                    "start": "3.748"
+                },
+                {
+                    "end": "7.263",
+                    "word": "ground",
+                    "start": "5.442"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.562",
+                    "word": "덤불",
+                    "start": "0"
+                },
+                {
+                    "end": "2.628",
+                    "word": "잎",
+                    "start": "1.562"
+                },
+                {
+                    "end": "4.007",
+                    "word": "나무",
+                    "start": "2.628"
+                },
+                {
+                    "end": "5.281",
+                    "word": "땅",
+                    "start": "4.007"
+                }
+            ],
+            "nar_audio_en": "WAP-sentence-2-en.mp3",
+            "nar_audio_trans": "KO_nar_7c274b56-d1fd-4120-b3b5-90efbf06a6d6.mp3",
+            "nar_timecode_trans": null,
+            "nar_timecode_en": null
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "Does it grow on a **? Yes!",
+            "en_trans": "vine_덩굴,bush_덤불,tree_나무,seed_씨앗",
+            "en_headline_id": 3,
+            "trans_headline_id": 3,
+            "image": "Potato-VINE-games.jpg",
+            "page_no": "25",
+            "page_type": "game-sentence",
+            "page_type_id": 6,
+            "sw_name": "Comp-Read",
+            "skill": "read, listen",
+            "trans_answer": "vine_덩굴",
+            "trans_en": "",
+            "trans_text": "감자는 **에서 자라나요? 맞아요!",
+            "en_headline_audio": "EN_headline_3.mp3",
+            "trans_headline_audio": "KO_headline_3.mp3",
+            "en_headline_text": "Complete the sentence!",
+            "trans_headline_text": "문장을 완성해 보세요!",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "en_vocab_audio": "EN_choice_25.mp3",
+            "trans_vocab_audio": "KO_choice_25.mp3",
+            "en_vocab_timecode": [
+                {
+                    "end": "1.78",
+                    "word": "vine",
+                    "start": "0"
+                },
+                {
+                    "end": "3.576",
+                    "word": "bush",
+                    "start": "1.78"
+                },
+                {
+                    "end": "5.27",
+                    "word": "tree",
+                    "start": "3.576"
+                },
+                {
+                    "end": "7.101",
+                    "word": "seed",
+                    "start": "5.27"
+                }
+            ],
+            "trans_vocab_timecode": [
+                {
+                    "end": "1.536",
+                    "word": "덩굴",
+                    "start": "0"
+                },
+                {
+                    "end": "3.098",
+                    "word": "덤불",
+                    "start": "1.536"
+                },
+                {
+                    "end": "4.477",
+                    "word": "나무",
+                    "start": "3.098"
+                },
+                {
+                    "end": "5.778",
+                    "word": "씨앗",
+                    "start": "4.477"
+                }
+            ],
+            "nar_audio_en": "WAP-sentence-3-en.mp3",
+            "nar_audio_trans": "KO_nar_60c80a18-3acd-4684-88a1-3f629426d569.mp3",
+            "nar_timecode_trans": null,
+            "nar_timecode_en": null
+        },
+        {
+            "assessment": "RECALL",
+            "crop": "0 15,0 15,0 15,0 15",
+            "en_text": "Retell the story!",
+            "en_trans": "",
+            "en_headline_id": 4,
+            "trans_headline_id": 4,
+            "image": "final_p08.jpg,final_p09.jpg,final_p11.jpg,final_p14.jpg",
+            "page_no": "26",
+            "page_type": "game-comprehension",
+            "page_type_id": 7,
+            "sw_name": "Speak-Retell",
+            "skill": "read,speak",
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "이야기를 다시 말하십시오!",
+            "en_headline_audio": "EN_headline_4.mp3",
+            "trans_headline_audio": "KO_headline_4.mp3",
+            "en_headline_text": "Retell the story!",
+            "trans_headline_text": "이야기를 다시 말해 보세요.",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null
+        },
+        {
+            "assessment": "READ_ALOUD",
+            "crop": null,
+            "en_text": "||\t\tWhere does that potato come from?||\t\tDoes it grow on a tree? No!  Does it grow on a bush?  No!||\t\tDoes it grow on a vine? Yes!||\t\tFirst, that potato is a seed.  Then, it grows roots.||\t\tThen it grows leaves. Every day the potato grows bigger.||\t\tFinally, it is time to dig it up.||\t\tSo, what do you do with a potato? Eat it!||  ",
+            "en_trans": "",
+            "en_headline_id": 6,
+            "trans_headline_id": 6,
+            "image": null,
+            "page_no": "27",
+            "page_type": "game-comprehension",
+            "page_type_id": 8,
+            "sw_name": "Speak-Read aloud",
+            "skill": "read,speak",
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "||감자는 어디서 나는 걸까요?|| 나무에서 자라나요? 아니요! 덤불에서 자라나요? 아니요!|| 덩굴에서 자라나요? 맞아요!|| 처음에, 감자는 씨앗이에요. 그런 다음, 뿌리가 자라나요. || 그런 다음, 잎이 자라나요. 매일 감자가 더 커져요.|| 드디어, 감자를 캐낼 때에요.|| 그럼, 감자로 무엇을 하나요? 먹어요!||",
+            "en_headline_audio": "EN_headline_6.mp3",
+            "trans_headline_audio": "KO_headline_6.mp3",
+            "en_headline_text": "Read out loud!",
+            "trans_headline_text": "큰 소리로 읽어보세요!",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null
+        },
+        {
+            "assessment": "DEPTH_OF_KNOWLEDGE",
+            "crop": "10",
+            "en_text": "Where do potatoes grow?",
+            "en_trans": "",
+            "en_headline_id": 7,
+            "trans_headline_id": 7,
+            "image": "final_p06.jpg",
+            "page_no": "28",
+            "page_type": "game-comprehension",
+            "page_type_id": 9,
+            "sw_name": "Speak-Depth of Knowledge",
+            "skill": "read,speak",
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "감자는 어디에서 자라나요?",
+            "en_headline_audio": "EN_headline_7.mp3",
+            "trans_headline_audio": "KO_headline_7.mp3",
+            "en_headline_text": "Record your answer.",
+            "trans_headline_text": "대답을 녹음해 보세요.",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "nar_audio_en": "WAP-speak-3-en.mp3",
+            "nar_audio_trans": "KO_qn_e0c7eca5-b50b-4c93-869a-59a161fb297b.mp3"
+        },
+        {
+            "assessment": "RECOUNT",
+            "crop": "10",
+            "en_text": "Write a sentence about this picture.",
+            "en_trans": "",
+            "en_headline_id": 8,
+            "trans_headline_id": 8,
+            "image": "final_p06.jpg",
+            "page_no": "29",
+            "page_type": "game-comprehension",
+            "page_type_id": 10,
+            "sw_name": "Write-Recount",
+            "skill": "write",
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "이 그림에 대한 문장을 적는다.",
+            "en_headline_audio": "EN_headline_8.mp3",
+            "trans_headline_audio": "KO_headline_8.mp3",
+            "en_headline_text": "Write a sentence about this picture.",
+            "trans_headline_text": "이 그림에 대한 문장을 써 보세요.",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null
+        },
+        {
+            "assessment": "INFERENCE",
+            "crop": "10",
+            "en_text": "When is it time to dig up a potato?",
+            "en_trans": "",
+            "en_headline_id": 9,
+            "trans_headline_id": 9,
+            "image": "final_p12.jpg",
+            "page_no": "30",
+            "page_type": "game-comprehension",
+            "page_type_id": 11,
+            "sw_name": "Write-Inference",
+            "skill": "read,write,listen",
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "감자를 캐낼 때는 언제인가요?",
+            "en_headline_audio": "EN_headline_9.mp3",
+            "trans_headline_audio": "KO_headline_9.mp3",
+            "en_headline_text": "Write  your answer.",
+            "trans_headline_text": "대답을 써 보세요.",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "nar_audio_en": "WAP-write-2-en.mp3",
+            "nar_audio_trans": "KO_qn_59a79a51-65c2-41bc-98e7-a49575254791.mp3"
+        },
+        {
+            "assessment": "OPINION",
+            "crop": "10",
+            "en_text": "What did you like about the story?",
+            "en_trans": "",
+            "en_headline_id": 10,
+            "trans_headline_id": 10,
+            "image": "Potato-Title.jpg",
+            "page_no": "31",
+            "page_type": "game-comprehension",
+            "page_type_id": 12,
+            "sw_name": "Write-Opinion",
+            "skill": "write",
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "이 이야기의 어떤 점이 좋았나요?",
+            "en_headline_audio": "EN_headline_10.mp3",
+            "trans_headline_audio": "KO_headline_10.mp3",
+            "en_headline_text": "Write  your answer.",
+            "trans_headline_text": "대답을 써 보세요.",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null,
+            "nar_audio_en": "WhatDidYouLike-EN.mp3",
+            "nar_audio_trans": "KO_qn_4f16d899-af3d-4361-9f15-1ff7917cb97a.mp3"
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "Match the words",
+            "en_trans": "the potato_감자,the vine_덩굴,the root_뿌리,the leaf_잎,the ground_땅,the seed_씨앗",
+            "en_headline_id": 11,
+            "trans_headline_id": 11,
+            "image": null,
+            "page_no": "32",
+            "page_type": "game-words",
+            "page_type_id": 13,
+            "sw_name": "Match the Words",
+            "skill": null,
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "단어 일치",
+            "en_headline_audio": "EN_headline_11.mp3",
+            "trans_headline_audio": "KO_headline_11.mp3",
+            "en_headline_text": "Match the words!",
+            "trans_headline_text": "단어를 일치 시키세요!",
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": null,
+            "credit_data_trans": null
+        },
+        {
+            "assessment": "None",
+            "crop": null,
+            "en_text": "Cynthia Harrison Barbera||Mafe Pulido Duarte||Stephanie Lin",
+            "en_trans": "",
+            "en_headline_id": null,
+            "trans_headline_id": null,
+            "image": "Potato-Title.jpg",
+            "page_no": "33",
+            "page_type": "credits",
+            "page_type_id": 14,
+            "sw_name": "Credits",
+            "skill": null,
+            "trans_answer": "",
+            "trans_en": "",
+            "trans_text": "",
+            "en_headline_audio": null,
+            "trans_headline_audio": "",
+            "en_headline_text": null,
+            "trans_headline_text": null,
+            "book_type": "",
+            "book_meta": null,
+            "credit_data_en": [
+                "Written by:Cynthia Harrison Barbera",
+                "Translated by:Mafe Pulido Duarte",
+                "Illustrated by:Stephanie Lin"
+            ],
+            "credit_data_trans": [
+                "작성자:Cynthia Harrison Barbera",
+                "번역:Mafe Pulido Duarte",
+                "삽화:Stephanie Lin"
+            ],
+            "book_name": "WowAPotato"
+        }
+    ]
+}
